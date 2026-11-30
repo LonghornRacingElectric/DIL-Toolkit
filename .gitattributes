@@ -1,0 +1,11 @@
+*.kn5 binary
+*.knh binary
+*.ksanim binary
+*.bank binary
+*.dds binary
+*.jpg binary
+*.png binary
+*.7z binary
+*.py text eol=lf
+*.ps1 text eol=lf
+*.md text eol=lf
