@@ -27,8 +27,10 @@ try {
     foreach ($file in $manifest.files.PSObject.Properties) {
         if ((Get-FileHash -LiteralPath (Join-Path $car $file.Name)).Hash -ne $file.Value) { throw "File mismatch: $($file.Name)" }
     }
+    $nodes = Join-Path $car 'data/proview_nodes.ini'
+    [IO.File]::WriteAllLines($nodes, [IO.File]::ReadAllLines($nodes))
     $result = Install-TestCar $game
-    if ($LASTEXITCODE -or $result -notmatch 'Already installed') { throw "Repeat install failed: $result" }
+    if ($LASTEXITCODE -or $result -notmatch 'Already installed') { throw "Repeat install after AC rewrites proview_nodes.ini failed: $result" }
     [IO.File]::WriteAllText((Join-Path $car 'data.acd'),'old local physics')
     $result = Install-TestCar $game
     if ($LASTEXITCODE -or $result -notmatch 'backed up' -or (Test-Path -LiteralPath (Join-Path $car 'data.acd'))) { throw "Upgrade failed: $result" }

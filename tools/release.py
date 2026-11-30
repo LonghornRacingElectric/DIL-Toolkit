@@ -116,6 +116,9 @@ def make_release(files, version, commit, output):
     if any(p.startswith("data/") for p in car):
         raise ValueError("Physics belongs in the single tracked data tree")
     car.update({"data/" + p[len(DATA):]: data for p, data in files.items() if p.startswith(DATA)})
+    # AC rewrites this file on load with CRLF. Ship the same bytes it writes.
+    nodes = "data/proview_nodes.ini"
+    car[nodes] = car[nodes].replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")
     ui = json.loads(car["ui/ui_car.json"])
     ui["version"] = version
     car["ui/ui_car.json"] = json_bytes(ui)

@@ -14,6 +14,8 @@ The production physics source is `LHRe DIL v0.32 (2026)/data/`. Its historical d
 
 Both axles default to Hoosier 43075 R20 Round 9, 7-inch rim, 12 psi. The AC calibration uses the hybrid MF5.2 source with SHA-256 `9e854e0c68ffe8533ceb5b266a0166dddfa80ea07f81c5ac18eaa0eff1831e0e`. The load curves and AC reference coefficients already include the LapSim friction scale of **0.6225437130779028**. At 667 N the longitudinal and lateral coefficients are 1.32004482 and 1.52042885. R25B-derived thermal, wear and transient parameters remain proxies. The production motor limiter is 5,600 rpm. Diffuser ground-height multipliers are unset because the historical setup referenced two absent tables.
 
+Version 1.0.1 ships `proview_nodes.ini` with the same Windows line endings Assetto Corsa writes on load. This keeps a repeat install after a drive idempotent.
+
 MAD Formula Team created the MFTC3 models, audio and original livery. LHRe supplies the DIL setup and release tooling. The LHRe maintainer confirmed permission to redistribute the included MFTC3 assets in public releases. Credit the original creators in derivative releases. [Original MFTC3 release](https://www.overtake.gg/downloads/mad-formula-team-mftc3.36690/)
 
 ## Cut a release
