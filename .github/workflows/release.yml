@@ -1,0 +1,42 @@
+name: Publish DIL release
+on:
+  push:
+    tags: ['v*.*.*']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dil-release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: windows-2022
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Check out the pushed release
+        shell: pwsh
+        run: |
+          gh repo clone $env:GITHUB_REPOSITORY source -- --depth 1 --branch $env:GITHUB_REF_NAME
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          Set-Location source
+          $commit = git rev-parse HEAD
+          $pushedCommit = git rev-parse "$($env:GITHUB_SHA)^{commit}"
+          if ($LASTEXITCODE -or $commit -ne $pushedCommit) { throw 'The pushed commit and checked-out tag differ.' }
+          if ($env:GITHUB_REF_NAME -cne ('v' + (Get-Content VERSION -Raw).Trim())) { throw 'Tag and VERSION differ.' }
+      - name: Rebuild the tagged ZIP and test the Windows installer
+        working-directory: source
+        shell: pwsh
+        run: |
+          python tools/release.py
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          powershell.exe -NoProfile -ExecutionPolicy Bypass -File tests/test-install.ps1 -Zip "dist/LHRe-DIL-$env:GITHUB_REF_NAME.zip"
+          exit $LASTEXITCODE
+      - name: Publish both downloads
+        working-directory: source
+        shell: pwsh
+        run: |
+          $tag = $env:GITHUB_REF_NAME
+          gh release create $tag "dist/LHRe-DIL-$tag.zip" "dist/Install-LHRe-DIL-$tag.md" --verify-tag --title "LHRe DIL $tag" --notes-from-tag

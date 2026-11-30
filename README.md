@@ -23,11 +23,11 @@ Use Git and Python 3.10+ with its standard library. The build reads pinned Git b
 1. Update `VERSION` and the intended release inputs, then commit. Use `MAJOR.MINOR.PATCH`. Increment major for an incompatible installer or car-ID change, minor for a compatible vehicle calibration or new feature, and patch for a compatible fix. The first complete installable package is v1.0.0. Earlier directory names describe historical setups. [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 2. Run `python tools/release.py --candidate`. On Windows, run `powershell.exe -NoProfile -ExecutionPolicy Bypass -File tests/test-install.ps1 -Zip dist/LHRe-DIL-vX.Y.Z.zip` with the actual version. For car asset or physics changes, load the package in an AC practice session and check the selected car and compound.
 3. Run `python tools/release.py --tag`. This writes an annotated local tag `vX.Y.Z` on the exact commit and records the ZIP SHA-256 in the tag. The command prints the ZIP path and writes the matching Markdown beside it in `dist/`. Tags are immutable. Bump the version for changed contents.
-4. For an authorized GitHub publication, push the reviewed release commit to the team's release branch and push the exact tag. Create a release from that tag with both generated files as assets. For example, after pushing the tag, run the following from PowerShell. The configured repository is public.
+4. To publish on the public GitHub repository, push the reviewed commit to the team's release branch, then deliberately push the exact version tag. The tag workflow rebuilds the ZIP, checks its digest against the annotated tag, exercises the Windows installer and publishes both downloads as assets of a GitHub Release. GitHub Actions needs permission to write release contents.
 
    ```powershell
    $tag = 'v' + (Get-Content VERSION -Raw).Trim()
-   gh release create $tag "dist/LHRe-DIL-$tag.zip" "dist/Install-LHRe-DIL-$tag.md" --verify-tag --title "LHRe DIL $tag" --notes-from-tag
+   git push origin "refs/tags/$tag"
    ```
 
 To reproduce a release, check out its tag in a clean clone and run `python tools/release.py`. Compare the printed SHA-256 to the tag annotation and the downloadable guide.

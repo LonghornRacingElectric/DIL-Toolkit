@@ -177,6 +177,10 @@ def main():
     with tempfile.TemporaryDirectory(dir=args.out) as temp:
         staged = Path(temp)
         name, digest = make_release(files, version, commit, staged)
+        if exists:
+            annotation = git("for-each-ref", "--format=%(contents)", tag_ref).decode()
+            if f"{name} SHA-256 {digest}" not in annotation.splitlines():
+                raise SystemExit(f"Rebuilt ZIP does not match the checksum recorded in {tag}.")
         for item in staged.iterdir():
             dest = args.out / item.name
             if dest.exists() and file_hash(dest) != file_hash(item):
