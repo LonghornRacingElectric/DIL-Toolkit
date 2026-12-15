@@ -1,0 +1,27 @@
+# Benjamin 2027 · Engineering archive
+
+This is the offline analysis record for [Benjamin AC 2027 v1.0.0](https://github.com/LonghornRacingElectric/DIL-Toolkit/tree/benjamin-ac-v1.0.0/Benjamin-AC-2027). For the driving rig, use the [two-car ZIP and installation guide](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/tag/benjamin-ac-v1.0.0). Extract this archive to a short path and open the HTML reports in a browser.
+
+## Start here
+
+| Evidence | Contents |
+|---|---|
+| [Correlation ON](validation/ON/result.json) and [OFF](validation/OFF/result.json) | Final two-car acceptance checks. Each folder contains a cockpit image and a short driving trace. |
+| [Vehicle definition](Benjamin-AC-2027/inputs/vehicle.json) and [calibration log](Benjamin-AC-2027/docs/Calibration.md) | Suspension, mass, inertia, steering, tire and drive assumptions. Includes every added correction. |
+| [Physics validation](Benjamin-AC-2027/docs/Validation.html) | Guided acceleration, controls, transient response and force checks from the first Benjamin build. |
+| [ON/OFF comparison](analysis_outputs/benjamin_ac_overview_20261215/correlation.csv) | Matched results across 15 maneuvers. |
+| [Limit handling](analysis_outputs/benjamin_balance_20261215/Report.html) | Paired slalom, cornering, power and braking results with time histories. |
+| [Power exit diagnosis](analysis_outputs/benjamin_power_cause_20261215/Diagnosis.html) | Rear loads, inside wheel spin and clutch transfer across 12 power pickups. |
+| [Load balance](analysis_outputs/benjamin_vertical_balance_20261215/Load-balance.html) | Independent checks of normal force and axle balance. |
+| [Body performance](Benjamin-AC-2027-Orion/reports/performance.md) | Desktop frame times and model comparisons. VR remains untested. |
+| [Michigan data](Benjamin-AC-2027-Orion/reports/michigan/Michigan-AC-telemetry.zip) | Recorded practice runs, settings, pedal sweeps and timing data. |
+
+The original engineering folders preserve earlier single-car releases and their old install scripts for traceability. **Keep those releases off the driving rig.** They predate the ON and OFF entries. Old settings in the order Pedals / BobSim correlation / Mirror right R20 map to **0 / 1 / 0 = ON** and **0 / 0 / 0 = OFF**. The new entries use separate car IDs. The two remaining switches still control pedal authority and tire mirroring.
+
+The first build used a concept shell and synthesized audio. The later visual pass uses Grey and Computa’s Orion exports and seven Orion-derived audio samples. It retains the Benjamin vehicle model. Both generations are included to document the comparison. Camera runs and simulated loads are separate from measurements on the physical car.
+
+## Scope
+
+This archive includes derived simulation inputs and outputs, run metadata, scripts and report viewers. The two gallery downloads contain the separate Michigan and Magione video players. Links from historical documents into the videos or external team repositories require those resources. The public archive omits the underlying BobSim checkout, tire test records, raw CAD and onboards, internal source links, third-party track and game files. Team members who repeat the reference solves must use their own pinned BobSim Docker environment.
+
+The top-level `SHA256SUMS.txt` covers all archived files except the list itself. Original verification records describe the specific historical builds. The visual and audio provenance files retain hashes and replace private source locations with descriptions.

@@ -1,0 +1,18 @@
+{
+  "checked_viewport_widths": [
+    350,
+    390,
+    768,
+    890,
+    891,
+    1080,
+    1250
+  ],
+  "external_requests_or_errors": [],
+  "report_sha256": "e758cce404dda4320126c88b0c99bd42dffb0a212dd8428237037b3a51f6e455",
+  "verified_selections": {
+    "all": 144,
+    "fit": 41,
+    "low": 24
+  }
+}

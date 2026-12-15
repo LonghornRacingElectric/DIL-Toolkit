@@ -1,0 +1,13 @@
+model,side,degrees,highest_full_no_cross_pct,lowest_cross_pct,count_hit,count_no,censored,monotone_tested
+AC,-1,3,28.5,29,11,8,0,1
+AC,-1,5,29.5,29.75,8,11,0,1
+AC,-1,7,30,30.5,6,13,0,1
+AC,1,3,34,35,13,13,0,1
+AC,1,5,37.25,37.5,4,18,4,1
+AC,1,7,37.5,,0,19,7,1
+BobSim,-1,3,27,28,14,5,0,1
+BobSim,-1,5,28.25,28.5,12,7,0,1
+BobSim,-1,7,28.5,29,11,8,0,1
+BobSim,1,3,30,31,20,6,0,1
+BobSim,1,5,32.25,32.5,14,9,3,1
+BobSim,1,7,33,33.5,3,11,12,1

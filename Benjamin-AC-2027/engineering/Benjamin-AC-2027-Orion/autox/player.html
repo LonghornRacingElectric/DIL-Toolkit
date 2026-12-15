@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Benjamin at Michigan · Longhorn Racing Electric</title>
+<style>
+:root{color-scheme:dark;--paper:#101417;--tile:#1a2125;--fill:#222c31;--line:#334045;--ink:#f7f7f2;--quiet:#b4c1c5;--hot:#ff894e;--cool:#81e1cd;--warn:#ffc077}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.48 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1712px;margin:auto;padding:clamp(14px,2.25vw,42px)}
+header,.bar,.row,.views,.speed,.jump,.hline{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{justify-content:space-between;margin:0 0 20px}
+.name{display:flex;gap:18px;align-items:center}
+.num{color:var(--paper);background:var(--hot);font:bold italic clamp(29px,4vw,44px)/1 "Bahnschrift","Segoe UI",sans-serif;transform:skewX(-9deg);margin-left:5px;padding:11px 15px 7px 12px;letter-spacing:-2px}
+.eyebrow{font-weight:700;letter-spacing:.145em;text-transform:uppercase;color:var(--quiet);font-size:11px}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(26px,2.8vw,42px);line-height:1.24;letter-spacing:-.042em}
+h2{font-size:24px;line-height:1.2;letter-spacing:-.025em}
+h3{font-size:18px;letter-spacing:-.018em}
+.bar,.hline{justify-content:space-between}
+.bar{padding:10px 0;border-top:1px solid var(--line)}
+.row{gap:clamp(18px,2.2vw,38px)}
+.row>div span{display:block;font-weight:600;font-size:12px;color:var(--quiet)}
+.row>div b{font:600 24px/1.4 Bahnschrift,"Segoe UI",sans-serif;letter-spacing:-.025em}
+.row>div b small{font-size:14px}
+button,a{font:inherit;cursor:pointer;color:var(--ink);font-weight:600;text-decoration:none}
+a:hover{color:var(--cool)}
+button{border:1px solid transparent;background:transparent;border-radius:5px;min-height:37px;padding:6px 13px;font-size:14px}
+button:hover,button:focus-visible{background:var(--fill);border-color:var(--line)}
+button:focus-visible,a:focus-visible,video:focus-visible,svg:focus-visible{outline:2px solid var(--cool);outline-offset:3px}
+.views,.speed{gap:4px}
+.views button[aria-pressed=true],.speed button[aria-pressed=true]{background:var(--ink);color:#14191a}
+.speed button{font-size:13px;min-width:38px;min-height:32px;padding:4px 9px;color:var(--quiet)}
+#experiment{border-color:#a75831;color:var(--hot);margin-left:6px}
+#experiment[aria-pressed=true]{background:var(--hot);color:#130d09}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) clamp(298px,23vw,350px);gap:14px;align-items:stretch}
+.watch{min-width:0;align-self:start}
+.screen{background:#080b0d;aspect-ratio:16/9;position:relative;border-radius:9px;overflow:hidden}
+video{display:block;width:100%;height:100%;aspect-ratio:16/9}
+#play{position:absolute;display:grid;place-items:center;inset:0;margin:auto;width:74px;height:74px;border-radius:50%;color:white;font-size:28px;padding:0 0 1px 5px;background:#101417d9;border:1px solid #ffffff99}
+#play:hover{color:var(--hot);transform:scale(1.055)}
+[hidden]{display:none!important}
+.jump{gap:7px;margin-top:13px}
+.jump button{display:flex;gap:7px;font-size:13px;align-items:center;background:var(--tile);padding:7px 10px;border:1px solid var(--line)}
+.jump button:hover{border-color:var(--hot)}
+.jump button span{font:500 13px Bahnschrift,"Segoe UI",sans-serif;color:var(--hot)}
+.line-note{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 18px;font-size:13px;padding:12px 0 4px}
+.line-note span{color:var(--quiet)}
+#download,.more{color:var(--cool)}
+aside{min-width:0;border:1px solid var(--line);border-radius:9px;padding:clamp(14px,1.36vw,22px);display:flex;flex-direction:column;justify-content:space-between;gap:13px;background:var(--tile)}
+aside .hline{flex-wrap:nowrap;font-size:13px}
+#clock{font:600 22px/1.14 Bahnschrift,sans-serif;color:var(--hot)}
+#speed{font:600 52px/1 Bahnschrift,"Segoe UI",sans-serif;letter-spacing:-2px}
+small{color:var(--quiet);font-size:14px;font-weight:500}
+#lateral{font:600 25px/1 Bahnschrift,"Segoe UI",sans-serif}
+.mini{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.pedal{display:grid;grid-template-columns:58px auto 42px;align-items:center;gap:8px;font-size:13px;color:var(--quiet)}
+.pedal strong{justify-self:end;color:var(--ink)}
+.pedal+.pedal{margin-top:9px}
+.rail{height:7px;background:#384349;border-radius:4px;overflow:hidden}
+.rail i{display:block;width:0;height:100%;background:var(--cool)}
+#br{background:var(--hot)}
+.readings{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.readings>div{border-top:1px solid var(--line);padding-top:8px}
+.readings span,.tyres span{display:block;font-size:13px;color:var(--quiet)}
+.readings b{font:500 clamp(19px,1.56vw,25px)/1.3 Bahnschrift,"Segoe UI",sans-serif}
+.tyres{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tyres>div{border-radius:6px;background:#11171a;padding:9px 11px}
+.tyres b{font:500 25px/1.4 Bahnschrift,"Segoe UI",sans-serif;color:var(--cool)}
+.tyres .warn,.warn,.warn b{color:var(--warn)}
+#flag{padding-top:8px;border-top:1px solid var(--line);min-height:32px;font-size:13px;font-weight:600}
+#flag:not(.warn){color:var(--quiet);font-weight:400}
+.course{margin:16px 0 26px;border-top:1px solid var(--line);padding-top:15px}
+.course .hline{font-size:13px;color:var(--quiet)}
+svg{width:100%;display:block;cursor:crosshair;max-height:158px;margin-top:5px;touch-action:pan-y}
+article{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(18px,4vw,70px);align-items:center;padding:23px 0;border-top:1px solid var(--line)}
+p{font-size:15px;color:var(--quiet);max-width:74ch;margin-top:10px}
+p strong{color:var(--ink);font-weight:600}
+article .eyebrow{color:var(--hot);margin-bottom:7px}
+article button{padding:6px 0;color:var(--cool);margin-top:6px}
+article button:hover{background:none;border-color:transparent;text-decoration:underline}
+img{width:100%;aspect-ratio:16/9;display:block;border-radius:6px;object-fit:cover}
+.gallery{margin:24px 0 35px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 14px}
+.gallery a{display:block;font-size:14px}
+.gallery img{margin-bottom:7px}
+footer{border-top:1px solid var(--line);padding:15px 0 6px}
+footer p{font-size:13px;max-width:115ch}
+footer a{color:var(--cool)}
+@media(max-width:1060px){
+.stage{grid-template-columns:1fr}
+aside{display:grid;grid-template-columns:1.05fr 1fr 1.45fr;align-items:center;gap:8px 20px}
+aside .hline{grid-column:1;grid-row:1}
+.mini{grid-column:1;grid-row:2}
+#speed{font-size:38px}
+#lateral{font-size:20px}
+.pedals{grid-column:1;grid-row:3}
+.readings{grid-column:2;grid-row:1/4}
+.tyres{grid-column:3;grid-row:1/3}
+#flag{grid-column:3;grid-row:3}
+.row>div b{font-size:21px}
+}
+@media(max-width:780px){
+.name{gap:14px}.row{width:100%;justify-content:space-between;max-width:445px;margin-top:5px}
+header{margin-bottom:10px}
+aside{grid-template-columns:1fr 1fr}
+.tyres{grid-column:2;grid-row:1/3}
+.readings{grid-area:4/1/5/3;grid-template-columns:repeat(4,minmax(0,1fr))}
+#flag{grid-column:2;grid-row:3}
+article{grid-template-columns:1fr}
+.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+.views button{padding:5px 9px;font-size:13px}
+#experiment{margin:0}
+}
+@media(max-width:535px){
+main{padding:11px}.name .eyebrow{font-size:9px}.eyebrow{font-size:10px}
+h1{font-size:25px}.num{font-size:28px;padding:8px 11px 5px 8px}
+.row{gap:10px}.row>div b{font-size:20px}.row>div b small{font-size:12px}
+.views button{padding:4px 7px;min-height:34px}
+aside{gap:12px;padding:12px}
+aside .hline{grid-area:1/1/2/3}
+.mini{grid-area:2/1/3/3}
+.pedals{grid-area:3/1/4/3}
+.readings{grid-template-columns:1fr 1fr;gap:8px}
+.tyres{grid-area:5/1/6/3}
+#flag{grid-area:6/1/7/3}
+.gallery{grid-template-columns:1fr}
+.jump button{min-height:32px;font-size:12px;padding:5px 7px}
+#play{width:49px;height:49px;font-size:20px;padding:0 0 0 3px}
+.course{margin:13px 0}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="name"><div class="num">27</div><div><div class="eyebrow">Assetto Corsa &nbsp; / &nbsp; FSAE AutoX ’18</div><h1>Benjamin at Michigan</h1></div></div>
+<div class="row"><div><span>Gate to gate</span><b>1:14.855</b></div><div><span>Top speed</span><b>129.9 <small>km/h</small></b></div><div><span>Peak lateral</span><b>1.31 <small>g</small></b></div></div>
+</header>
+<nav class="bar" aria-label="Video controls">
+<div class="views">
+<button data-view="both" aria-pressed="true">Both</button>
+<button data-view="cockpit" aria-pressed="false">Cockpit</button>
+<button data-view="chase" aria-pressed="false">Chase</button>
+<button data-view="exterior" aria-pressed="false">Exterior</button>
+<button data-view="limit" aria-pressed="false">Highlights</button>
+<button data-view="exit" id="experiment" aria-pressed="false">Power test</button>
+</div>
+<div class="speed" aria-label="Playback speed">
+<button data-speed="0.25" aria-pressed="false">¼×</button>
+<button data-speed="0.5" aria-pressed="false">½×</button>
+<button data-speed="1" aria-pressed="true">1×</button>
+</div>
+</nav>
+<div class="stage" id="stage">
+<div class="watch">
+<div class="screen">
+<video id="film" controls playsinline preload="metadata" poster="Benjamin-front.jpg" src="Benjamin-both.mp4" aria-label="Benjamin at Michigan"></video>
+<button id="play" aria-label="Play video">▶</button>
+</div>
+<div class="jump" id="jumps" aria-label="Jump to a moment"></div>
+<div class="line-note"><span id="source">Matched practice runs · Cockpit telemetry and audio</span><a id="download" href="Benjamin-both.mp4" download>Save MP4 ↓</a></div>
+</div>
+<aside aria-label="Synchronized telemetry">
+<div class="hline"><span class="eyebrow" id="loc">Grid</span><b id="clock">0:00.00</b></div>
+<div class="mini"><div><b id="speed">0</b> <small>km/h</small></div><div><b id="lateral">0.00</b> <small>g lateral</small></div></div>
+<div class="pedals"><div class="pedal">Throttle<div class="rail"><i id="th"></i></div><strong id="gas">0%</strong></div>
+<div class="pedal">Brake<div class="rail"><i id="br"></i></div><strong id="brake">0%</strong></div></div>
+<div class="readings">
+<div><span>Steering wheel</span><b id="steer"></b></div>
+<div><span>Yaw rate</span><b id="yaw"></b></div>
+<div><span>Body sideslip</span><b id="beta"></b></div>
+<div><span>Rear slip angle</span><b id="alpha"></b></div>
+</div>
+<div class="tyres">
+<div><span>Left rear slip</span><b id="rl"></b><span id="rlLoad"></span></div>
+<div><span>Right rear slip</span><b id="rr"></b><span id="rrLoad"></span></div>
+</div>
+<div id="flag"></div>
+</aside>
+</div>
+<section class="course" id="course">
+<div class="hline"><div class="eyebrow">Recorded path &nbsp; / &nbsp; <span id="distance"></span></div><span>Click the path to seek</span></div>
+<svg viewBox="0 0 1028 106" id="map" role="slider" tabindex="0" aria-label="Position on course" aria-valuemin="0" aria-valuemax="1174" aria-valuenow="0">
+<polyline id="road" fill="none" stroke="#546368" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline id="driven" fill="none" stroke="#ff894e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g id="marks"></g><circle id="dot" r="6.5" fill="#f6f8f7" stroke="#101417" stroke-width="2.5"/>
+</svg>
+</section>
+<article>
+<div><div class="eyebrow">Separate test &nbsp; / &nbsp; First right</div>
+<h2>How much power will the rear take?</h2>
+<p>Both runs enter at 38 km/h. For the first 0.32 s of pickup, the script repeats the steering demand and caps throttle at 18% in one run. The measured steering angles stay within 0.6°.</p>
+<p>At <strong>+0.26 s</strong>, the harder run reaches <strong>54% throttle</strong> and turns at <strong>114°/s</strong>. The gentler run turns at <strong>53°/s</strong>. Right rear slip has passed the R20 fit boundary of 25% in the harder run. After +0.32 s, the driver makes independent corrections in each run.</p>
+<p>The large slide occurs in a separate run. The replay slows down and pauses for comparison. The real-time sections use the recorded AC audio.</p>
+<button id="compare">Play the power test →</button>
+</div>
+<a href="Benjamin-comparison.jpg"><img src="Benjamin-comparison.jpg" alt="Gentle and hard pickups compared 0.26 seconds after applying throttle"></a>
+</article>
+<article class="six">
+<div>
+<div class="eyebrow">Throttle sweep &nbsp; / &nbsp; Six runs</div>
+<h2>Where does the slide start?</h2>
+<p>Watch the two cars at the top left. At +0.26 s, raising the throttle from 18% to 30% increases yaw rate from 53°/s to 84°/s. Both rear tires still sit within the fitted slip ranges. At 36%, the right rear has moved beyond that range.</p>
+<p>Each panel shows an actual AC run. The measured steering spread across all six stays below 0.9° for 0.32 s. The right front drops below the minimum fitted load in every run. The size of the slide is uncertain.</p>
+<p><a class="more" href="Benjamin-sweep.mp4" download>Save this comparison ↓</a> &nbsp; / &nbsp; <a class="more" href="../../reports/michigan/sweep-summary.csv">Six-run data</a></p>
+</div>
+<div class="screen"><video id="six" playsinline controls preload="none" poster="Benjamin-rotation.jpg" src="Benjamin-sweep.mp4" aria-label="Six runs at different throttle settings"></video></div>
+</article>
+<h2>On the course</h2>
+<section class="gallery">
+<a href="Benjamin-front.jpg"><img src="Benjamin-front.jpg" alt="Front quarter view of Benjamin near the cones">Through the gate</a>
+<a href="Benjamin-cockpit.jpg"><img src="Benjamin-cockpit.jpg" alt="Looking forward over the steering wheel">First right</a>
+<a href="Benjamin-chase.jpg"><img src="Benjamin-chase.jpg" alt="Rear view along the cone line">Final slalom</a>
+<a href="Benjamin-apex.jpg"><img src="Benjamin-apex.jpg" alt="The right rear tire leaves its mark on the pavement">Inside rear under power</a>
+<a href="Benjamin-overhead.jpg"><img src="Benjamin-overhead.jpg" alt="Overhead shot during the direction change">Braking into the transition</a>
+<a href="Benjamin-rear.jpg"><img src="Benjamin-rear.jpg" alt="Detail of the rear suspension and wing">Rear three-quarter view</a>
+</section>
+<footer><div class="eyebrow">Longhorn Racing Electric &nbsp; / &nbsp; Benjamin 2027 &nbsp; / &nbsp; Driver in the loop</div>
+<p>Assetto Corsa practice on the Michigan AutoX ’18 beta. The lap clock runs between the course gates and excludes the launch. Each view comes from a separate run of the same scripted driver. The three times agree within 0.002 s. The combined view uses the cockpit data and a synchronized chase insert. The highlights show the original video times. Choose a full camera from Highlights to see the same moment in context.</p>
+<p>Rear slip is longitudinal slip at each tire. Rear slip angle is the load-weighted mean of the two absolute angles. Body sideslip describes the direction of the car’s velocity relative to its nose. R and L refer to the driver’s right and left. The power test panel follows the hard pickup.</p>
+<p>The car uses the existing R20 calibration with BobSim correlation on and no aerodynamic forces. The script steers and operates the pedals. TC, ABS and stability assistance are off. An inside front wheel nearly stops under braking for about 5 s in total. The run also exceeds the fitted tire load and slip ranges. Treat these slides as simulator behavior.</p>
+<p><a href="../../reports/michigan/cockpit.csv">Lap data</a> &nbsp; / &nbsp; <a href="../../reports/michigan/gentle.csv">Gentle pickup</a> &nbsp; / &nbsp; <a href="../../reports/michigan/hard.csv">Hard pickup</a> &nbsp; / &nbsp; <a href="../../autox/README.md">Test notes</a></p></footer>
+</main>
+<script>
+'use strict';
+const data=@@DATA@@;
+const id=k=>document.getElementById(k), put=(k,v)=>{const t=id(k);if(t.textContent!==String(v))t.textContent=v};
+const film=id('film'), map=id('map'), points=data.route.map(p=>p.join(','));
+const files={limit:'Benjamin-limit.mp4',both:'Benjamin-both.mp4',cockpit:'Benjamin-cockpit.mp4',chase:'Benjamin-chase.mp4',exterior:'Benjamin-exterior.mp4',exit:'Benjamin-exit.mp4'};
+const captions={limit:'Three real-time excerpts · Cockpit data and audio',both:'Matched practice runs · Cockpit telemetry and audio',cockpit:'Driver’s view · 1440p60',chase:'Rear chase · 1440p60',exterior:'Moving exterior cameras · 1440p60',exit:'Separate runs · Telemetry follows the hard pickup'};
+const lapJumps=[[0,'Launch'],[5,'First right'],[40,'Inside rear spin'],[64,'Fast exit'],[68,'Peak lateral'],[75,'Finish']];
+const highlightJumps=[[0,'Launch'],[5,'First right'],[12.9,'Inside rear spin'],[21.7,'Fast exit'],[27.5,'Peak lateral'],[35,'Finish']];
+const testJumps=[[0,'Real time'],[6.9,'Side by side'],[12.35,'Onset'],[14.45,'Yaw comparison'],[18.42,'After lift'],[21.64,'Replay']];
+const coarse=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+const fixed=(v,k=1)=>(+Number(v).toFixed(k)).toFixed(k);
+const angle=(x,k=0,rate=false)=>fixed(Math.abs(x),k)+(rate?'°/s':'°')+(+fixed(Math.abs(x),k)>0?(x>0?' R':' L'):'');
+let view='both',rate=1,lastLap=0,lastTest=0,lastClip=0,swap=0,prev=-1,lastD=-1,pending=false;
+const tableName=()=>view==='both'||view==='limit'?'cockpit':view;
+const setAttr=(node,key,val)=>node.setAttribute(key,String(val));
+setAttr(id('road'),'points',points.join(' '));
+for(const [j,x] of data.segments.entries()){
+ const p=data.route[Math.round(x)];
+ const marker=document.createElementNS(map.namespaceURI,'circle');
+ for(const [k,val] of Object.entries({cx:p[0],cy:p[1],r:4.3,stroke:'#11171b','stroke-width':1.5,fill:j===0?'#81e1cd':j===3?'#fdfdfd':'#c6ced2'}))setAttr(marker,k,val);
+ id('marks').appendChild(marker);
+}
+function clipTime(t,hud=false){
+ const frame=Math.max(0,Math.min(data.highlights.length-1,Math.floor(t*60+.0001)));
+ return (hud?data.highlightHud:data.highlights)[frame]/60;
+}
+function draw(t=film.currentTime,force=false){
+ if(view==='limit')t=clipTime(t,true);
+ const key=tableName(),table=data.table[key],test=view==='exit';
+ let index=Math.min(table.length-1,Math.max(0,Math.floor(t*60+0.0001)));
+ if(view==='both'&&index<table.length-1)index-=index%2;
+ if(index===prev&&!force)return;
+ prev=index;
+ const r=table[index];
+ if(test){
+  const delta=data.exitTime[index]-5.39;
+  put('loc',['Hard pickup','¼ speed','Held frame','Real time'][data.exitFrames[index]]);
+  put('clock',(delta>=0?'+':'−')+fixed(Math.abs(delta),2)+' s');
+ }else{
+  const [a,b]=data.gate[key];
+  const stamp=index/60;
+  const sec=Math.round(Math.min(b-a,Math.max(0,stamp-a))*100)/100;
+  put('clock',Math.floor(sec/60)+':'+(sec%60).toFixed(2).padStart(5,'0'));
+  put('loc',t<a?'Launch':t>=b?'Finish':r[18]<data.segments[1]?'Sector 1':r[18]<data.segments[2]?'Sector 2':'Sector 3');
+  const d=Math.max(0,Math.min(points.length-1,Math.round(r[18])));
+  if(d!==lastD||force){
+   lastD=d;
+   put('distance',Math.max(0,Math.min(1124,Math.round(r[18]-data.segments[0])))+' / 1,124 m');
+   setAttr(map,'aria-valuenow',d);
+   setAttr(id('driven'),'points',points.slice(0,d+1).join(' '));
+   setAttr(id('dot'),'cx',data.route[d][0]);setAttr(id('dot'),'cy',data.route[d][1]);
+  }
+ }
+ put('speed',Math.round(r[0]));put('lateral',fixed(Math.abs(r[5]),2));
+ put('steer',angle(r[2]));put('yaw',angle(r[7],0,true));put('beta',angle(-r[8],1));put('alpha',fixed(r[12])+'°');
+ for(const [j,key,bar] of [[3,'gas','th'],[4,'brake','br']]){
+  put(key,Math.round(r[j])+'%');id(bar).style.width=Math.min(100,Math.max(0,r[j]))+'%';
+ }
+ for(const [j,tyre] of [[9,'rl'],[10,'rr']]){
+  put(tyre,fixed(r[j])+'%');put(tyre+'Load',Math.round(r[j+4])+' N');
+  id(tyre).classList.toggle('warn',r[j]>25||r[j]<-35);
+ }
+ let flags=[];
+ if(Math.max(r[9],r[10])>25)flags.push('Rear slip above 25%');
+ if(r[0]>21.6&&Math.min(Math.abs(r[21]),Math.abs(r[22]))<=.5)flags.push((Math.abs(r[21])<=.5&&Math.abs(r[22])<=.5?'Both fronts':Math.abs(r[21])<=.5?'Left front':'Right front')+' near stop');
+ else if(Math.min(r[15],r[16])< -35)flags.push('Front slip below −35%');
+ if(r[23]>12.25)flags.push('Tire angle above 12.25°');
+ if(!flags.length&&[r[13],r[14],r[19],r[20]].some(f=>f<197||f>1207))flags.push('Load outside R20 fit');
+ id('flag').classList.toggle('warn',!!flags.length);
+ put('flag',flags.join(' · ')||'Rear slip and vertical load');
+}
+function seek(at){
+ if(!Number.isFinite(film.duration))return;
+ id('play').hidden=true;
+ film.currentTime=Math.max(0,Math.min(at,film.duration-.02));draw(film.currentTime,true);
+}
+function jumps(){
+ const p=id('jumps');p.replaceChildren();
+ for(const [t,label] of view==='exit'?testJumps:view==='limit'?highlightJumps:lapJumps){
+  const b=document.createElement('button'),stamp=document.createElement('span');
+  b.type='button';stamp.textContent=coarse(t);b.append(stamp,document.createTextNode(label));
+  b.onclick=()=>seek(t);p.appendChild(b);
+ }
+}
+function start(){
+ id('play').hidden=true;
+ film.play().catch(e=>{if(e.name==='NotAllowedError')id('play').hidden=false});
+}
+function choose(next,reset=false){
+ if(next===view){if(reset){seek(0);start()}return}
+ const token=++swap,playing=!film.paused&&!film.ended;
+ if(!pending){if(view==='exit')lastTest=film.currentTime;else if(view==='limit'){lastClip=film.currentTime;lastLap=clipTime(lastClip)}else lastLap=film.currentTime}
+ const target=reset?0:next==='exit'?lastTest:next==='limit'?lastClip:lastLap;
+ pending=true;film.pause();view=next;prev=-1;lastD=-1;
+ id('play').hidden=true;film.removeAttribute('poster');
+ for(const btn of document.querySelectorAll('[data-view]'))setAttr(btn,'aria-pressed',btn.dataset.view===view);
+ put('source',captions[view]);id('download').href=files[view];
+ id('course').hidden=view==='exit'||view==='limit';jumps();
+ film.onloadedmetadata=()=>{
+  if(swap!==token)return;
+  pending=false;film.playbackRate=rate;
+  seek(target);if(playing||reset)start();
+ };
+ film.src=files[next];film.load();draw(target,true);
+}
+for(const b of document.querySelectorAll('[data-view]'))b.onclick=()=>choose(b.dataset.view);
+for(const b of document.querySelectorAll('[data-speed]'))b.onclick=()=>{
+ rate=Number(b.dataset.speed);film.playbackRate=rate;
+ for(const a of document.querySelectorAll('[data-speed]'))setAttr(a,'aria-pressed',a===b);
+};
+function seekPath(s){
+ const rows=data.table[tableName()];
+ let nearest=0,dist=Infinity;
+ rows.forEach((r,i)=>{const dx=Math.abs(r[18]-s);if(dx<dist){dist=dx;nearest=i}});
+ seek(nearest/60);
+}
+map.addEventListener('click',e=>{
+ const pt=new DOMPoint(e.clientX,e.clientY).matrixTransform(map.getScreenCTM().inverse());
+ let k=0,best=Infinity;
+ data.route.forEach(([x,y],i)=>{const d=(x-pt.x)**2+(y-pt.y)**2;if(d<best){best=d;k=i}});
+ seekPath(k);
+});
+map.onkeydown=e=>{
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();seekPath(lastD+(e.key==='ArrowRight'?10:-10))}
+};
+id('play').onclick=start;
+id('compare').onclick=()=>{choose('exit',true);document.querySelector('.bar').scrollIntoView({block:'start'})};
+film.addEventListener('play',()=>{id('play').hidden=true;id('six').pause()});
+id('six').addEventListener('play',()=>{film.pause()});
+film.addEventListener('seeking',()=>{id('play').hidden=true});
+for(const evt of ['seeked','pause','timeupdate','ended'])film.addEventListener(evt,()=>{if(!pending)draw()});
+function frame(now,meta){
+ if(!pending&&!film.seeking)draw(meta.mediaTime);film.requestVideoFrameCallback(frame);
+}
+if(film.requestVideoFrameCallback)film.requestVideoFrameCallback(frame);
+else{function tick(){if(!film.paused&&!pending)draw();requestAnimationFrame(tick)}tick()}
+film.addEventListener('error',()=>{put('source','Open this page alongside the original MP4 files.');id('play').hidden=true});
+jumps();draw(0,true);
+</script>
+</body>
+</html>

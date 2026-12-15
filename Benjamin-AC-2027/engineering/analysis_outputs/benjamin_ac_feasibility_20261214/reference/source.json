@@ -1,0 +1,53 @@
+{
+  "boundary_and_fade": 288,
+  "grip_factor": 0.6225437130779028,
+  "hashes": {
+    "peaks.csv": "ada132ae29b0f0efec2327c70f0f635a048deec73871b66546d330b47831eb24",
+    "road_parameters.json": "4bd7f0c6b827fc4dccbcac194634e434d6f6f5275e1bf51fc29f44c070e2f8a5",
+    "scattered.csv": "0aa4188524166bb2de72d04ce37bd0a4bb5989fd0bfcc7bd47a2297d5639e50c"
+  },
+  "hi": [
+    1207.0,
+    0.2138028333693,
+    0.25,
+    0.06981317007977,
+    42.0
+  ],
+  "image": "sha256:bfbc03acd890b9ecdd082e424699a6072827b44834c2556f3872397d7fe14e52",
+  "lo": [
+    197.0,
+    -0.2138028333693,
+    -0.35,
+    0.0,
+    3.0
+  ],
+  "reference_inputs": {
+    "fit": {
+      "max_si": 4.993125912733376e-09,
+      "n": 2710,
+      "sha256": "2eab41b0fe0056aa27536594cdbe5267ac2faffdc671c2579150da9b62253ca8"
+    },
+    "road": {
+      "max_si": 4.994035407435149e-09,
+      "n": 2328,
+      "sha256": "08a1716e075dfde7398203c9bf45aac8d8aff2a773f90bc8c3f2a7cf48e3c56b"
+    }
+  },
+  "reference_script": "f83391df7675b70b09d0932bff1e939e322cbf0b17e9595b54d7a980704e8cfe",
+  "rf_manifest": "ca59b5e21b995cf104314bb6a4e5966fe17ab9139c0f5140ff51fd2b80dfa07a",
+  "rows": 8480,
+  "scaled_once": [
+    "PDX1",
+    "PDX2",
+    "PDY1",
+    "PDY2"
+  ],
+  "sources": {
+    "2027.yml": "dfd277922ab0f48b278ccae8403083922808e9fdbf26616edab3e4514da712db",
+    "Round9_Hoosier_43075_R20_16x7p5_10_7in_12psi_MF52_Hybrid.tir": "9e854e0c68ffe8533ceb5b266a0166dddfa80ea07f81c5ac18eaa0eff1831e0e",
+    "TransientSlip.mo": "4071d26df6b8d5577c091f17728369ac0ec1ecd96a19e23a00210f353c8bac93",
+    "tire.py": "f93070e109cfb6033c56e4ebf196c7f3a0b1059f782d1e960895b00a4c1453f0",
+    "vehicle_io.py": "0756fcd9848ba9415362c45a217630f4905c5c7deaca6786f3365485a074210e"
+  },
+  "within_declared_domain": 8192
+}

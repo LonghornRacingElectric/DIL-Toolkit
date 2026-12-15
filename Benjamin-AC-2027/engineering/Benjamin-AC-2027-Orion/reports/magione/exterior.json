@@ -1,0 +1,65 @@
+{
+  "audio_spread_max_ms": 0.0,
+  "audio_zero_to_launch_s": 1.54559,
+  "camera": "angles",
+  "crossing_times_s": [
+    1.74066210938
+  ],
+  "drive": "exterior",
+  "duplicate_intervals": [],
+  "duration": 53.599609375,
+  "frame_period_p01_p50_p99_ms": [
+    11.8385,
+    16.668,
+    17.5038
+  ],
+  "frame_placement_p99_ms": 2.7917,
+  "gain_db": 31.4,
+  "max_rpm": 6372.52636719,
+  "max_wheels_out": 0,
+  "native_samples": 3307,
+  "options": {
+    "blend": 0.24,
+    "delay": 0.0,
+    "fps": 180.0,
+    "lap": false,
+    "lat": 9.1,
+    "log": 12.0,
+    "long": 6.2,
+    "name": "angles01",
+    "record": true,
+    "seconds": 53.6,
+    "slow": 7.0,
+    "sound": true,
+    "stills": false,
+    "sun": -33.0,
+    "top": 138.0,
+    "view": "angles"
+  },
+  "original_first_frame": 45,
+  "original_stop_exclusive": 3285,
+  "peak_kmh": 140.4453125,
+  "published": {
+    "bytes": 316301737,
+    "duration": 54.0,
+    "frames": 3240,
+    "output_audio": {
+      "lufs": -16.5,
+      "peak": -4.0
+    },
+    "rate": 60,
+    "sha256": "ed815a27d8dd50eeb628112a15a8f5d2958eadc7bc74381e9fbd48ca97fc73c9"
+  },
+  "qpc_spread_p99_ms": 1.3827,
+  "raw_audio": {
+    "lufs": -47.9,
+    "peak": -35.0
+  },
+  "recorded_speed_median_error_kmh": 0.010508634601642086,
+  "render_frames": 9603,
+  "resolution": [
+    2560,
+    1440
+  ],
+  "source": "angles01"
+}

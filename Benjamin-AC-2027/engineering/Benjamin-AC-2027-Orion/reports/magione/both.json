@@ -1,0 +1,16 @@
+{
+  "audio": "Benjamin-cockpit.mp4",
+  "base": "Benjamin-cockpit.mp4",
+  "inset": "Benjamin-chase.mp4",
+  "output": {
+    "bytes": 167225117,
+    "duration": 100.5167,
+    "frames": 6031,
+    "output_audio": {
+      "lufs": -16.5,
+      "peak": -3.7
+    },
+    "rate": 60,
+    "sha256": "af748cf126b88bd19d9d5595e3d989f34041e5569e1acdc24488e3d74059da98"
+  }
+}

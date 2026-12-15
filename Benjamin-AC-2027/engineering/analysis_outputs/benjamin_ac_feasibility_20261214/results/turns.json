@@ -1,0 +1,160 @@
+{
+  "equal": "a0bd3ee77a3b7b9bf46630a21bd584187246908cdf83cf051f78aa3356f315eb",
+  "image": "sha256:bfbc03acd890b9ecdd082e424699a6072827b44834c2556f3872397d7fe14e52",
+  "max_residual": 1.4269472291880846e-11,
+  "note": "Directional perturbations of the extended BobSim reduced equilibrium, not AC predictions.",
+  "peaks": "4cc2e223848655a3a77df9b2a395b4a7391ca5ce69377f8139794d190dabaa2a",
+  "rf1_vs_extended": {
+    "max_abs_deg": 4.803632185475152,
+    "rms_deg": 2.424580999102901
+  },
+  "script": "49d94b94645d030138cd65cf08b4fea0d66f22d4267d0133c7accf40a79cf555",
+  "shape": "2eefe732ce4876d68200743e021e57144d95e52a76aaf220f7e9414832739acf",
+  "source": {
+    "differential": "a2407a68fdae06c0038a5542c7f553119b48e372d2f63bad87fa2523bb78af25",
+    "equations": "BobSim reduced 14 DOF, no aero",
+    "extension": "BobLib LSD law and lumped inertia with rigid shafts, MF52 aligning moment",
+    "script": "d16e08af83cbf44d4661e915663d274ce5dabb017ec74113749b8452f93e030e",
+    "source": "4e50f4e775d0013ce61e47b7a2557c00ec3a80a8ceb57061337e9c02b3174ee3",
+    "trim": "6a58b3ff512435909142f498d003e6c73872582bf1895a63d938353058044108"
+  },
+  "table": "e47ccc4fbb4fd56278bec8eac7b78b895f1c147e4d6cae2d47f3dc626976c9d3",
+  "trims": "aa7d8176e7fc1619464b0ca9716ac4e4448a0862e8e27ab1478af55dc6f51940",
+  "variants": {
+    "all_angle_110": {
+      "count": 13,
+      "max_abs_beta_deg": 0.18929257827714485,
+      "max_abs_deg": 0.46435089725449075,
+      "max_abs_roll_deg": 0.00012708673044348195,
+      "max_load_delta_N": 1.0566052596838063,
+      "rms_deg": 0.25659996525454815,
+      "worst_turn": "circle_R"
+    },
+    "equal_drive": {
+      "count": 13,
+      "max_abs_beta_deg": 0.17065957954673117,
+      "max_abs_deg": 2.250214742599134,
+      "max_abs_roll_deg": 0.006042082848670471,
+      "max_load_delta_N": 0.9503876872693127,
+      "rms_deg": 1.3166413240989474,
+      "worst_turn": "circle_R"
+    },
+    "even_fy_k": {
+      "count": 13,
+      "max_abs_beta_deg": 0.008035358806496085,
+      "max_abs_deg": 0.031139280646016232,
+      "max_abs_roll_deg": 6.827021949140644e-05,
+      "max_load_delta_N": 0.13391952813668695,
+      "rms_deg": 0.01074774403492372,
+      "worst_turn": "orbit_L"
+    },
+    "fixed_trail": {
+      "count": 13,
+      "max_abs_beta_deg": 0.013786421221854916,
+      "max_abs_deg": 0.13526345232982173,
+      "max_abs_roll_deg": 0.0001612839116051923,
+      "max_load_delta_N": 0.1459427829015567,
+      "rms_deg": 0.09194255339706728,
+      "worst_turn": "fast_L"
+    },
+    "front_angle_090": {
+      "count": 13,
+      "max_abs_beta_deg": 0.00291857349868907,
+      "max_abs_deg": 1.4840657079023458,
+      "max_abs_roll_deg": 0.0004334594533810243,
+      "max_load_delta_N": 0.17370510327941702,
+      "rms_deg": 0.951357083465512,
+      "worst_turn": "circle_R"
+    },
+    "front_angle_110": {
+      "count": 13,
+      "max_abs_beta_deg": 0.0027740841444852116,
+      "max_abs_deg": 1.2028786496411072,
+      "max_abs_roll_deg": 0.0003352764050856827,
+      "max_load_delta_N": 0.13949129456932496,
+      "rms_deg": 0.7753045709294519,
+      "worst_turn": "circle_R"
+    },
+    "load_trail": {
+      "count": 13,
+      "max_abs_beta_deg": 0.013416526380918836,
+      "max_abs_deg": 0.13164979365009177,
+      "max_abs_roll_deg": 0.00016446208304193854,
+      "max_load_delta_N": 0.14204493682530028,
+      "rms_deg": 0.08569402940624911,
+      "worst_turn": "fast_L"
+    },
+    "no_camber": {
+      "count": 13,
+      "max_abs_beta_deg": 0.07545203716928617,
+      "max_abs_deg": 0.1430650871626078,
+      "max_abs_roll_deg": 0.00019881392321052793,
+      "max_load_delta_N": 0.5442274678411536,
+      "rms_deg": 0.07645852138572981,
+      "worst_turn": "fast_R"
+    },
+    "no_mz": {
+      "count": 13,
+      "max_abs_beta_deg": 0.14184644973599392,
+      "max_abs_deg": 1.6402588772405409,
+      "max_abs_roll_deg": 0.0008458011373445595,
+      "max_load_delta_N": 0.8520297510006571,
+      "rms_deg": 0.9353281952510045,
+      "worst_turn": "circle_R"
+    },
+    "odd_fx_k": {
+      "count": 13,
+      "max_abs_beta_deg": 0.00019124294556149835,
+      "max_abs_deg": 0.0007683496594879102,
+      "max_abs_roll_deg": 1.325567094423441e-06,
+      "max_load_delta_N": 0.0018420586633851599,
+      "rms_deg": 0.0002926359365838988,
+      "worst_turn": "orbit_L"
+    },
+    "odd_fy_zero_camber": {
+      "count": 13,
+      "max_abs_beta_deg": 0.01521770817624235,
+      "max_abs_deg": 0.16738387036112812,
+      "max_abs_roll_deg": 2.253937128460226e-05,
+      "max_load_delta_N": 0.12323709810573291,
+      "rms_deg": 0.07663578568598757,
+      "worst_turn": "circle_R"
+    },
+    "one_term": {
+      "count": 13,
+      "max_abs_beta_deg": 0.028852171472678823,
+      "max_abs_deg": 0.05467967025254339,
+      "max_abs_roll_deg": 0.0001174540959907322,
+      "max_load_delta_N": 0.2410665170804691,
+      "rms_deg": 0.03727019767132874,
+      "worst_turn": "slow_L"
+    },
+    "same_shape": {
+      "count": 13,
+      "max_abs_beta_deg": 0.1352710345246808,
+      "max_abs_deg": 0.18674572941090162,
+      "max_abs_roll_deg": 0.00038300347010311597,
+      "max_load_delta_N": 1.3537199953156005,
+      "rms_deg": 0.08266208482626256,
+      "worst_turn": "circle_R"
+    },
+    "signed": {
+      "count": 13,
+      "max_abs_beta_deg": 0.0,
+      "max_abs_deg": 0.0,
+      "max_abs_roll_deg": 0.0,
+      "max_load_delta_N": 0.0,
+      "rms_deg": 0.0,
+      "worst_turn": "small_R"
+    },
+    "tapered": {
+      "count": 13,
+      "max_abs_beta_deg": 0.0010145651051779517,
+      "max_abs_deg": 0.03151652586036846,
+      "max_abs_roll_deg": 3.887199627605753e-05,
+      "max_load_delta_N": 0.019655178776019966,
+      "rms_deg": 0.012240508098495589,
+      "worst_turn": "circle_R"
+    }
+  }
+}

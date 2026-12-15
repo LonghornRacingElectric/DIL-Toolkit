@@ -1,0 +1,23 @@
+{
+  "author": "LHRe",
+  "city": "Austin",
+  "country": "USA",
+  "description": "Level practice area. 300 m marks each way, 15 m slalom, 9.125 and 25 m circles either side. Fixed flat dry surface. Single-car practice only.",
+  "geotags": [
+    "30.28",
+    "-97.73"
+  ],
+  "length": "600",
+  "name": "LHRe | Benjamin Dynamics Pad",
+  "pitboxes": "1",
+  "run": "both",
+  "tags": [
+    "testing",
+    "drift",
+    "practice",
+    "FSAE"
+  ],
+  "url": "",
+  "version": "1.0",
+  "width": "1600"
+}

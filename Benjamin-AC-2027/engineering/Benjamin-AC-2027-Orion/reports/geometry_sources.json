@@ -1,0 +1,85 @@
+{
+  "archives": {
+    "additional": {
+      "bytes": 49239371,
+      "name": "Orion_dash_light_steering_GLBs.zip",
+      "sha256": "49312c3abf244486f567679ef04b0399a8f8ac49f304444427f9965d797b9486",
+      "slack": "team CAD export"
+    },
+    "main": {
+      "bytes": 404205049,
+      "name": "Orion_BeamNG_export.zip",
+      "sha256": "de46a9e113246a601e1c248be6b24d7c019a469e0a31aa1cdd586cb72026af1a",
+      "slack": "team CAD export"
+    }
+  },
+  "glb": {
+    "dash": {
+      "archive_member": "25-BDY-1700-R3 (Dash Assembly).glb",
+      "bytes": 30882876,
+      "instanced_triangles": 543288,
+      "local_name": "25-BDY-1700-R3 (Dash Assembly).glb",
+      "primitives": 942,
+      "sha256": "5e3198a27b3343f330e36899dfa03cfe22a98874f3a6c5869a0458c99d5d57a2"
+    },
+    "main": {
+      "archive_member": "Orion_BeamNG.glb",
+      "bytes": 820187616,
+      "instanced_triangles": 22902156,
+      "local_name": "Orion_BeamNG_partial.glb",
+      "primitives": 2463,
+      "sha256": "0787addb4c03735b7be2fe0a0f8731914f8e43f9121393392d1793bb9be68857"
+    },
+    "rim": {
+      "archive_member": "25-BDY-1300-00 (Steering Wheel Assembly).glb",
+      "bytes": 12038228,
+      "instanced_triangles": 121296,
+      "local_name": "25-BDY-1300-00 (Steering Wheel Assembly).glb",
+      "primitives": 27,
+      "sha256": "2a18fad250bde0f3b07428f715f8a7140173da329df2b56ebb910724666b7600"
+    }
+  },
+  "sprockets": {
+    "26-PTN-3000-01-R2 (Driven Sprocket)-1": [
+      {
+        "coherence": 0.9994892613998149,
+        "count": 43,
+        "depth_mm": 0.5,
+        "vertices": 307
+      },
+      {
+        "coherence": 0.9774736793188928,
+        "count": 43,
+        "depth_mm": 1.5,
+        "vertices": 461
+      },
+      {
+        "coherence": 0.9570785477603336,
+        "count": 43,
+        "depth_mm": 2.5,
+        "vertices": 786
+      }
+    ],
+    "26-PTN-3100-06-R1 (Drive Sprocket)-1": [
+      {
+        "coherence": 0.9919020296753186,
+        "count": 13,
+        "depth_mm": 0.5,
+        "vertices": 2395
+      },
+      {
+        "coherence": 0.9858007324088951,
+        "count": 13,
+        "depth_mm": 1.5,
+        "vertices": 6855
+      },
+      {
+        "coherence": 0.9697577447604475,
+        "count": 13,
+        "depth_mm": 2.5,
+        "vertices": 8441
+      }
+    ]
+  },
+  "thread": "team CAD export"
+}

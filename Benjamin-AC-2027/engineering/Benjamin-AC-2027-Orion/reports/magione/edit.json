@@ -1,0 +1,166 @@
+{
+  "audio": "AC-only process loopback. Constant gain matching per source and 120 ms audio crossfades.",
+  "cuts": [
+    {
+      "camera": "angles",
+      "end_s": 4.1333,
+      "finish_frame": 248,
+      "source_in": 48,
+      "source_out_exclusive": 296,
+      "start_frame": 0,
+      "start_s": 0.0,
+      "take": "angles01"
+    },
+    {
+      "camera": "cockpit",
+      "end_s": 9.5333,
+      "finish_frame": 572,
+      "source_in": 295,
+      "source_out_exclusive": 619,
+      "start_frame": 248,
+      "start_s": 4.1333,
+      "take": "cockpit01"
+    },
+    {
+      "camera": "chase",
+      "end_s": 14.2,
+      "finish_frame": 852,
+      "source_in": 620,
+      "source_out_exclusive": 900,
+      "start_frame": 572,
+      "start_s": 9.5333,
+      "take": "chase02"
+    },
+    {
+      "camera": "angles",
+      "end_s": 17.5333,
+      "finish_frame": 1052,
+      "source_in": 900,
+      "source_out_exclusive": 1100,
+      "start_frame": 852,
+      "start_s": 14.2,
+      "take": "angles01"
+    },
+    {
+      "camera": "cockpit",
+      "end_s": 21.0333,
+      "finish_frame": 1262,
+      "source_in": 1099,
+      "source_out_exclusive": 1309,
+      "start_frame": 1052,
+      "start_s": 17.5333,
+      "take": "cockpit01"
+    },
+    {
+      "camera": "angles",
+      "end_s": 25.4,
+      "finish_frame": 1524,
+      "source_in": 1310,
+      "source_out_exclusive": 1572,
+      "start_frame": 1262,
+      "start_s": 21.0333,
+      "take": "angles01"
+    },
+    {
+      "camera": "chase",
+      "end_s": 28.8,
+      "finish_frame": 1728,
+      "source_in": 1572,
+      "source_out_exclusive": 1776,
+      "start_frame": 1524,
+      "start_s": 25.4,
+      "take": "chase02"
+    },
+    {
+      "camera": "cockpit",
+      "end_s": 32.6333,
+      "finish_frame": 1958,
+      "source_in": 1775,
+      "source_out_exclusive": 2005,
+      "start_frame": 1728,
+      "start_s": 28.8,
+      "take": "cockpit01"
+    },
+    {
+      "camera": "chase",
+      "end_s": 35.8667,
+      "finish_frame": 2152,
+      "source_in": 2006,
+      "source_out_exclusive": 2200,
+      "start_frame": 1958,
+      "start_s": 32.6333,
+      "take": "chase02"
+    },
+    {
+      "camera": "angles",
+      "end_s": 40.0,
+      "finish_frame": 2400,
+      "source_in": 2200,
+      "source_out_exclusive": 2448,
+      "start_frame": 2152,
+      "start_s": 35.8667,
+      "take": "angles01"
+    },
+    {
+      "camera": "cockpit",
+      "end_s": 44.0,
+      "finish_frame": 2640,
+      "source_in": 2447,
+      "source_out_exclusive": 2687,
+      "start_frame": 2400,
+      "start_s": 40.0,
+      "take": "cockpit01"
+    },
+    {
+      "camera": "angles",
+      "end_s": 47.5333,
+      "finish_frame": 2852,
+      "source_in": 2688,
+      "source_out_exclusive": 2900,
+      "start_frame": 2640,
+      "start_s": 44.0,
+      "take": "angles01"
+    },
+    {
+      "camera": "chase",
+      "end_s": 51.0333,
+      "finish_frame": 3062,
+      "source_in": 2900,
+      "source_out_exclusive": 3110,
+      "start_frame": 2852,
+      "start_s": 47.5333,
+      "take": "chase02"
+    }
+  ],
+  "output": {
+    "bytes": 156901952,
+    "duration": 51.0333,
+    "frames": 3062,
+    "output_audio": {
+      "lufs": -16.2,
+      "peak": -3.9
+    },
+    "rate": 60,
+    "sha256": "ace54fe599fa4e6d423ac4196facf87e5584208e3d4b5aaa2b952dff975a3ee2"
+  },
+  "synchronization": {
+    "angles": {
+      "path_max_m": 0.0294,
+      "path_p95_m": 0.0089,
+      "speed_max_kmh": 0.0961,
+      "speed_p95_kmh": 0.0414
+    },
+    "chase": {
+      "path_max_m": 0.176,
+      "path_p95_m": 0.007,
+      "speed_max_kmh": 0.0765,
+      "speed_p95_kmh": 0.0402
+    },
+    "cockpit": {
+      "path_max_m": 0.0,
+      "path_p95_m": 0.0,
+      "speed_max_kmh": 0.0,
+      "speed_p95_kmh": 0.0
+    }
+  }
+}

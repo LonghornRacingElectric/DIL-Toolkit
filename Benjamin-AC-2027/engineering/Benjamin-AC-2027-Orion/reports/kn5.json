@@ -1,0 +1,2587 @@
+{
+  "LOD_0": {
+    "bounds_m": [
+      [
+        -0.73025,
+        -0.005624,
+        -1.070695
+      ],
+      [
+        0.73025,
+        1.114435,
+        1.801263
+      ]
+    ],
+    "bytes": 6139558,
+    "file": "lhre_benjamin27_r20.kn5",
+    "geometry": {
+      "all": {
+        "meshes": 39,
+        "triangles": 58901,
+        "vertices": 72574
+      },
+      "driver": {
+        "meshes": 28,
+        "triangles": 53826,
+        "vertices": 67656
+      },
+      "externalHR": {
+        "meshes": 36,
+        "triangles": 58063,
+        "vertices": 71254
+      },
+      "externalLR": {
+        "meshes": 35,
+        "triangles": 52697,
+        "vertices": 65186
+      }
+    },
+    "materials": 15,
+    "meshes": {
+      "B27_BICEPS_L_trim": {
+        "high": false,
+        "low": false,
+        "material": "trim",
+        "pilot": true,
+        "triangles": 180,
+        "vertices": 144
+      },
+      "B27_BICEPS_R_trim": {
+        "high": false,
+        "low": false,
+        "material": "trim",
+        "pilot": true,
+        "triangles": 180,
+        "vertices": 144
+      },
+      "B27_MIRROR_L": {
+        "high": false,
+        "low": false,
+        "material": "mirror",
+        "pilot": false,
+        "triangles": 22,
+        "vertices": 24
+      },
+      "B27_MIRROR_R": {
+        "high": false,
+        "low": false,
+        "material": "mirror",
+        "pilot": false,
+        "triangles": 22,
+        "vertices": 24
+      },
+      "B27_PILOT_alloy": {
+        "high": false,
+        "low": false,
+        "material": "alloy",
+        "pilot": true,
+        "triangles": 24,
+        "vertices": 48
+      },
+      "B27_PILOT_fabric": {
+        "high": false,
+        "low": false,
+        "material": "fabric",
+        "pilot": true,
+        "triangles": 786,
+        "vertices": 937
+      },
+      "B27_PILOT_helmet": {
+        "high": false,
+        "low": false,
+        "material": "helmet",
+        "pilot": true,
+        "triangles": 1907,
+        "vertices": 1433
+      },
+      "B27_PILOT_trim": {
+        "high": false,
+        "low": false,
+        "material": "trim",
+        "pilot": true,
+        "triangles": 192,
+        "vertices": 200
+      },
+      "B27_WRIST_L_trim": {
+        "high": false,
+        "low": false,
+        "material": "trim",
+        "pilot": true,
+        "triangles": 484,
+        "vertices": 346
+      },
+      "B27_WRIST_R_trim": {
+        "high": false,
+        "low": false,
+        "material": "trim",
+        "pilot": true,
+        "triangles": 484,
+        "vertices": 346
+      },
+      "BENJAMIN_DISPLAY_HR": {
+        "high": true,
+        "low": false,
+        "material": "dash",
+        "pilot": false,
+        "triangles": 2,
+        "vertices": 4
+      },
+      "BENJAMIN_DISPLAY_LR": {
+        "high": false,
+        "low": true,
+        "material": "dash",
+        "pilot": false,
+        "triangles": 2,
+        "vertices": 4
+      },
+      "CHASSIS_alloy": {
+        "high": false,
+        "low": false,
+        "material": "alloy",
+        "pilot": false,
+        "triangles": 5788,
+        "vertices": 9569
+      },
+      "CHASSIS_blade": {
+        "high": false,
+        "low": false,
+        "material": "blade",
+        "pilot": false,
+        "triangles": 248,
+        "vertices": 276
+      },
+      "CHASSIS_carbon": {
+        "high": false,
+        "low": false,
+        "material": "carbon",
+        "pilot": false,
+        "triangles": 4702,
+        "vertices": 5365
+      },
+      "CHASSIS_frontPlate": {
+        "high": false,
+        "low": false,
+        "material": "frontPlate",
+        "pilot": false,
+        "triangles": 20,
+        "vertices": 24
+      },
+      "CHASSIS_light": {
+        "high": false,
+        "low": false,
+        "material": "light",
+        "pilot": false,
+        "triangles": 12,
+        "vertices": 24
+      },
+      "CHASSIS_plate": {
+        "high": false,
+        "low": false,
+        "material": "plate",
+        "pilot": false,
+        "triangles": 105,
+        "vertices": 109
+      },
+      "CHASSIS_podPlate": {
+        "high": false,
+        "low": false,
+        "material": "podPlate",
+        "pilot": false,
+        "triangles": 23,
+        "vertices": 27
+      },
+      "CHASSIS_side": {
+        "high": false,
+        "low": false,
+        "material": "side",
+        "pilot": false,
+        "triangles": 1438,
+        "vertices": 870
+      },
+      "CHASSIS_top": {
+        "high": false,
+        "low": false,
+        "material": "top",
+        "pilot": false,
+        "triangles": 953,
+        "vertices": 570
+      },
+      "CHASSIS_trim": {
+        "high": false,
+        "low": false,
+        "material": "trim",
+        "pilot": false,
+        "triangles": 17395,
+        "vertices": 24913
+      },
+      "COCKPIT_HR_trim": {
+        "high": true,
+        "low": false,
+        "material": "trim",
+        "pilot": false,
+        "triangles": 1908,
+        "vertices": 2910
+      },
+      "COCKPIT_LR_trim": {
+        "high": false,
+        "low": true,
+        "material": "trim",
+        "pilot": false,
+        "triangles": 186,
+        "vertices": 311
+      },
+      "STEER_HR_carbon": {
+        "high": true,
+        "low": false,
+        "material": "carbon",
+        "pilot": false,
+        "triangles": 1170,
+        "vertices": 1183
+      },
+      "STEER_HR_trim": {
+        "high": true,
+        "low": false,
+        "material": "trim",
+        "pilot": false,
+        "triangles": 3124,
+        "vertices": 3291
+      },
+      "STEER_LR_trim": {
+        "high": false,
+        "low": true,
+        "material": "trim",
+        "pilot": false,
+        "triangles": 650,
+        "vertices": 1005
+      },
+      "SUSP_LF_alloy": {
+        "high": false,
+        "low": false,
+        "material": "alloy",
+        "pilot": false,
+        "triangles": 422,
+        "vertices": 764
+      },
+      "SUSP_LR_alloy": {
+        "high": false,
+        "low": false,
+        "material": "alloy",
+        "pilot": false,
+        "triangles": 244,
+        "vertices": 469
+      },
+      "SUSP_RF_alloy": {
+        "high": false,
+        "low": false,
+        "material": "alloy",
+        "pilot": false,
+        "triangles": 422,
+        "vertices": 794
+      },
+      "SUSP_RR_alloy": {
+        "high": false,
+        "low": false,
+        "material": "alloy",
+        "pilot": false,
+        "triangles": 244,
+        "vertices": 443
+      },
+      "WHEEL_LF_alloy": {
+        "high": false,
+        "low": false,
+        "material": "alloy",
+        "pilot": false,
+        "triangles": 2014,
+        "vertices": 2868
+      },
+      "WHEEL_LF_sidewall": {
+        "high": false,
+        "low": false,
+        "material": "sidewall",
+        "pilot": false,
+        "triangles": 1904,
+        "vertices": 1120
+      },
+      "WHEEL_LR_alloy": {
+        "high": false,
+        "low": false,
+        "material": "alloy",
+        "pilot": false,
+        "triangles": 1908,
+        "vertices": 2847
+      },
+      "WHEEL_LR_sidewall": {
+        "high": false,
+        "low": false,
+        "material": "sidewall",
+        "pilot": false,
+        "triangles": 1904,
+        "vertices": 1120
+      },
+      "WHEEL_RF_alloy": {
+        "high": false,
+        "low": false,
+        "material": "alloy",
+        "pilot": false,
+        "triangles": 2120,
+        "vertices": 2966
+      },
+      "WHEEL_RF_sidewall": {
+        "high": false,
+        "low": false,
+        "material": "sidewall",
+        "pilot": false,
+        "triangles": 1904,
+        "vertices": 1120
+      },
+      "WHEEL_RR_alloy": {
+        "high": false,
+        "low": false,
+        "material": "alloy",
+        "pilot": false,
+        "triangles": 1904,
+        "vertices": 2842
+      },
+      "WHEEL_RR_sidewall": {
+        "high": false,
+        "low": false,
+        "material": "sidewall",
+        "pilot": false,
+        "triangles": 1904,
+        "vertices": 1120
+      }
+    },
+    "mipchains": {
+      "alloy.dds": [
+        256,
+        128,
+        9
+      ],
+      "blade.dds": [
+        1024,
+        256,
+        11
+      ],
+      "carbon.dds": [
+        128,
+        128,
+        8
+      ],
+      "dash.dds": [
+        512,
+        256,
+        10
+      ],
+      "fabric.dds": [
+        256,
+        128,
+        9
+      ],
+      "frontPlate.dds": [
+        512,
+        256,
+        10
+      ],
+      "helmet.dds": [
+        512,
+        256,
+        10
+      ],
+      "light.dds": [
+        8,
+        8,
+        4
+      ],
+      "mirror.dds": [
+        8,
+        8,
+        4
+      ],
+      "plate.dds": [
+        512,
+        512,
+        10
+      ],
+      "podPlate.dds": [
+        512,
+        256,
+        10
+      ],
+      "rubber_blur.dds": [
+        256,
+        256,
+        9
+      ],
+      "rubber_dirt.dds": [
+        8,
+        8,
+        4
+      ],
+      "rubber_normal.dds": [
+        8,
+        8,
+        4
+      ],
+      "side.dds": [
+        1024,
+        1024,
+        11
+      ],
+      "sidewall.dds": [
+        512,
+        512,
+        10
+      ],
+      "top.dds": [
+        512,
+        1024,
+        11
+      ],
+      "trim.dds": [
+        256,
+        128,
+        9
+      ]
+    },
+    "nodes": [
+      "B27_BICEPS_L",
+      "B27_BICEPS_R",
+      "B27_PILOT",
+      "B27_WRIST_L",
+      "B27_WRIST_R",
+      "CHASSIS",
+      "COCKPIT_HR",
+      "COCKPIT_LR",
+      "FBX: Scene",
+      "FUEL_CAP",
+      "STEER_HR",
+      "STEER_LR",
+      "SUSP_LF",
+      "SUSP_LR",
+      "SUSP_RF",
+      "SUSP_RR",
+      "WHEEL_LF",
+      "WHEEL_LR",
+      "WHEEL_RF",
+      "WHEEL_RR"
+    ],
+    "sha256": "c00c85f38cd2ba2a6df1b95af897b25bc9c21b536d8e1d0eaa4d00770d692b3b",
+    "shaders": {
+      "alloy": {
+        "resources": {
+          "txDiffuse": "alloy.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "blade": {
+        "resources": {
+          "txDiffuse": "blade.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "carbon": {
+        "resources": {
+          "txDiffuse": "carbon.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "dash": {
+        "resources": {
+          "txDiffuse": "dash.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "fabric": {
+        "resources": {
+          "txDiffuse": "fabric.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "frontPlate": {
+        "resources": {
+          "txDiffuse": "frontPlate.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "helmet": {
+        "resources": {
+          "txDiffuse": "helmet.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "light": {
+        "resources": {
+          "txDiffuse": "light.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "mirror": {
+        "resources": {
+          "txDiffuse": "mirror.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "plate": {
+        "resources": {
+          "txDiffuse": "plate.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "podPlate": {
+        "resources": {
+          "txDiffuse": "podPlate.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "side": {
+        "resources": {
+          "txDiffuse": "side.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "sidewall": {
+        "resources": {
+          "txBlur": "rubber_blur.dds",
+          "txDiffuse": "sidewall.dds",
+          "txDirty": "rubber_dirt.dds",
+          "txNormal": "rubber_normal.dds",
+          "txNormalBlur": "rubber_normal.dds"
+        },
+        "shader": "ksTyres"
+      },
+      "top": {
+        "resources": {
+          "txDiffuse": "top.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "trim": {
+        "resources": {
+          "txDiffuse": "trim.dds"
+        },
+        "shader": "ksPerPixel"
+      }
+    },
+    "textures": 2581592
+  },
+  "LOD_1": {
+    "bounds_m": [
+      [
+        -0.73025,
+        -0.005624,
+        -1.070695
+      ],
+      [
+        0.73025,
+        1.114435,
+        1.801248
+      ]
+    ],
+    "bytes": 3571509,
+    "file": "lhre_benjamin27_r20_lod_b.kn5",
+    "geometry": {
+      "all": {
+        "meshes": 38,
+        "triangles": 27280,
+        "vertices": 36391
+      },
+      "driver": {
+        "meshes": 28,
+        "triangles": 24701,
+        "vertices": 33524
+      },
+      "externalHR": {
+        "meshes": 35,
+        "triangles": 26442,
+        "vertices": 35071
+      },
+      "externalLR": {
+        "meshes": 34,
+        "triangles": 26234,
+        "vertices": 34857
+      }
+    },
+    "materials": 15,
+    "meshes": {
+      "B27_BICEPS_L_trim": {
+        "high": false,
+        "low": false,
+        "material": "trim",
+        "pilot": true,
+        "triangles": 96,
+        "vertices": 74
+      },
+      "B27_BICEPS_R_trim": {
+        "high": false,
+        "low": false,
+        "material": "trim",
+        "pilot": true,
+        "triangles": 96,
+        "vertices": 74
+      },
+      "B27_MIRROR_L": {
+        "high": false,
+        "low": false,
+        "material": "mirror",
+        "pilot": false,
+        "triangles": 22,
+        "vertices": 24
+      },
+      "B27_MIRROR_R": {
+        "high": false,
+        "low": false,
+        "material": "mirror",
+        "pilot": false,
+        "triangles": 22,
+        "vertices": 24
+      },
+      "B27_PILOT_alloy": {
+        "high": false,
+        "low": false,
+        "material": "alloy",
+        "pilot": true,
+        "triangles": 24,
+        "vertices": 48
+      },
+      "B27_PILOT_fabric": {
+        "high": false,
+        "low": false,
+        "material": "fabric",
+        "pilot": true,
+        "triangles": 466,
+        "vertices": 554
+      },
+      "B27_PILOT_helmet": {
+        "high": false,
+        "low": false,
+        "material": "helmet",
+        "pilot": true,
+        "triangles": 739,
+        "vertices": 569
+      },
+      "B27_WRIST_L_trim": {
+        "high": false,
+        "low": false,
+        "material": "trim",
+        "pilot": true,
+        "triangles": 160,
+        "vertices": 114
+      },
+      "B27_WRIST_R_trim": {
+        "high": false,
+        "low": false,
+        "material": "trim",
+        "pilot": true,
+        "triangles": 160,
+        "vertices": 114
+      },
+      "BENJAMIN_DISPLAY_HR": {
+        "high": true,
+        "low": false,
+        "material": "dash",
+        "pilot": false,
+        "triangles": 2,
+        "vertices": 4
+      },
+      "BENJAMIN_DISPLAY_LR": {
+        "high": false,
+        "low": true,
+        "material": "dash",
+        "pilot": false,
+        "triangles": 2,
+        "vertices": 4
+      },
+      "CHASSIS_alloy": {
+        "high": false,
+        "low": false,
+        "material": "alloy",
+        "pilot": false,
+        "triangles": 2707,
+        "vertices": 4653
+      },
+      "CHASSIS_blade": {
+        "high": false,
+        "low": false,
+        "material": "blade",
+        "pilot": false,
+        "triangles": 134,
+        "vertices": 156
+      },
+      "CHASSIS_carbon": {
+        "high": false,
+        "low": false,
+        "material": "carbon",
+        "pilot": false,
+        "triangles": 2497,
+        "vertices": 3016
+      },
+      "CHASSIS_frontPlate": {
+        "high": false,
+        "low": false,
+        "material": "frontPlate",
+        "pilot": false,
+        "triangles": 12,
+        "vertices": 16
+      },
+      "CHASSIS_light": {
+        "high": false,
+        "low": false,
+        "material": "light",
+        "pilot": false,
+        "triangles": 12,
+        "vertices": 24
+      },
+      "CHASSIS_plate": {
+        "high": false,
+        "low": false,
+        "material": "plate",
+        "pilot": false,
+        "triangles": 58,
+        "vertices": 62
+      },
+      "CHASSIS_podPlate": {
+        "high": false,
+        "low": false,
+        "material": "podPlate",
+        "pilot": false,
+        "triangles": 12,
+        "vertices": 16
+      },
+      "CHASSIS_side": {
+        "high": false,
+        "low": false,
+        "material": "side",
+        "pilot": false,
+        "triangles": 574,
+        "vertices": 376
+      },
+      "CHASSIS_top": {
+        "high": false,
+        "low": false,
+        "material": "top",
+        "pilot": false,
+        "triangles": 459,
+        "vertices": 273
+      },
+      "CHASSIS_trim": {
+        "high": false,
+        "low": false,
+        "material": "trim",
+        "pilot": false,
+        "triangles": 9364,
+        "vertices": 14344
+      },
+      "COCKPIT_HR_trim": {
+        "high": true,
+        "low": false,
+        "material": "trim",
+        "pilot": false,
+        "triangles": 394,
+        "vertices": 525
+      },
+      "COCKPIT_LR_trim": {
+        "high": false,
+        "low": true,
+        "material": "trim",
+        "pilot": false,
+        "triangles": 186,
+        "vertices": 311
+      },
+      "STEER_HR_carbon": {
+        "high": true,
+        "low": false,
+        "material": "carbon",
+        "pilot": false,
+        "triangles": 130,
+        "vertices": 209
+      },
+      "STEER_HR_trim": {
+        "high": true,
+        "low": false,
+        "material": "trim",
+        "pilot": false,
+        "triangles": 520,
+        "vertices": 796
+      },
+      "STEER_LR_trim": {
+        "high": false,
+        "low": true,
+        "material": "trim",
+        "pilot": false,
+        "triangles": 650,
+        "vertices": 1005
+      },
+      "SUSP_LF_alloy": {
+        "high": false,
+        "low": false,
+        "material": "alloy",
+        "pilot": false,
+        "triangles": 212,
+        "vertices": 427
+      },
+      "SUSP_LR_alloy": {
+        "high": false,
+        "low": false,
+        "material": "alloy",
+        "pilot": false,
+        "triangles": 110,
+        "vertices": 220
+      },
+      "SUSP_RF_alloy": {
+        "high": false,
+        "low": false,
+        "material": "alloy",
+        "pilot": false,
+        "triangles": 216,
+        "vertices": 406
+      },
+      "SUSP_RR_alloy": {
+        "high": false,
+        "low": false,
+        "material": "alloy",
+        "pilot": false,
+        "triangles": 118,
+        "vertices": 227
+      },
+      "WHEEL_LF_alloy": {
+        "high": false,
+        "low": false,
+        "material": "alloy",
+        "pilot": false,
+        "triangles": 968,
+        "vertices": 1421
+      },
+      "WHEEL_LF_sidewall": {
+        "high": false,
+        "low": false,
+        "material": "sidewall",
+        "pilot": false,
+        "triangles": 832,
+        "vertices": 512
+      },
+      "WHEEL_LR_alloy": {
+        "high": false,
+        "low": false,
+        "material": "alloy",
+        "pilot": false,
+        "triangles": 906,
+        "vertices": 1410
+      },
+      "WHEEL_LR_sidewall": {
+        "high": false,
+        "low": false,
+        "material": "sidewall",
+        "pilot": false,
+        "triangles": 832,
+        "vertices": 512
+      },
+      "WHEEL_RF_alloy": {
+        "high": false,
+        "low": false,
+        "material": "alloy",
+        "pilot": false,
+        "triangles": 1020,
+        "vertices": 1453
+      },
+      "WHEEL_RF_sidewall": {
+        "high": false,
+        "low": false,
+        "material": "sidewall",
+        "pilot": false,
+        "triangles": 832,
+        "vertices": 512
+      },
+      "WHEEL_RR_alloy": {
+        "high": false,
+        "low": false,
+        "material": "alloy",
+        "pilot": false,
+        "triangles": 904,
+        "vertices": 1394
+      },
+      "WHEEL_RR_sidewall": {
+        "high": false,
+        "low": false,
+        "material": "sidewall",
+        "pilot": false,
+        "triangles": 832,
+        "vertices": 512
+      }
+    },
+    "mipchains": {
+      "alloy.dds": [
+        256,
+        128,
+        9
+      ],
+      "blade.dds": [
+        512,
+        128,
+        10
+      ],
+      "carbon.dds": [
+        64,
+        64,
+        7
+      ],
+      "dash.dds": [
+        8,
+        8,
+        4
+      ],
+      "fabric.dds": [
+        256,
+        128,
+        9
+      ],
+      "frontPlate.dds": [
+        256,
+        128,
+        9
+      ],
+      "helmet.dds": [
+        256,
+        128,
+        9
+      ],
+      "light.dds": [
+        8,
+        8,
+        4
+      ],
+      "mirror.dds": [
+        8,
+        8,
+        4
+      ],
+      "plate.dds": [
+        256,
+        256,
+        9
+      ],
+      "podPlate.dds": [
+        256,
+        128,
+        9
+      ],
+      "rubber_blur.dds": [
+        64,
+        64,
+        7
+      ],
+      "rubber_dirt.dds": [
+        8,
+        8,
+        4
+      ],
+      "rubber_normal.dds": [
+        8,
+        8,
+        4
+      ],
+      "side.dds": [
+        512,
+        512,
+        10
+      ],
+      "sidewall.dds": [
+        256,
+        256,
+        9
+      ],
+      "top.dds": [
+        256,
+        512,
+        10
+      ],
+      "trim.dds": [
+        256,
+        128,
+        9
+      ]
+    },
+    "nodes": [
+      "B27_BICEPS_L",
+      "B27_BICEPS_R",
+      "B27_PILOT",
+      "B27_WRIST_L",
+      "B27_WRIST_R",
+      "CHASSIS",
+      "COCKPIT_HR",
+      "COCKPIT_LR",
+      "FBX: Scene",
+      "FUEL_CAP",
+      "STEER_HR",
+      "STEER_LR",
+      "SUSP_LF",
+      "SUSP_LR",
+      "SUSP_RF",
+      "SUSP_RR",
+      "WHEEL_LF",
+      "WHEEL_LR",
+      "WHEEL_RF",
+      "WHEEL_RR"
+    ],
+    "sha256": "aac1d83f7cbd51b23509c8e43b52d597da86beab995a8308bbc6b7822ca921f7",
+    "shaders": {
+      "alloy": {
+        "resources": {
+          "txDiffuse": "alloy.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "blade": {
+        "resources": {
+          "txDiffuse": "blade.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "carbon": {
+        "resources": {
+          "txDiffuse": "carbon.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "dash": {
+        "resources": {
+          "txDiffuse": "dash.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "fabric": {
+        "resources": {
+          "txDiffuse": "fabric.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "frontPlate": {
+        "resources": {
+          "txDiffuse": "frontPlate.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "helmet": {
+        "resources": {
+          "txDiffuse": "helmet.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "light": {
+        "resources": {
+          "txDiffuse": "light.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "mirror": {
+        "resources": {
+          "txDiffuse": "mirror.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "plate": {
+        "resources": {
+          "txDiffuse": "plate.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "podPlate": {
+        "resources": {
+          "txDiffuse": "podPlate.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "side": {
+        "resources": {
+          "txDiffuse": "side.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "sidewall": {
+        "resources": {
+          "txBlur": "rubber_blur.dds",
+          "txDiffuse": "sidewall.dds",
+          "txDirty": "rubber_dirt.dds",
+          "txNormal": "rubber_normal.dds",
+          "txNormalBlur": "rubber_normal.dds"
+        },
+        "shader": "ksTyres"
+      },
+      "top": {
+        "resources": {
+          "txDiffuse": "top.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "trim": {
+        "resources": {
+          "txDiffuse": "trim.dds"
+        },
+        "shader": "ksPerPixel"
+      }
+    },
+    "textures": 1795392
+  },
+  "LOD_2": {
+    "bounds_m": [
+      [
+        -0.73025,
+        -0.005624,
+        -1.070695
+      ],
+      [
+        0.73025,
+        1.11304,
+        1.801117
+      ]
+    ],
+    "bytes": 1376090,
+    "file": "lhre_benjamin27_r20_lod_c.kn5",
+    "geometry": {
+      "all": {
+        "meshes": 23,
+        "triangles": 7979,
+        "vertices": 11435
+      },
+      "driver": {
+        "meshes": 17,
+        "triangles": 7343,
+        "vertices": 10799
+      },
+      "externalHR": {
+        "meshes": 23,
+        "triangles": 7979,
+        "vertices": 11435
+      },
+      "externalLR": {
+        "meshes": 23,
+        "triangles": 7979,
+        "vertices": 11435
+      }
+    },
+    "materials": 11,
+    "meshes": {
+      "B27_BICEPS_L_trim": {
+        "high": false,
+        "low": false,
+        "material": "trim",
+        "pilot": true,
+        "triangles": 60,
+        "vertices": 50
+      },
+      "B27_BICEPS_R_trim": {
+        "high": false,
+        "low": false,
+        "material": "trim",
+        "pilot": true,
+        "triangles": 60,
+        "vertices": 50
+      },
+      "B27_PILOT_helmet": {
+        "high": false,
+        "low": false,
+        "material": "helmet",
+        "pilot": true,
+        "triangles": 210,
+        "vertices": 183
+      },
+      "B27_PILOT_trim": {
+        "high": false,
+        "low": false,
+        "material": "trim",
+        "pilot": true,
+        "triangles": 114,
+        "vertices": 205
+      },
+      "B27_WRIST_L_trim": {
+        "high": false,
+        "low": false,
+        "material": "trim",
+        "pilot": true,
+        "triangles": 96,
+        "vertices": 74
+      },
+      "B27_WRIST_R_trim": {
+        "high": false,
+        "low": false,
+        "material": "trim",
+        "pilot": true,
+        "triangles": 96,
+        "vertices": 74
+      },
+      "CHASSIS_blade": {
+        "high": false,
+        "low": false,
+        "material": "blade",
+        "pilot": false,
+        "triangles": 54,
+        "vertices": 62
+      },
+      "CHASSIS_carbon": {
+        "high": false,
+        "low": false,
+        "material": "carbon",
+        "pilot": false,
+        "triangles": 1017,
+        "vertices": 1279
+      },
+      "CHASSIS_frontPlate": {
+        "high": false,
+        "low": false,
+        "material": "frontPlate",
+        "pilot": false,
+        "triangles": 4,
+        "vertices": 8
+      },
+      "CHASSIS_light": {
+        "high": false,
+        "low": false,
+        "material": "light",
+        "pilot": false,
+        "triangles": 12,
+        "vertices": 24
+      },
+      "CHASSIS_plate": {
+        "high": false,
+        "low": false,
+        "material": "plate",
+        "pilot": false,
+        "triangles": 43,
+        "vertices": 47
+      },
+      "CHASSIS_podPlate": {
+        "high": false,
+        "low": false,
+        "material": "podPlate",
+        "pilot": false,
+        "triangles": 8,
+        "vertices": 12
+      },
+      "CHASSIS_side": {
+        "high": false,
+        "low": false,
+        "material": "side",
+        "pilot": false,
+        "triangles": 230,
+        "vertices": 167
+      },
+      "CHASSIS_top": {
+        "high": false,
+        "low": false,
+        "material": "top",
+        "pilot": false,
+        "triangles": 169,
+        "vertices": 108
+      },
+      "CHASSIS_trim": {
+        "high": false,
+        "low": false,
+        "material": "trim",
+        "pilot": false,
+        "triangles": 3184,
+        "vertices": 6072
+      },
+      "WHEEL_LF_sidewall": {
+        "high": false,
+        "low": false,
+        "material": "sidewall",
+        "pilot": false,
+        "triangles": 360,
+        "vertices": 240
+      },
+      "WHEEL_LF_trim": {
+        "high": false,
+        "low": false,
+        "material": "trim",
+        "pilot": false,
+        "triangles": 298,
+        "vertices": 508
+      },
+      "WHEEL_LR_sidewall": {
+        "high": false,
+        "low": false,
+        "material": "sidewall",
+        "pilot": false,
+        "triangles": 360,
+        "vertices": 240
+      },
+      "WHEEL_LR_trim": {
+        "high": false,
+        "low": false,
+        "material": "trim",
+        "pilot": false,
+        "triangles": 292,
+        "vertices": 508
+      },
+      "WHEEL_RF_sidewall": {
+        "high": false,
+        "low": false,
+        "material": "sidewall",
+        "pilot": false,
+        "triangles": 360,
+        "vertices": 240
+      },
+      "WHEEL_RF_trim": {
+        "high": false,
+        "low": false,
+        "material": "trim",
+        "pilot": false,
+        "triangles": 296,
+        "vertices": 535
+      },
+      "WHEEL_RR_sidewall": {
+        "high": false,
+        "low": false,
+        "material": "sidewall",
+        "pilot": false,
+        "triangles": 360,
+        "vertices": 240
+      },
+      "WHEEL_RR_trim": {
+        "high": false,
+        "low": false,
+        "material": "trim",
+        "pilot": false,
+        "triangles": 296,
+        "vertices": 509
+      }
+    },
+    "mipchains": {
+      "blade.dds": [
+        256,
+        64,
+        9
+      ],
+      "carbon.dds": [
+        32,
+        32,
+        6
+      ],
+      "frontPlate.dds": [
+        128,
+        64,
+        8
+      ],
+      "helmet.dds": [
+        128,
+        64,
+        8
+      ],
+      "light.dds": [
+        8,
+        8,
+        4
+      ],
+      "plate.dds": [
+        128,
+        128,
+        8
+      ],
+      "podPlate.dds": [
+        128,
+        64,
+        8
+      ],
+      "rubber_blur.dds": [
+        64,
+        64,
+        7
+      ],
+      "rubber_dirt.dds": [
+        8,
+        8,
+        4
+      ],
+      "rubber_normal.dds": [
+        8,
+        8,
+        4
+      ],
+      "side.dds": [
+        256,
+        256,
+        9
+      ],
+      "sidewall.dds": [
+        128,
+        128,
+        8
+      ],
+      "top.dds": [
+        128,
+        256,
+        9
+      ],
+      "trim.dds": [
+        256,
+        128,
+        9
+      ]
+    },
+    "nodes": [
+      "B27_BICEPS_L",
+      "B27_BICEPS_R",
+      "B27_PILOT",
+      "B27_WRIST_L",
+      "B27_WRIST_R",
+      "CHASSIS",
+      "COCKPIT_HR",
+      "COCKPIT_LR",
+      "FBX: Scene",
+      "FUEL_CAP",
+      "STEER_HR",
+      "STEER_LR",
+      "SUSP_LF",
+      "SUSP_LR",
+      "SUSP_RF",
+      "SUSP_RR",
+      "WHEEL_LF",
+      "WHEEL_LR",
+      "WHEEL_RF",
+      "WHEEL_RR"
+    ],
+    "sha256": "00d561f6b6d543a54acd953ee790ccc553dc4f979a71c4a5fd97408e3a883fea",
+    "shaders": {
+      "blade": {
+        "resources": {
+          "txDiffuse": "blade.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "carbon": {
+        "resources": {
+          "txDiffuse": "carbon.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "frontPlate": {
+        "resources": {
+          "txDiffuse": "frontPlate.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "helmet": {
+        "resources": {
+          "txDiffuse": "helmet.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "light": {
+        "resources": {
+          "txDiffuse": "light.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "plate": {
+        "resources": {
+          "txDiffuse": "plate.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "podPlate": {
+        "resources": {
+          "txDiffuse": "podPlate.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "side": {
+        "resources": {
+          "txDiffuse": "side.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "sidewall": {
+        "resources": {
+          "txBlur": "rubber_blur.dds",
+          "txDiffuse": "sidewall.dds",
+          "txDirty": "rubber_dirt.dds",
+          "txNormal": "rubber_normal.dds",
+          "txNormalBlur": "rubber_normal.dds"
+        },
+        "shader": "ksTyres"
+      },
+      "top": {
+        "resources": {
+          "txDiffuse": "top.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "trim": {
+        "resources": {
+          "txDiffuse": "trim.dds"
+        },
+        "shader": "ksPerPixel"
+      }
+    },
+    "textures": 816572
+  },
+  "baseline": {
+    "bounds_m": [
+      [
+        -0.7325,
+        -0.005624,
+        -1.009
+      ],
+      [
+        0.7325,
+        1.105113,
+        1.362
+      ]
+    ],
+    "bytes": 2819535,
+    "file": "lhre_benjamin27_r20.kn5",
+    "geometry": {
+      "all": {
+        "meshes": 89,
+        "triangles": 29982,
+        "vertices": 26596
+      },
+      "driver": {
+        "meshes": 61,
+        "triangles": 19456,
+        "vertices": 19590
+      },
+      "externalHR": {
+        "meshes": 84,
+        "triangles": 29460,
+        "vertices": 26024
+      },
+      "externalLR": {
+        "meshes": 84,
+        "triangles": 29460,
+        "vertices": 26024
+      }
+    },
+    "materials": 26,
+    "meshes": {
+      "ARM_L": {
+        "high": false,
+        "low": false,
+        "material": "suit",
+        "pilot": true,
+        "triangles": 456,
+        "vertices": 278
+      },
+      "ARM_R": {
+        "high": false,
+        "low": false,
+        "material": "suit",
+        "pilot": true,
+        "triangles": 456,
+        "vertices": 278
+      },
+      "B27_MIRROR_L": {
+        "high": false,
+        "low": false,
+        "material": "mirror",
+        "pilot": false,
+        "triangles": 34,
+        "vertices": 36
+      },
+      "B27_MIRROR_R": {
+        "high": false,
+        "low": false,
+        "material": "mirror",
+        "pilot": false,
+        "triangles": 34,
+        "vertices": 36
+      },
+      "BAND_L": {
+        "high": false,
+        "low": false,
+        "material": "fabric",
+        "pilot": true,
+        "triangles": 56,
+        "vertices": 58
+      },
+      "BAND_R": {
+        "high": false,
+        "low": false,
+        "material": "fabric",
+        "pilot": true,
+        "triangles": 56,
+        "vertices": 58
+      },
+      "BARREL_LF": {
+        "high": false,
+        "low": false,
+        "material": "rim",
+        "pilot": false,
+        "triangles": 384,
+        "vertices": 384
+      },
+      "BARREL_LR": {
+        "high": false,
+        "low": false,
+        "material": "rim",
+        "pilot": false,
+        "triangles": 384,
+        "vertices": 384
+      },
+      "BARREL_RF": {
+        "high": false,
+        "low": false,
+        "material": "rim",
+        "pilot": false,
+        "triangles": 384,
+        "vertices": 384
+      },
+      "BARREL_RR": {
+        "high": false,
+        "low": false,
+        "material": "rim",
+        "pilot": false,
+        "triangles": 384,
+        "vertices": 384
+      },
+      "BEAD_LF": {
+        "high": false,
+        "low": false,
+        "material": "side",
+        "pilot": false,
+        "triangles": 192,
+        "vertices": 192
+      },
+      "BEAD_LR": {
+        "high": false,
+        "low": false,
+        "material": "side",
+        "pilot": false,
+        "triangles": 192,
+        "vertices": 192
+      },
+      "BEAD_RF": {
+        "high": false,
+        "low": false,
+        "material": "side",
+        "pilot": false,
+        "triangles": 192,
+        "vertices": 192
+      },
+      "BEAD_RR": {
+        "high": false,
+        "low": false,
+        "material": "side",
+        "pilot": false,
+        "triangles": 192,
+        "vertices": 192
+      },
+      "BENJAMIN_DISPLAY_HR": {
+        "high": true,
+        "low": false,
+        "material": "dash",
+        "pilot": false,
+        "triangles": 2,
+        "vertices": 4
+      },
+      "BENJAMIN_DISPLAY_LR": {
+        "high": false,
+        "low": true,
+        "material": "dash",
+        "pilot": false,
+        "triangles": 2,
+        "vertices": 4
+      },
+      "CALIPER_LF": {
+        "high": false,
+        "low": false,
+        "material": "red",
+        "pilot": false,
+        "triangles": 12,
+        "vertices": 24
+      },
+      "CALIPER_LR": {
+        "high": false,
+        "low": false,
+        "material": "red",
+        "pilot": false,
+        "triangles": 12,
+        "vertices": 24
+      },
+      "CALIPER_RF": {
+        "high": false,
+        "low": false,
+        "material": "red",
+        "pilot": false,
+        "triangles": 12,
+        "vertices": 24
+      },
+      "CALIPER_RR": {
+        "high": false,
+        "low": false,
+        "material": "red",
+        "pilot": false,
+        "triangles": 12,
+        "vertices": 24
+      },
+      "CHASSIS_amber": {
+        "high": false,
+        "low": false,
+        "material": "amber",
+        "pilot": false,
+        "triangles": 96,
+        "vertices": 100
+      },
+      "CHASSIS_badge": {
+        "high": false,
+        "low": false,
+        "material": "badge",
+        "pilot": false,
+        "triangles": 6,
+        "vertices": 12
+      },
+      "CHASSIS_billet": {
+        "high": false,
+        "low": false,
+        "material": "billet",
+        "pilot": false,
+        "triangles": 600,
+        "vertices": 788
+      },
+      "CHASSIS_carbon": {
+        "high": false,
+        "low": false,
+        "material": "carbon",
+        "pilot": false,
+        "triangles": 1512,
+        "vertices": 1256
+      },
+      "CHASSIS_cockpit": {
+        "high": false,
+        "low": false,
+        "material": "cockpit",
+        "pilot": false,
+        "triangles": 36,
+        "vertices": 72
+      },
+      "CHASSIS_ember": {
+        "high": false,
+        "low": false,
+        "material": "ember",
+        "pilot": false,
+        "triangles": 200,
+        "vertices": 384
+      },
+      "CHASSIS_gold": {
+        "high": false,
+        "low": false,
+        "material": "gold",
+        "pilot": false,
+        "triangles": 1744,
+        "vertices": 1110
+      },
+      "CHASSIS_graphite": {
+        "high": false,
+        "low": false,
+        "material": "graphite",
+        "pilot": false,
+        "triangles": 2756,
+        "vertices": 2908
+      },
+      "CHASSIS_light": {
+        "high": false,
+        "low": false,
+        "material": "light",
+        "pilot": false,
+        "triangles": 12,
+        "vertices": 24
+      },
+      "CHASSIS_red": {
+        "high": false,
+        "low": false,
+        "material": "red",
+        "pilot": false,
+        "triangles": 96,
+        "vertices": 100
+      },
+      "CHASSIS_seat": {
+        "high": false,
+        "low": false,
+        "material": "seat",
+        "pilot": false,
+        "triangles": 24,
+        "vertices": 48
+      },
+      "CHASSIS_team": {
+        "high": false,
+        "low": false,
+        "material": "team",
+        "pilot": false,
+        "triangles": 4,
+        "vertices": 8
+      },
+      "CHASSIS_type": {
+        "high": false,
+        "low": false,
+        "material": "type",
+        "pilot": false,
+        "triangles": 4,
+        "vertices": 8
+      },
+      "CHASSIS_white": {
+        "high": false,
+        "low": false,
+        "material": "white",
+        "pilot": false,
+        "triangles": 144,
+        "vertices": 272
+      },
+      "FOREARM_L": {
+        "high": false,
+        "low": false,
+        "material": "suit",
+        "pilot": true,
+        "triangles": 464,
+        "vertices": 286
+      },
+      "FOREARM_R": {
+        "high": false,
+        "low": false,
+        "material": "suit",
+        "pilot": true,
+        "triangles": 464,
+        "vertices": 286
+      },
+      "GLOVETRIM_L": {
+        "high": false,
+        "low": false,
+        "material": "ceramic",
+        "pilot": true,
+        "triangles": 56,
+        "vertices": 58
+      },
+      "GLOVETRIM_R": {
+        "high": false,
+        "low": false,
+        "material": "ceramic",
+        "pilot": true,
+        "triangles": 56,
+        "vertices": 58
+      },
+      "GLOVE_L": {
+        "high": false,
+        "low": false,
+        "material": "graphite",
+        "pilot": true,
+        "triangles": 400,
+        "vertices": 220
+      },
+      "GLOVE_R": {
+        "high": false,
+        "low": false,
+        "material": "graphite",
+        "pilot": true,
+        "triangles": 400,
+        "vertices": 220
+      },
+      "NUTS_LF": {
+        "high": false,
+        "low": false,
+        "material": "gold",
+        "pilot": false,
+        "triangles": 24,
+        "vertices": 26
+      },
+      "NUTS_LR": {
+        "high": false,
+        "low": false,
+        "material": "gold",
+        "pilot": false,
+        "triangles": 24,
+        "vertices": 26
+      },
+      "NUTS_RF": {
+        "high": false,
+        "low": false,
+        "material": "gold",
+        "pilot": false,
+        "triangles": 24,
+        "vertices": 26
+      },
+      "NUTS_RR": {
+        "high": false,
+        "low": false,
+        "material": "gold",
+        "pilot": false,
+        "triangles": 24,
+        "vertices": 26
+      },
+      "PILOT_amber": {
+        "high": false,
+        "low": false,
+        "material": "amber",
+        "pilot": true,
+        "triangles": 440,
+        "vertices": 270
+      },
+      "PILOT_billet": {
+        "high": false,
+        "low": false,
+        "material": "billet",
+        "pilot": true,
+        "triangles": 168,
+        "vertices": 198
+      },
+      "PILOT_ceramic": {
+        "high": false,
+        "low": false,
+        "material": "ceramic",
+        "pilot": true,
+        "triangles": 1600,
+        "vertices": 840
+      },
+      "PILOT_cuff": {
+        "high": false,
+        "low": false,
+        "material": "cuff",
+        "pilot": true,
+        "triangles": 440,
+        "vertices": 270
+      },
+      "PILOT_fabric": {
+        "high": false,
+        "low": false,
+        "material": "fabric",
+        "pilot": true,
+        "triangles": 480,
+        "vertices": 304
+      },
+      "PILOT_graphite": {
+        "high": false,
+        "low": false,
+        "material": "graphite",
+        "pilot": true,
+        "triangles": 2000,
+        "vertices": 1265
+      },
+      "PILOT_strap": {
+        "high": false,
+        "low": false,
+        "material": "strap",
+        "pilot": true,
+        "triangles": 320,
+        "vertices": 336
+      },
+      "PILOT_suit": {
+        "high": false,
+        "low": false,
+        "material": "suit",
+        "pilot": true,
+        "triangles": 892,
+        "vertices": 586
+      },
+      "PILOT_visor": {
+        "high": false,
+        "low": false,
+        "material": "visor",
+        "pilot": true,
+        "triangles": 576,
+        "vertices": 333
+      },
+      "PTT_HR-1": {
+        "high": true,
+        "low": false,
+        "material": "cyan",
+        "pilot": false,
+        "triangles": 48,
+        "vertices": 50
+      },
+      "PTT_HR1": {
+        "high": true,
+        "low": false,
+        "material": "red",
+        "pilot": false,
+        "triangles": 48,
+        "vertices": 50
+      },
+      "PTT_LR-1": {
+        "high": false,
+        "low": true,
+        "material": "cyan",
+        "pilot": false,
+        "triangles": 48,
+        "vertices": 50
+      },
+      "PTT_LR1": {
+        "high": false,
+        "low": true,
+        "material": "red",
+        "pilot": false,
+        "triangles": 48,
+        "vertices": 50
+      },
+      "ROTOR_LF": {
+        "high": false,
+        "low": false,
+        "material": "billet",
+        "pilot": false,
+        "triangles": 160,
+        "vertices": 162
+      },
+      "ROTOR_LR": {
+        "high": false,
+        "low": false,
+        "material": "billet",
+        "pilot": false,
+        "triangles": 160,
+        "vertices": 162
+      },
+      "ROTOR_RF": {
+        "high": false,
+        "low": false,
+        "material": "billet",
+        "pilot": false,
+        "triangles": 160,
+        "vertices": 162
+      },
+      "ROTOR_RR": {
+        "high": false,
+        "low": false,
+        "material": "billet",
+        "pilot": false,
+        "triangles": 160,
+        "vertices": 162
+      },
+      "SLEEVE_L": {
+        "high": false,
+        "low": false,
+        "material": "cuff",
+        "pilot": true,
+        "triangles": 56,
+        "vertices": 58
+      },
+      "SLEEVE_R": {
+        "high": false,
+        "low": false,
+        "material": "cuff",
+        "pilot": true,
+        "triangles": 56,
+        "vertices": 58
+      },
+      "SPOKES_LF": {
+        "high": false,
+        "low": false,
+        "material": "graphite",
+        "pilot": false,
+        "triangles": 320,
+        "vertices": 336
+      },
+      "SPOKES_LR": {
+        "high": false,
+        "low": false,
+        "material": "graphite",
+        "pilot": false,
+        "triangles": 320,
+        "vertices": 336
+      },
+      "SPOKES_RF": {
+        "high": false,
+        "low": false,
+        "material": "graphite",
+        "pilot": false,
+        "triangles": 320,
+        "vertices": 336
+      },
+      "SPOKES_RR": {
+        "high": false,
+        "low": false,
+        "material": "graphite",
+        "pilot": false,
+        "triangles": 320,
+        "vertices": 336
+      },
+      "STRIPE_LF": {
+        "high": false,
+        "low": false,
+        "material": "side",
+        "pilot": false,
+        "triangles": 128,
+        "vertices": 128
+      },
+      "STRIPE_LR": {
+        "high": false,
+        "low": false,
+        "material": "side",
+        "pilot": false,
+        "triangles": 128,
+        "vertices": 128
+      },
+      "STRIPE_RF": {
+        "high": false,
+        "low": false,
+        "material": "side",
+        "pilot": false,
+        "triangles": 128,
+        "vertices": 128
+      },
+      "STRIPE_RR": {
+        "high": false,
+        "low": false,
+        "material": "side",
+        "pilot": false,
+        "triangles": 128,
+        "vertices": 128
+      },
+      "TRIM_L": {
+        "high": false,
+        "low": false,
+        "material": "cuff",
+        "pilot": true,
+        "triangles": 56,
+        "vertices": 58
+      },
+      "TRIM_R": {
+        "high": false,
+        "low": false,
+        "material": "cuff",
+        "pilot": true,
+        "triangles": 56,
+        "vertices": 58
+      },
+      "TYRE_LF": {
+        "high": false,
+        "low": false,
+        "material": "rubber",
+        "pilot": false,
+        "triangles": 1664,
+        "vertices": 1664
+      },
+      "TYRE_LR": {
+        "high": false,
+        "low": false,
+        "material": "rubber",
+        "pilot": false,
+        "triangles": 1664,
+        "vertices": 1664
+      },
+      "TYRE_RF": {
+        "high": false,
+        "low": false,
+        "material": "rubber",
+        "pilot": false,
+        "triangles": 1664,
+        "vertices": 1664
+      },
+      "TYRE_RR": {
+        "high": false,
+        "low": false,
+        "material": "rubber",
+        "pilot": false,
+        "triangles": 1664,
+        "vertices": 1664
+      },
+      "UPRIGHT_LF": {
+        "high": false,
+        "low": false,
+        "material": "billet",
+        "pilot": false,
+        "triangles": 12,
+        "vertices": 24
+      },
+      "UPRIGHT_LR": {
+        "high": false,
+        "low": false,
+        "material": "billet",
+        "pilot": false,
+        "triangles": 12,
+        "vertices": 24
+      },
+      "UPRIGHT_RF": {
+        "high": false,
+        "low": false,
+        "material": "billet",
+        "pilot": false,
+        "triangles": 12,
+        "vertices": 24
+      },
+      "UPRIGHT_RR": {
+        "high": false,
+        "low": false,
+        "material": "billet",
+        "pilot": false,
+        "triangles": 12,
+        "vertices": 24
+      },
+      "WHEEL_HOUSING_HR": {
+        "high": true,
+        "low": false,
+        "material": "graphite",
+        "pilot": false,
+        "triangles": 412,
+        "vertices": 444
+      },
+      "WHEEL_HOUSING_LR": {
+        "high": false,
+        "low": true,
+        "material": "graphite",
+        "pilot": false,
+        "triangles": 412,
+        "vertices": 444
+      },
+      "WITNESS_LF": {
+        "high": false,
+        "low": false,
+        "material": "amber",
+        "pilot": false,
+        "triangles": 12,
+        "vertices": 24
+      },
+      "WITNESS_LR": {
+        "high": false,
+        "low": false,
+        "material": "amber",
+        "pilot": false,
+        "triangles": 12,
+        "vertices": 24
+      },
+      "WITNESS_RF": {
+        "high": false,
+        "low": false,
+        "material": "amber",
+        "pilot": false,
+        "triangles": 12,
+        "vertices": 24
+      },
+      "WITNESS_RR": {
+        "high": false,
+        "low": false,
+        "material": "amber",
+        "pilot": false,
+        "triangles": 12,
+        "vertices": 24
+      },
+      "ZERO_HR": {
+        "high": true,
+        "low": false,
+        "material": "amber",
+        "pilot": false,
+        "triangles": 12,
+        "vertices": 24
+      },
+      "ZERO_LR": {
+        "high": false,
+        "low": true,
+        "material": "amber",
+        "pilot": false,
+        "triangles": 12,
+        "vertices": 24
+      }
+    },
+    "mipchains": {
+      "amber.dds": [
+        8,
+        8,
+        1
+      ],
+      "badge.dds": [
+        256,
+        256,
+        1
+      ],
+      "billet.dds": [
+        8,
+        8,
+        1
+      ],
+      "carbon.dds": [
+        8,
+        8,
+        1
+      ],
+      "ceramic.dds": [
+        8,
+        8,
+        1
+      ],
+      "cockpit.dds": [
+        8,
+        8,
+        1
+      ],
+      "cuff.dds": [
+        8,
+        8,
+        1
+      ],
+      "cyan.dds": [
+        8,
+        8,
+        1
+      ],
+      "dash.dds": [
+        512,
+        256,
+        1
+      ],
+      "ember.dds": [
+        8,
+        8,
+        1
+      ],
+      "fabric.dds": [
+        8,
+        8,
+        1
+      ],
+      "gold.dds": [
+        8,
+        8,
+        1
+      ],
+      "graphite.dds": [
+        8,
+        8,
+        1
+      ],
+      "light.dds": [
+        8,
+        8,
+        1
+      ],
+      "mirror.dds": [
+        8,
+        8,
+        1
+      ],
+      "red.dds": [
+        8,
+        8,
+        1
+      ],
+      "rim.dds": [
+        8,
+        8,
+        1
+      ],
+      "rubber.dds": [
+        8,
+        8,
+        1
+      ],
+      "seat.dds": [
+        8,
+        8,
+        1
+      ],
+      "side.dds": [
+        8,
+        8,
+        1
+      ],
+      "strap.dds": [
+        8,
+        8,
+        1
+      ],
+      "suit.dds": [
+        8,
+        8,
+        1
+      ],
+      "team.dds": [
+        1024,
+        128,
+        1
+      ],
+      "type.dds": [
+        512,
+        64,
+        1
+      ],
+      "visor.dds": [
+        8,
+        8,
+        1
+      ],
+      "white.dds": [
+        8,
+        8,
+        1
+      ]
+    },
+    "nodes": [
+      "B27_BICEPS_L",
+      "B27_BICEPS_R",
+      "B27_PILOT",
+      "B27_WRIST_L",
+      "B27_WRIST_R",
+      "COCKPIT_HR",
+      "COCKPIT_LR",
+      "DISC_LF",
+      "DISC_LR",
+      "DISC_RF",
+      "DISC_RR",
+      "FBX: Scene",
+      "FUEL_CAP",
+      "STEER_HR",
+      "STEER_LR",
+      "SUSP_LF",
+      "SUSP_LR",
+      "SUSP_RF",
+      "SUSP_RR",
+      "WHEEL_LF",
+      "WHEEL_LR",
+      "WHEEL_RF",
+      "WHEEL_RR"
+    ],
+    "sha256": "f0be15e27a3c769475896d8bd6befe6d448c794a120baf46eabb69a888a1d2dc",
+    "shaders": {
+      "amber": {
+        "resources": {
+          "txDiffuse": "amber.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "badge": {
+        "resources": {
+          "txDiffuse": "badge.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "billet": {
+        "resources": {
+          "txDiffuse": "billet.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "carbon": {
+        "resources": {
+          "txDiffuse": "carbon.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "ceramic": {
+        "resources": {
+          "txDiffuse": "ceramic.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "cockpit": {
+        "resources": {
+          "txDiffuse": "cockpit.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "cuff": {
+        "resources": {
+          "txDiffuse": "cuff.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "cyan": {
+        "resources": {
+          "txDiffuse": "cyan.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "dash": {
+        "resources": {
+          "txDiffuse": "dash.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "ember": {
+        "resources": {
+          "txDiffuse": "ember.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "fabric": {
+        "resources": {
+          "txDiffuse": "fabric.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "gold": {
+        "resources": {
+          "txDiffuse": "gold.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "graphite": {
+        "resources": {
+          "txDiffuse": "graphite.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "light": {
+        "resources": {
+          "txDiffuse": "light.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "mirror": {
+        "resources": {
+          "txDiffuse": "mirror.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "red": {
+        "resources": {
+          "txDiffuse": "red.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "rim": {
+        "resources": {
+          "txDiffuse": "rim.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "rubber": {
+        "resources": {
+          "txDiffuse": "rubber.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "seat": {
+        "resources": {
+          "txDiffuse": "seat.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "side": {
+        "resources": {
+          "txDiffuse": "side.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "strap": {
+        "resources": {
+          "txDiffuse": "strap.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "suit": {
+        "resources": {
+          "txDiffuse": "suit.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "team": {
+        "resources": {
+          "txDiffuse": "team.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "type": {
+        "resources": {
+          "txDiffuse": "type.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "visor": {
+        "resources": {
+          "txDiffuse": "visor.dds"
+        },
+        "shader": "ksPerPixel"
+      },
+      "white": {
+        "resources": {
+          "txDiffuse": "white.dds"
+        },
+        "shader": "ksPerPixel"
+      }
+    },
+    "textures": 1450752
+  }
+}

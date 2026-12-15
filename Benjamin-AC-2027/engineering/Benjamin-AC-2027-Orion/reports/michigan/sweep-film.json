@@ -1,0 +1,34 @@
+{
+  "video": {
+    "frames": 1108,
+    "rate": 60,
+    "duration": 18.4667,
+    "output_audio": {
+      "lufs": -16.8,
+      "peak": -7.1
+    },
+    "bytes": 17827463,
+    "sha256": "9d37e71d75a832f03795bd8a5e6f13583d8b5fed4377ad6328aff9017b9737e0"
+  },
+  "holds": {
+    "333": 57,
+    "339": 139,
+    "351": 91,
+    "359": 140
+  },
+  "parts": [
+    "unused",
+    "quarter speed",
+    "hold",
+    "real time"
+  ],
+  "audio": "Real-time portion only. AC sound from highSky01.",
+  "sources": [
+    "lowSky01",
+    "step30",
+    "step36",
+    "step42",
+    "step48",
+    "highSky01"
+  ]
+}

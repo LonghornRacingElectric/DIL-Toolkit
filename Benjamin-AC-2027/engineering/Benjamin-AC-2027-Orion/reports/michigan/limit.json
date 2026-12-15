@@ -1,0 +1,78 @@
+{
+  "video": {
+    "frames": 2360,
+    "rate": 60,
+    "duration": 39.3333,
+    "output_audio": {
+      "lufs": -16.1,
+      "peak": -3.7
+    },
+    "bytes": 70970553,
+    "sha256": "879a97441b6a0c80ef20d36e3d20188af01eadf97ff038904bcfcc148124acab"
+  },
+  "audio": "Cockpit audio throughout with 63 ms fades at time jumps.",
+  "data": "Cockpit values at 30 Hz. Camera runs aligned by launch.",
+  "timebase": "60 Hz full-length movie frames, stop excluded",
+  "cuts": [
+    {
+      "start_frame": 0,
+      "stop_frame": 219,
+      "view": "exterior"
+    },
+    {
+      "start_frame": 219,
+      "stop_frame": 519,
+      "view": "cockpit"
+    },
+    {
+      "start_frame": 519,
+      "stop_frame": 774,
+      "view": "chase"
+    },
+    {
+      "start_frame": 2346,
+      "stop_frame": 2451,
+      "view": "cockpit"
+    },
+    {
+      "start_frame": 2451,
+      "stop_frame": 2619,
+      "view": "exterior"
+    },
+    {
+      "start_frame": 2619,
+      "stop_frame": 2732,
+      "view": "chase"
+    },
+    {
+      "start_frame": 2732,
+      "stop_frame": 2874,
+      "view": "exterior"
+    },
+    {
+      "start_frame": 3708,
+      "stop_frame": 3856,
+      "view": "chase"
+    },
+    {
+      "start_frame": 3856,
+      "stop_frame": 4051,
+      "view": "exterior"
+    },
+    {
+      "start_frame": 4051,
+      "stop_frame": 4319,
+      "view": "exterior"
+    },
+    {
+      "start_frame": 4319,
+      "stop_frame": 4559,
+      "view": "cockpit"
+    },
+    {
+      "start_frame": 4559,
+      "stop_frame": 4766,
+      "view": "exterior"
+    }
+  ]
+}

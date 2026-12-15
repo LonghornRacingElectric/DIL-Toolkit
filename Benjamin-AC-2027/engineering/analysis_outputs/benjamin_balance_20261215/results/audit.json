@@ -1,0 +1,27 @@
+{
+  "ac_recordings": 310,
+  "bob_steady_count": 418,
+  "matched_steering_points": 144,
+  "confirmed_circle_pairs": 36,
+  "open_loop_pairs": 99,
+  "ac_ticks_after_entry": 127873,
+  "normalized_samples": 60380,
+  "scored_samples": 57696,
+  "paired_seconds": 345.58200000000005,
+  "max_recomputed_RMS_residual": 8.059162226459193e-10,
+  "max_entry_difference_mps": 0.0004348754883,
+  "max_driver_hand_error_deg": 3.662109378e-06,
+  "max_pedal_error": 2.745462035e-08,
+  "max_clock_error_s": 8.881784196999999e-16,
+  "repeated_runs": 45,
+  "integrator_checks": 28,
+  "eligible_numerical_outcomes": 18,
+  "eligible_repeat_outcomes": 38,
+  "right_power_delay_ms": [
+    93.0,
+    219.0
+  ],
+  "confirmed_moment_pairs": 22,
+  "ac_release_files": 57,
+  "protocol": "Common 6 ms clock. Each simulator uses its own valid event horizon for warnings and rotation."
+}

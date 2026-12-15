@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Benjamin 2027 · Power oversteer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f4ef;color:#1d2d32;font:15px/1.5 "Segoe UI",Arial,sans-serif;--bob:#07588a;--ac:#b84212;--test:#00805b;--soft:#53646a}
+main{margin:auto;max-width:1220px;padding:28px 30px 40px}
+header{border-top:4px solid #1e3943;padding:14px 0;display:flex;justify-content:space-between;align-items:center;gap:5px;color:#506166;font-size:12px;letter-spacing:.115em;font-weight:700;text-transform:uppercase}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,3.25vw,42px);line-height:1.08;letter-spacing:-.038em;margin:3px 0 10px}p{max-width:91ch;color:#405258}.lede{font-size:16px}
+.figures{margin:20px 0 16px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.figures>div{background:#fff;border:1px solid #d8deda;border-radius:8px;padding:13px 18px}
+small,.muted{color:var(--soft);font-size:13px}b{font-weight:650}strong{font-weight:700}.figures b{display:block;font-size:26px;font-variant-numeric:tabular-nums;letter-spacing:-.03em}.figures strong{font-size:14px;display:block}.figures small{display:block}
+.controls{background:#203740;color:white;display:flex;gap:17px;align-items:center;flex-wrap:wrap;padding:13px 17px;border-radius:8px 8px 0 0}.controls label{display:flex;align-items:center;gap:8px}.controls select{font:600 14px "Segoe UI",sans-serif;border:1px solid #89a0a9;color:#163039;border-radius:5px;padding:6px 23px 6px 9px;background:#fff;max-width:100%}
+#current{margin-left:auto;color:#f9fdfa;font-variant-numeric:tabular-nums}
+#panel{background:white;border:1px solid #d7deda;border-top:0;padding:14px 17px 16px;border-radius:0 0 8px 8px}
+.legend{display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:14px}.key{font-weight:650;display:flex;align-items:center;gap:7px}.key:before{display:inline-block;width:25px;border-top:3px solid currentColor;content:""}.bob{color:var(--bob)}.ac{color:var(--ac)}.test{color:var(--test)}.test.key:before{border-top-style:dashed}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding-top:12px}.graph{min-width:0;border-top:1px solid #dce3e0;padding-top:9px}h3{font-weight:650;font-size:15px;line-height:1.28}h3 span{font-size:12px;font-weight:500;color:var(--soft)}
+.values{display:flex;gap:13px;font-size:16px;font-variant-numeric:tabular-nums;font-weight:650}
+svg{width:100%;display:block;overflow:visible;cursor:crosshair;touch-action:pan-y}svg text{font:12px "Segoe UI",sans-serif;fill:#53666e}
+.time{display:flex;gap:12px;align-items:center;margin:10px 0;font-size:14px;font-variant-numeric:tabular-nums}.time input{flex:1;min-width:30px;cursor:ew-resize;accent-color:#245f67}.time label{font-weight:600}
+button{background:white;border:1px solid #b6c5ca;border-radius:5px;padding:5px 9px;font:550 13px "Segoe UI",sans-serif;color:#27454e;cursor:pointer}
+#timing{margin-top:12px;border-top:1px solid #d8deda;padding-top:10px;display:flex;flex-wrap:wrap;gap:6px 17px;font-size:14px}#timing b{font-variant-numeric:tabular-nums}
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:20px 2px 0}.notes h2{font-size:18px}.notes p{font-size:14px;margin-top:4px}details{margin-top:17px;padding:12px 1px;border-top:1px solid #bccac9;font-size:14px}summary{cursor:pointer;font-weight:650}details p{margin-top:7px}
+@media(max-width:920px){.grid{grid-template-columns:1fr 1fr}.figures>div{padding:10px}.figures b{font-size:23px}.controls{gap:8px 12px}#current{margin:0}}
+@media(max-width:670px){main{padding:15px 12px}header{font-size:10px;gap:10px}.figures{grid-template-columns:1fr;gap:5px}.figures>div{display:grid;grid-template-columns:auto 1fr;gap:0 12px;align-items:center}.figures b{grid-row:1/3;min-width:116px}.controls select{font-size:13px}#panel{padding:12px}.controls label{font-size:13px;justify-content:space-between;width:100%}.legend{gap:4px 10px;font-size:13px;align-items:start}.grid,.notes{grid-template-columns:1fr}.time{gap:6px}.time button{font-size:12px}.notes{gap:9px}.lede{font-size:15px}}
+@media print{body{background:#fff}main{max-width:none;padding:0}header{padding:3px}.grid{grid-template-columns:repeat(3,1fr)}.controls,button{print-color-adjust:exact}.time{display:none}.figures{display:flex}.figures div{flex:1}.notes{display:flex}#panel{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header><span>Benjamin 2027 &nbsp; / &nbsp; R20</span><span>No aero &nbsp; · &nbsp; 15 Dec 2026</span></header>
+<h1>Why AC rotates later on power</h1>
+<p class="lede">AC carries more load on its rear tires. The inside rear slips less, so the differential transfers less torque to the outside wheel as the car rotates. Both locking functions give the same torque at the same inputs.</p>
+<section class="figures" aria-label="Mean RMS locking torque difference across all 12 pickups">
+<div><b id="v0"></b><strong>Original clutch torque gap</strong><small>Mean RMS over 12 throttle pickups</small></div>
+<div><b id="v1"></b><strong>With the same wheel-speed difference</strong><small>Each clutch still gets its own input torque</small></div>
+<div><b id="v2"></b><strong>With BobSim rear loads in AC</strong><small>Both differential models left intact</small></div>
+</section>
+<section class="controls" aria-label="Test conditions">
+<label>Pickup<select id="case"></select></label>
+<label>Overlay<select id="mode"><option value="2">AC with BobSim rear loads</option><option value="3">AC with all four BobSim loads</option><option value="0">Original runs only</option></select></label>
+<span id="current"></span></section>
+<section id="panel">
+<div class="legend"><span class="key bob">BobSim</span><span class="key ac">AC</span><span id="key" class="key test"></span><span class="muted">Shading marks the 0.36 s pedal ramp.</span></div>
+<div class="grid" id="charts"></div>
+<div class="time"><label for="scrub">Time (s)</label><input type="range" id="scrub" min="0" value="0" step="1"><button id="ramp">Ramp end</button><button id="mark">Compare</button></div>
+<p id="anchor" class="muted"></p>
+<div id="timing"></div>
+</section>
+<section class="notes">
+<div><h2>How to read the curves</h2><p>Positive wheel-speed difference means the inside rear spins faster. Positive clutch torque moves drive to the outside rear. The extra forward force there adds yaw into the corner. A negative value resists that rotation.</p></div>
+<div><h2>What the load test changes</h2><p>AC receives BobSim’s load history at the tire and relaxation calculations. It computes its own motion, suspension, wheel speeds and differential response. This is a diagnostic intervention. The installed car is unchanged.</p></div>
+</section>
+<details><summary>Test method and limits</summary>
+<p>Both models entered at 16 m/s and held 18° of steering. The pedal rose from 4.8% to the selected level. Traces show a common 6 ms clock from pickup. Clutch torque is the mean over the preceding 6 ms. AC values come from replaying the released Lua equations on recorded hub states. BobSim values use interpolated shaft torque and wheel speeds from its coupled reduced 14-DOF model.</p>
+<p>Rotation requires at least 2° of growing outward body slip, greater load-weighted rear than front slip angle and yaw above the geometric steering estimate for 42 ms. The time listed is the start of that interval. Event searches use the full available window, including time beyond the plot. A cut means a tire-slip, sideslip or donor limit ended scoring. A missing marker does not exclude a later slide.</p>
+<p>These are selected simulator comparisons. The inside front was below 197 N at the comparison points. Inclination can leave the fitted domain. The R20 uses a 16-inch lateral fit and 18-inch donor longitudinal and combined-slip behavior. No measured differential torque or physical tire test validates the complete car here.</p>
+</details>
+</main>
+<script>
+const D=@PAYLOAD@;
+const $=s=>document.getElementById(s), C=$("case"),M=$("mode"),S=$("scrub");
+["mean_rms_lock_Nm","mean_rms_equal_dw_Nm","mean_rms_lock_AC_on_Bob_rear_Nm"].forEach((k,i)=>$("v"+i).textContent=D.test[k].toFixed(2)+" N·m");
+const titles=[["Rear normal load","N",0],["Inside rear longitudinal slip","%",2],["Inside − outside wheel speed","rad/s",2],["Clutch torque to outside","N·m",2],["Yaw into turn","°/s",1],["Outward body sideslip","°",2]];
+const colors=["bob","ac","test"],ns=["BobSim","AC","AC test"];
+const L=43,R=341,T=9,B=126, W=350,H=151;
+const coord=(i,k)=>L+(R-L)*i/k;
+let selected,idx,sets;
+const fmt=(v,n)=>v==null?"—":(Math.abs(v)<.5*Math.pow(10,-n)?0:v).toFixed(n).replace("-","−");
+for (const [i,r] of D.rows.entries()) {const o=document.createElement("option");o.value=i;o.textContent=r.id.slice(5,-2)+"% "+(r.id.endsWith("L")?"left":"right");C.append(o)}
+function chart(info,k){
+ const vv=sets.map(z=>z.y[k]),values=vv.flat().filter(x=>x!==null);
+ let lo=Math.min(...values),hi=Math.max(...values);
+ if(k!==0 && k!==4)lo=Math.min(0,lo);
+ const rough=(hi-lo)/3.6, base=Math.pow(10,Math.floor(Math.log10(rough)));
+ const step=[1,1.5,2,2.5,3,4,5,6,8,10].find(x=>x*base>=rough)*base;
+ lo=Math.floor(lo/step)*step;hi=Math.ceil(hi/step)*step;
+ const y=v=>B-(v-lo)*(B-T)/(hi-lo),x=i=>coord(i,selected.mark);
+ const axisDec=Number.isInteger(step)?0:(Math.abs(10*step-Math.round(10*step))<.0001?1:2);
+ let svg='<rect width="'+(x(60)-L)+'" x="'+L+'" y="'+T+'" height="'+(B-T)+'" fill="#eff2ed"/>';
+ for(let v=lo;v<=hi+.000001;v+=step)svg+='<line x1="'+L+'" x2="'+R+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="'+(Math.abs(v)<1e-7?'#9fafb3':'#dfe6e6')+'"/><text text-anchor="end" x="'+(L-6)+'" y="'+(y(v)+4)+'">'+fmt(v,axisDec)+'</text>';
+ for(let j=0;j<=4;j++)svg+='<text x="'+(L+j*(R-L)/4)+'" y="144" text-anchor="'+(j===4?'end':j===0?'start':'middle')+'">'+(selected.mark*.006*j/4).toFixed(2)+'</text>';
+ vv.forEach((arr,i)=>{
+ let path="";for(let j=0;j<arr.length;j++)if(arr[j]!==null)path+=(path?"L":"M")+x(j).toFixed(2)+","+y(arr[j]).toFixed(2);
+ svg+='<path fill="none" class="'+colors[i]+'" stroke="currentColor" stroke-width="'+(i===2?2.8:2.2)+'" '+(i===2?'stroke-dasharray="6 6"':'')+' d="'+path+'"/>';
+ });
+ svg+='<line class="cursor" y1="5" y2="'+B+'" stroke="#253e47" stroke-width="1.15"/>';
+ const g=document.createElement('section');g.className="graph";
+ g.innerHTML='<h3>'+info[0]+' <span>('+info[1]+')</span></h3><div class="values">'+sets.map((_,i)=>'<span class="'+colors[i]+'"></span>').join('')+'</div><svg role="img" aria-label="'+info[0]+' over time in seconds" viewBox="0 0 '+W+' '+H+'">'+svg+'</svg>';
+ $("charts").append(g);
+ const plot=g.querySelector("svg");
+ function move(e){const b=plot.getBoundingClientRect();let q=(W*(e.clientX-b.left)/b.width-L)/(R-L);S.value=Math.round(Math.max(0,Math.min(1,q))*selected.mark);update()}
+ plot.addEventListener('pointerdown',move);plot.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'||e.buttons)move(e)});
+}
+function update(){
+ idx=+S.value;
+ const a=coord(idx,selected.mark);
+ for(const [k,g] of [...document.querySelectorAll(".graph")].entries()){
+  const cursor=g.querySelector('.cursor');cursor.setAttribute('x1',a);cursor.setAttribute('x2',a);
+  g.querySelectorAll(".values span").forEach((z,i)=>{const label=fmt(sets[i].y[k][idx],titles[k][2]);z.textContent=label;z.setAttribute("aria-label",ns[i]+" "+label+" "+titles[k][1])});
+ }
+ $("current").textContent="+"+(idx*.006).toFixed(3)+" s   ·   "+selected.gas[idx].toFixed(1)+"% pedal";
+ S.setAttribute("aria-valuetext",(idx*.006).toFixed(3)+" seconds");
+}
+function draw(){
+ selected=D.rows[+C.value];const test=+M.value;
+ sets=selected.series.slice(0,2);if(test)sets.push(selected.series[test]);
+ $("key").textContent=test?M.selectedOptions[0].textContent:"";$("key").style.display=test?"flex":"none";
+ $("charts").replaceChildren();titles.forEach(chart);S.max=selected.mark;S.value=selected.mark;
+ $("anchor").textContent="Traces end at +"+(selected.mark*.006).toFixed(3)+" s, "+(selected.rule.includes("confirmation")?"when BobSim confirms rear-led rotation.":"on the last BobSim tick before the 5° slide warning.");
+ $("timing").innerHTML="<strong>Rotation onset</strong>"+sets.map((z,i)=>'<b class="'+colors[i]+'">'+ns[i]+" &nbsp;"+(z.onset!==null?(z.onset/1000).toFixed(3)+" s":(z.limit==="complete"?"none through ":"cut at ")+(z.end/1000).toFixed(3)+" s")+'</b>').join("");
+ update();
+}
+C.onchange=M.onchange=draw;S.oninput=update;$("ramp").onclick=()=>{S.value=60;update()};$("mark").onclick=()=>{S.value=selected.mark;update()};draw();
+</script>
+</body></html>

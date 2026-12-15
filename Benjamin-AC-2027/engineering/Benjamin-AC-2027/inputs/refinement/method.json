@@ -1,0 +1,12 @@
+{
+  "files": {
+    "lane.py": "55b51e9afddf18ad591c3265d6ea72b7f71b8a4e87c033d712451240680c3647",
+    "maneuvers.py": "9553a0ada02332d473142e8e233289ec40bb20d43d171422fb1f1e4ba483ff53",
+    "reference.py": "8028545478d00ea302666c4d711ef45799af0ada52a02b2c71e2e9b7e373689c",
+    "refinement.py": "5f3203822ee9188b5368ea283f2d35dbcebbdc413f1c5f0fc416c6ed5d6603a5",
+    "scenes.py": "33932bf20d3ebe2e9404d8ded3e304dd4232d5b1e1d06259645e0a61170956d9"
+  },
+  "image": "sha256:bfbc03acd890b9ecdd082e424699a6072827b44834c2556f3872397d7fe14e52",
+  "sample_s": 0.006,
+  "solver": "RK4"
+}

@@ -1,0 +1,286 @@
+{
+  "reference_order": 13.0,
+  "samples": {
+    "body": {
+      "length_s": 2.3231041666666665,
+      "name": "orion_body.wav",
+      "onboard": "COTA",
+      "peak_dbfs": -5.749802976772177,
+      "rms_dbfs": -17.654574086884715,
+      "rpm_anchor": 0,
+      "seam_delta_rms": 1.3646494062192467,
+      "sha256": "1bdfa667075d6fc5da54d7d34626afdbdcc9e7f33400af96623583f19ad00403",
+      "source_cuts_s": [
+        [
+          123.32,
+          124.89
+        ],
+        [
+          172.16,
+          173.31
+        ]
+      ],
+      "source_hz_p05_50_95": [],
+      "strongest_line_hz": 178.20983059663345,
+      "target_hz": 0.0
+    },
+    "fan": {
+      "length_s": 1.4086666666666667,
+      "name": "orion_fan.wav",
+      "onboard": "COTA",
+      "peak_dbfs": -7.2044429788811755,
+      "rms_dbfs": -17.654574086884715,
+      "rpm_anchor": 0,
+      "seam_delta_rms": 0.21345811168153456,
+      "sha256": "0f74e0d01c986214335d4b6fe07e1edfe60960e4acedca38878adeb7704e5b36",
+      "source_cuts_s": [
+        [
+          273.66,
+          275.29
+        ]
+      ],
+      "source_hz_p05_50_95": [],
+      "strongest_line_hz": 513.961192617132,
+      "target_hz": 0.0
+    },
+    "lift": {
+      "length_s": 1.9659166666666668,
+      "name": "orion_lift.wav",
+      "onboard": "COTA",
+      "peak_dbfs": -8.035451098812432,
+      "rms_dbfs": -17.654574086884715,
+      "rpm_anchor": 1950,
+      "seam_delta_rms": 1.0200536055537963,
+      "sha256": "b53e0baddcfd60b672f6388275fc7a48f859711bc9e081f592624d0ef62512b7",
+      "source_cuts_s": [
+        [
+          209.84,
+          211.34
+        ],
+        [
+          79.49,
+          80.94
+        ]
+      ],
+      "source_hz_p05_50_95": [
+        [
+          292.18,
+          314.85,
+          375.87
+        ],
+        [
+          362.53,
+          388.16,
+          404.24
+        ]
+      ],
+      "strongest_line_hz": 422.70357339663434,
+      "target_hz": 422.5,
+      "tracked_line_hz": 422.70357339663434
+    },
+    "low": {
+      "length_s": 1.6989375,
+      "name": "orion_low.wav",
+      "onboard": "COTA",
+      "peak_dbfs": -7.986765449149676,
+      "rms_dbfs": -17.654574086884715,
+      "rpm_anchor": 960,
+      "seam_delta_rms": 0.022248527259760238,
+      "sha256": "67a87aa26660e6282b364e68890889bb2f01e47ba60d49199ea4dbda271296b7",
+      "source_cuts_s": [
+        [
+          39.42,
+          41.4
+        ]
+      ],
+      "source_hz_p05_50_95": [
+        [
+          145.11,
+          213.75,
+          228.5
+        ]
+      ],
+      "strongest_line_hz": 207.18831622705366,
+      "target_hz": 208.0,
+      "tracked_line_hz": 207.18831622705366
+    },
+    "overrun": {
+      "length_s": 2.4854375,
+      "name": "orion_overrun.wav",
+      "onboard": "UTA",
+      "peak_dbfs": -6.4319026171565055,
+      "rms_dbfs": -17.654574086884715,
+      "rpm_anchor": 3600,
+      "seam_delta_rms": 1.1022750978718245,
+      "sha256": "8fc222d4f060a075269f7434f3d5297f583efd2b506142b253c780142d569e2e",
+      "source_cuts_s": [
+        [
+          104.27,
+          104.92
+        ],
+        [
+          109.09,
+          110.02
+        ],
+        [
+          118.4,
+          119.25
+        ],
+        [
+          145.05,
+          145.71
+        ],
+        [
+          141.68,
+          142.14
+        ]
+      ],
+      "source_hz_p05_50_95": [
+        [
+          685.31,
+          696.42,
+          709.94
+        ],
+        [
+          863.58,
+          880.49,
+          886.39
+        ],
+        [
+          629.44,
+          737.91,
+          881.61
+        ],
+        [
+          706.33,
+          757.28,
+          815.15
+        ],
+        [
+          599.66,
+          641.58,
+          705.95
+        ]
+      ],
+      "strongest_line_hz": 779.33965348153,
+      "target_hz": 780.0,
+      "tracked_line_hz": 779.33965348153
+    },
+    "pull": {
+      "length_s": 2.7072291666666666,
+      "name": "orion_pull.wav",
+      "onboard": "COTA",
+      "peak_dbfs": -5.8034876052533155,
+      "rms_dbfs": -17.654574086884715,
+      "rpm_anchor": 1800,
+      "seam_delta_rms": 0.6867027908589038,
+      "sha256": "7df0a6e90ed7bd0c8ee7414beec78e31970f6e57fafb5ac124538419b5384c6e",
+      "source_cuts_s": [
+        [
+          204.98,
+          206.82
+        ],
+        [
+          172.26,
+          173.72
+        ]
+      ],
+      "source_hz_p05_50_95": [
+        [
+          320.2,
+          363.26,
+          420.73
+        ],
+        [
+          365.5,
+          378.8,
+          398.18
+        ]
+      ],
+      "strongest_line_hz": 390.06671950872277,
+      "target_hz": 390.0,
+      "tracked_line_hz": 390.06671950872277
+    },
+    "top": {
+      "length_s": 5.556708333333333,
+      "name": "orion_top.wav",
+      "onboard": "UTA",
+      "peak_dbfs": -6.859079308570997,
+      "rms_dbfs": -17.654574086884715,
+      "rpm_anchor": 3600,
+      "seam_delta_rms": 1.6366518977940074,
+      "sha256": "5f41158b2401cec9626c0f59a515e2b283ba5c27452d0b9c5dfdd1404495c5b8",
+      "source_cuts_s": [
+        [
+          106.21,
+          108.13
+        ],
+        [
+          114.32,
+          116.29
+        ],
+        [
+          146.92,
+          148.57
+        ],
+        [
+          140.68,
+          141.51
+        ]
+      ],
+      "source_hz_p05_50_95": [
+        [
+          735.61,
+          825.43,
+          890.91
+        ],
+        [
+          605.67,
+          758.8,
+          886.09
+        ],
+        [
+          782.48,
+          815.39,
+          903.11
+        ],
+        [
+          616.75,
+          669.48,
+          708.93
+        ]
+      ],
+      "strongest_line_hz": 779.2383080510795,
+      "target_hz": 780.0,
+      "tracked_line_hz": 779.2383080510795
+    }
+  },
+  "sources": {
+    "COTA": {
+      "gps_lookahead_s": 0.14,
+      "onboard_hz_per_mps": [
+        34.9,
+        69.9,
+        17.5,
+        105.7,
+        175.1
+      ],
+      "peak_speed_kmh": 52.5996,
+      "sha256": "33cebd6b42e8575891cf0cf8bb78df5283f232ef2599145c28ef70db13b2a106",
+      "source": "Orion onboard GX010160.MP4"
+    },
+    "UTA": {
+      "gps_lookahead_s": 0.22,
+      "onboard_hz_per_mps": [
+        34.9,
+        105.3,
+        69.3,
+        102.5,
+        138.1
+      ],
+      "peak_speed_kmh": 96.11640000000001,
+      "sha256": "90a71892f7ea1eee3eca7fc476bced7057b66d7ed4d8e71d3ffd7f085d671e8b",
+      "source": "Orion onboard GX010157.MP4"
+    }
+  }
+}

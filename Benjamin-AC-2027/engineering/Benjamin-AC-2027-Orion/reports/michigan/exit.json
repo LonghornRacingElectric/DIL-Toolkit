@@ -1,0 +1,72 @@
+{
+  "video": {
+    "frames": 1527,
+    "rate": 60,
+    "duration": 25.45,
+    "output_audio": {
+      "lufs": -16.7,
+      "peak": -5.8
+    },
+    "bytes": 35172874,
+    "sha256": "a53eb26d34b3b4e901c3ffa0c01ea90f908b8d7a314b110fedf751405befbfce"
+  },
+  "sources": [
+    {
+      "take": "break01",
+      "t0": 97,
+      "nframes": 491,
+      "frame_error_p99_ms": 3.9815,
+      "dropped_at_s": [],
+      "sound_to_launch_s": 1.6747,
+      "audio_gain_db": 32.1,
+      "qpc_abs_error_p99_ms": 3.3572,
+      "stamp_delta_ms": 0.0015,
+      "rendered_span_s": [
+        -1.6161,
+        6.5527
+      ]
+    },
+    {
+      "take": "lowSky01",
+      "t0": 97,
+      "nframes": 478,
+      "frame_error_p99_ms": 2.9515,
+      "dropped_at_s": [],
+      "sound_to_launch_s": 1.613,
+      "audio_gain_db": 33.8,
+      "qpc_abs_error_p99_ms": 0.819,
+      "stamp_delta_ms": 0.001,
+      "rendered_span_s": [
+        -1.6113,
+        6.3393
+      ]
+    },
+    {
+      "take": "highSky01",
+      "t0": 97,
+      "nframes": 478,
+      "frame_error_p99_ms": 4.7673,
+      "dropped_at_s": [],
+      "sound_to_launch_s": 1.6051,
+      "audio_gain_db": 33.9,
+      "qpc_abs_error_p99_ms": 0.8468,
+      "stamp_delta_ms": 0.001,
+      "rendered_span_s": [
+        -1.6036,
+        6.3398
+      ]
+    }
+  ],
+  "parts": [
+    "chase, 1x",
+    "side-by-side, 0.25x",
+    "held comparison",
+    "side-by-side, 1x"
+  ],
+  "holds": {
+    "333": 94,
+    "339": 165,
+    "359": 129
+  },
+  "audio": "Real-time sections have their original game sound with gain and fades. Analysis section is silent."
+}

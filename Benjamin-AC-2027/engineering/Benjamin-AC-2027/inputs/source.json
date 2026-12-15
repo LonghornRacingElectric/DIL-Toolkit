@@ -1,0 +1,20 @@
+{
+  "grip_factor": 0.6225437130779028,
+  "hashes": {
+    "road_parameters.json": "4bd7f0c6b827fc4dccbcac194634e434d6f6f5275e1bf51fc29f44c070e2f8a5"
+  },
+  "image": "sha256:bfbc03acd890b9ecdd082e424699a6072827b44834c2556f3872397d7fe14e52",
+  "scaled_once": [
+    "PDX1",
+    "PDX2",
+    "PDY1",
+    "PDY2"
+  ],
+  "sources": {
+    "2027.yml": "dfd277922ab0f48b278ccae8403083922808e9fdbf26616edab3e4514da712db",
+    "Round9_Hoosier_43075_R20_16x7p5_10_7in_12psi_MF52_Hybrid.tir": "9e854e0c68ffe8533ceb5b266a0166dddfa80ea07f81c5ac18eaa0eff1831e0e",
+    "TransientSlip.mo": "4071d26df6b8d5577c091f17728369ac0ec1ecd96a19e23a00210f353c8bac93",
+    "tire.py": "f93070e109cfb6033c56e4ebf196c7f3a0b1059f782d1e960895b00a4c1453f0",
+    "vehicle_io.py": "0756fcd9848ba9415362c45a217630f4905c5c7deaca6786f3365485a074210e"
+  }
+}

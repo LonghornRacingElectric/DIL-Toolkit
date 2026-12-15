@@ -1,0 +1,45 @@
+{
+  "conditions": 64,
+  "dt": 0.003,
+  "nominal": [
+    {
+      "Ck_N": 26469.757255048626,
+      "Fz_N": 667,
+      "J_kgm2": 0.02,
+      "current_30ms_spin_error_pct": 0.004251359547532092,
+      "current_8step_radius": 0.8815196651442203,
+      "current_radius": 0.8815196651442204,
+      "dt_s": 0.003,
+      "exact_linear_radius": 0.88151966514422,
+      "instantaneous_explicit_radius": 8.700151319719795,
+      "older_30ms_spin_error_pct": -1.5961349967987009,
+      "older_radius": 1.7144866661321645,
+      "sigma_x_m": 0.1963504867381181,
+      "v_mps": 16.5
+    },
+    {
+      "Ck_N": 26469.757255048626,
+      "Fz_N": 667,
+      "J_kgm2": 0.13,
+      "current_30ms_spin_error_pct": 0.002843460371323069,
+      "current_8step_radius": 0.88151966514422,
+      "current_radius": 0.8815196651442203,
+      "dt_s": 0.003,
+      "exact_linear_radius": 0.8815196651442204,
+      "instantaneous_explicit_radius": 0.4923309722645839,
+      "older_30ms_spin_error_pct": 0.011870968157611041,
+      "older_radius": 1.0534476430743498,
+      "sigma_x_m": 0.1963504867381181,
+      "v_mps": 16.5
+    }
+  ],
+  "note": "Fixed hub, no brakes or rear driveline, isolated front. Synthetic integration sensitivity, no game solver.",
+  "radius_m": 0.2008215304297,
+  "unstable_count": {
+    "current_8step_radius": 0,
+    "current_radius": 0,
+    "exact_linear_radius": 0,
+    "instantaneous_explicit_radius": 37,
+    "older_radius": 49
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "capture": {
+    "take": "beauty07",
+    "t0": 97,
+    "nframes": 4825,
+    "frame_error_p99_ms": 2.9818,
+    "dropped_at_s": [],
+    "sound_to_launch_s": 1.6161,
+    "audio_gain_db": 32.4,
+    "qpc_abs_error_p99_ms": 1.1284,
+    "stamp_delta_ms": 0.0078,
+    "rendered_span_s": [
+      -1.6079,
+      78.7858
+    ]
+  },
+  "video": {
+    "frames": 4766,
+    "rate": 60,
+    "duration": 79.4333,
+    "output_audio": {
+      "lufs": -16.2,
+      "peak": -3.1
+    },
+    "bytes": 249719427,
+    "sha256": "1ef49f948cef67d43a8d70451e9cb69192bf97bba527e6aef2efc186f5ff3f39"
+  },
+  "first": 49,
+  "launch_s": 0.8
+}

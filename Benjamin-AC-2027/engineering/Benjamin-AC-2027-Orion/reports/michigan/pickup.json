@@ -1,0 +1,198 @@
+{
+  "launch_reference_s": 5.39,
+  "release_s": 5.71,
+  "cap_percent": 18,
+  "max_measured_steering_difference_deg": 0.5679,
+  "max_command_delta_normalized": 0.0016,
+  "max_brake_delta": 0.0001,
+  "speed_difference_at_split_kmh": 0.0014,
+  "peak_outward_sideslip_deg": 26.2821,
+  "peak_time_s": 5.9898,
+  "measurements": {
+    "5.39": {
+      "gentle": {
+        "kmh": 38.1115,
+        "pedal": 13.8282,
+        "brake": 0.1392,
+        "hand": 54.1881,
+        "yaw": 68.345,
+        "out": -1.2068,
+        "rl": 0.1132,
+        "rr": 4.9402,
+        "f": 6.3538,
+        "r": 2.8092,
+        "ay": 1.1953,
+        "motor": 27.7085
+      },
+      "hard": {
+        "kmh": 38.1101,
+        "pedal": 13.9279,
+        "brake": 0.1374,
+        "hand": 54.2032,
+        "yaw": 68.3517,
+        "out": -1.2058,
+        "rl": 0.1102,
+        "rr": 4.9136,
+        "f": 6.3727,
+        "r": 2.8099,
+        "ay": 1.1939,
+        "motor": 27.8831
+      }
+    },
+    "5.49": {
+      "gentle": {
+        "kmh": 38.3823,
+        "pedal": 18.0,
+        "brake": 0.0,
+        "hand": 48.595,
+        "yaw": 68.6687,
+        "out": -0.6007,
+        "rl": 0.6813,
+        "rr": 14.4206,
+        "f": 6.1651,
+        "r": 3.5737,
+        "ay": 1.1796,
+        "motor": 37.1987
+      },
+      "hard": {
+        "kmh": 38.5628,
+        "pedal": 34.7948,
+        "brake": 0.0,
+        "hand": 48.4686,
+        "yaw": 75.7234,
+        "out": -0.3127,
+        "rl": 2.3565,
+        "rr": 18.7442,
+        "f": 6.2677,
+        "r": 3.8352,
+        "ay": 1.0994,
+        "motor": 73.8594
+      }
+    },
+    "5.55": {
+      "gentle": {
+        "kmh": 38.6466,
+        "pedal": 18.0,
+        "brake": 0.0,
+        "hand": 40.058,
+        "yaw": 67.2628,
+        "out": -0.262,
+        "rl": 0.7366,
+        "rr": 14.3593,
+        "f": 5.1479,
+        "r": 3.8875,
+        "ay": 1.1795,
+        "motor": 37.1937
+      },
+      "hard": {
+        "kmh": 39.3453,
+        "pedal": 44.5544,
+        "brake": 0.0,
+        "hand": 40.094,
+        "yaw": 86.6663,
+        "out": 1.2748,
+        "rl": 3.8448,
+        "rr": 24.0188,
+        "f": 5.2688,
+        "r": 5.426,
+        "ay": 1.0504,
+        "motor": 95.5483
+      }
+    },
+    "5.65": {
+      "gentle": {
+        "kmh": 39.2653,
+        "pedal": 18.0,
+        "brake": 0.0,
+        "hand": 15.9527,
+        "yaw": 52.7383,
+        "out": 0.147,
+        "rl": 0.7757,
+        "rr": 10.7914,
+        "f": 1.6992,
+        "r": 3.8487,
+        "ay": 0.9223,
+        "motor": 37.1935
+      },
+      "hard": {
+        "kmh": 40.8623,
+        "pedal": 53.8953,
+        "brake": 0.0,
+        "hand": 15.5933,
+        "yaw": 113.5361,
+        "out": 6.0792,
+        "rl": 10.8963,
+        "rr": 39.6305,
+        "f": 2.891,
+        "r": 10.4413,
+        "ay": 0.8711,
+        "motor": 116.4742
+      }
+    },
+    "5.7": {
+      "gentle": {
+        "kmh": 39.7574,
+        "pedal": 18.0,
+        "brake": 0.0,
+        "hand": -0.9392,
+        "yaw": 20.2001,
+        "out": -0.0086,
+        "rl": 0.702,
+        "rr": 3.1843,
+        "f": 0.3603,
+        "r": 2.6894,
+        "ay": 0.5498,
+        "motor": 37.2201
+      },
+      "hard": {
+        "kmh": 41.5642,
+        "pedal": 33.9288,
+        "brake": 0.0,
+        "hand": -0.6632,
+        "yaw": 123.5122,
+        "out": 9.986,
+        "rl": 17.207,
+        "rr": 48.3721,
+        "f": 1.7771,
+        "r": 14.5169,
+        "ay": 0.7703,
+        "motor": 72.5548
+      }
+    },
+    "5.98": {
+      "gentle": {
+        "kmh": 45.4655,
+        "pedal": 35.8268,
+        "brake": 0.0,
+        "hand": -5.8281,
+        "yaw": -10.8003,
+        "out": 0.0505,
+        "rl": 1.1189,
+        "rr": 0.9111,
+        "f": 0.2676,
+        "r": 0.8645,
+        "ay": 0.0993,
+        "motor": 77.0766
+      },
+      "hard": {
+        "kmh": 41.3373,
+        "pedal": 0.0593,
+        "brake": 0.0,
+        "hand": -94.3778,
+        "yaw": 36.8082,
+        "out": 26.2502,
+        "rl": 2.0888,
+        "rr": 11.3732,
+        "f": 1.1324,
+        "r": 28.2141,
+        "ay": 0.6322,
+        "motor": 0.0
+      }
+    }
+  },
+  "slip_above_fit_s": 5.5616,
+  "max_right_rear_slip_percent": 49.0931,
+  "max_tire_alpha_above_fit_s": 5.656,
+  "sign": "Yaw positive right. Positive outward sideslip for this right-hand exit is velocity to the left of the heading.",
+  "rig": "Controller inputs from break01 between 5.39 s and 5.71 s after launch, capped at 18% in lowSky01. Independent driver after 5.71 s."
+}

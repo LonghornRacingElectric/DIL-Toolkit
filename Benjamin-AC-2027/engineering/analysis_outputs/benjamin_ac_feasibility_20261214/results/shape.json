@@ -1,0 +1,101 @@
+{
+  "combined_asymmetry": {
+    "even_in_angle_fraction_of_squared_difference": 0.9993108353100589,
+    "nominal": {
+      "Fy_negative_angle_brake_N": -622.9186828812227,
+      "Fy_negative_angle_drive_N": -523.0037917018983,
+      "Fy_positive_angle_brake_N": 645.3133137665197,
+      "Fy_positive_angle_drive_N": 752.0684721340492,
+      "Fz_N": 667,
+      "abs_kappa": 0.1,
+      "alpha_magnitude_deg": 6.0,
+      "drive_minus_brake_even_in_angle_N": 103.33502477342694,
+      "drive_minus_brake_odd_in_angle_N": 3.4201335941025377
+    }
+  },
+  "lateral": {
+    "note": "One R20 odd lateral shape at nominal load. Synthetic examples, no AC equations. Holdout by load, exploratory model choices.",
+    "one_term_coefficient": -0.26901662240165397,
+    "results": [
+      {
+        "Fz_N": "pooled",
+        "count": 18,
+        "max_angle_deg": 3,
+        "one_term_pct": 1.3173355056870097,
+        "peak_angle_pct": 7.27072342191296,
+        "peak_only_pct": 7.578697918022747,
+        "rf1_pct": 1.1044432530393653,
+        "stiffness_pct": 1.386096056650804,
+        "tapered_pct": 0.9022305721264597
+      },
+      {
+        "Fz_N": "pooled",
+        "count": 36,
+        "max_angle_deg": 6,
+        "one_term_pct": 1.6134356300206874,
+        "peak_angle_pct": 4.422215020271621,
+        "peak_only_pct": 4.599593876792477,
+        "rf1_pct": 1.6356286013270813,
+        "stiffness_pct": 1.801601279164602,
+        "tapered_pct": 1.3947681637109857
+      },
+      {
+        "Fz_N": "pooled",
+        "count": 72,
+        "max_angle_deg": 12,
+        "one_term_pct": 3.6289012612226785,
+        "peak_angle_pct": 4.320072246378048,
+        "peak_only_pct": 4.387661253301265,
+        "rf1_pct": 3.3616774597393615,
+        "stiffness_pct": 3.7076126363967425,
+        "tapered_pct": 3.3442964699080324
+      }
+    ],
+    "test_loads": [
+      300,
+      650,
+      1000
+    ],
+    "training_loads": [
+      222,
+      445,
+      667,
+      890,
+      1112
+    ]
+  },
+  "slip_denominators": [
+    {
+      "best_possible_pct": 3.519090296783161,
+      "best_ratio": 0.9904639452414842,
+      "denominator": "hub",
+      "max_road_kappa": 0.2,
+      "min_road_kappa": -0.2,
+      "paired_rows": 600
+    },
+    {
+      "best_possible_pct": 4.659568569363499,
+      "best_ratio": 0.9933611048633928,
+      "denominator": "circumference",
+      "max_road_kappa": 0.25,
+      "min_road_kappa": -0.16666666666666669,
+      "paired_rows": 600
+    },
+    {
+      "best_possible_pct": 4.418029006363307,
+      "best_ratio": 1.0023533853192215,
+      "denominator": "max",
+      "max_road_kappa": 0.25,
+      "min_road_kappa": -0.2,
+      "paired_rows": 600
+    },
+    {
+      "best_possible_pct": 4.075041912987296,
+      "best_ratio": 0.9916239043598485,
+      "denominator": "average",
+      "max_road_kappa": 0.22222222222222224,
+      "min_road_kappa": -0.18181818181818182,
+      "paired_rows": 600
+    }
+  ]
+}

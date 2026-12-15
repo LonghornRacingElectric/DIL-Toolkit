@@ -1,0 +1,127 @@
+{
+  "car_ini_graphics_changes": {
+    "BONNET_CAMERA_POS": [
+      "0,0.764,0.225",
+      "0,0.745,0.65"
+    ],
+    "DRIVEREYES": [
+      "0,0.765,-0.235",
+      "0,0.805,0.028104736"
+    ]
+  },
+  "files_verified": 64,
+  "limits": "64-bit solo desktop practice. In-game master muted in both final sessions. Separate audible probe verified the same samples and mix. No headset, physical controls or measured Benjamin acoustics.",
+  "matched_benchmark": true,
+  "matched_clean_rebuild": true,
+  "package_sha256": "b2d19a8c74ea3955fdab750a4a501b568d2d42fe6c6a62132638435bba529732",
+  "physics_script_sha256": "1ba44b66144fdbb426b2ed122bdfa3d17cbffe338526e475aed68567fd3e772d",
+  "recorded_audio": {
+    "car_changes_since_recording": [
+      "lhre_benjamin27_r20.kn5",
+      "lhre_benjamin27_r20_lod_b.kn5",
+      "lhre_benjamin27_r20_lod_c.kn5",
+      "skins/27_ember/livery.png",
+      "skins/27_ember/preview.jpg",
+      "ui/ui_car.json"
+    ],
+    "matching_lua_after_removing_logging": true,
+    "matching_physics": true,
+    "matching_samples": 7,
+    "pitch_check": {
+      "analysed_windows": 479,
+      "bin_spacing_hz": 5.859375,
+      "median_abs_pct": 0.29922203686751164,
+      "p95_abs_pct": 2.7239144874162387,
+      "pct_within_5": 97.7035490605428,
+      "rpm_cutoff": 650,
+      "search_half_width_hz": 164.0625,
+      "single_alignment_s": 2.5900000000000025
+    },
+    "preview_sha256": "c7573cee31c6d5b140ff17ea5c686d618fab9598e7349775615805583a0b2325",
+    "recording_run": "sound07"
+  },
+  "restorable_baseline": true,
+  "straight": {
+    "duration_s": 11.421407799999999,
+    "elapsed_time_source": "sim_ms minus first sim_ms. Host wall_time_s contains repeated ticks.",
+    "end_x_m": -23.160892,
+    "end_z_m": 221.92944,
+    "high_speed_coast": true,
+    "last_lod_shadow_triangles": 7979,
+    "matched_file_hashes": true,
+    "peak_brake": 0.31999999,
+    "peak_kmh": 139.56911,
+    "peak_motor_Nm": 169.05049,
+    "peak_rpm": 6261.52,
+    "restored_profile_entries": 29,
+    "run": "final-straight",
+    "samples": 1778,
+    "samples_valid_and_running": [
+      "low",
+      "pull",
+      "top",
+      "lift",
+      "overrun",
+      "body",
+      "fan"
+    ],
+    "stop_kmh": 0.0087976474,
+    "telemetry_sha256": "7ad18fe13e1df9265beda391fc76a8b8f0ea0289d06765b1b174b799bef5aab3",
+    "temporary_rig_removed": true,
+    "tyre_mesh_warnings": 0,
+    "x_m_at_z_75_150_220_m": {
+      "final-straight": [
+        -3.0810556080063254,
+        -11.246332090742875,
+        -22.710692367368505
+      ],
+      "wheelmove-1-native02": [
+        -3.080043341763441,
+        -11.244675332282144,
+        -22.70762630810216
+      ],
+      "wheelmove-2-base": [
+        -3.0794818506388566,
+        -11.24245858938442,
+        -22.708782466645143
+      ],
+      "wheelmove-3-base": [
+        -3.0799468879841383,
+        -11.24473696296637,
+        -22.712897196644548
+      ],
+      "wheelmove-4-native02": [
+        -3.080631008341143,
+        -11.244868429442723,
+        -22.71373431238103
+      ]
+    },
+    "x_m_spread": [
+      0.0015737573674687866,
+      0.0038735013584556555,
+      0.006108004278868151
+    ]
+  },
+  "turn": {
+    "last_lod_shadow_triangles": 7979,
+    "matched_file_hashes": true,
+    "peak_kmh": 51.36297607421875,
+    "peak_motor_Nm": 115.10828399658203,
+    "peak_rpm": 2261.19873046875,
+    "peak_steering_degrees": 24.0,
+    "restored_profile_entries": 29,
+    "run": "final-turn",
+    "samples_valid_and_running": [
+      "low",
+      "pull",
+      "top",
+      "lift",
+      "overrun",
+      "body",
+      "fan"
+    ],
+    "stop_kmh": 0.04303651675581932,
+    "temporary_rig_removed": true,
+    "tyre_mesh_warnings": 0
+  }
+}

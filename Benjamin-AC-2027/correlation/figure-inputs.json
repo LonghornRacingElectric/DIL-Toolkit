@@ -1,0 +1,11 @@
+{
+  "telemetry/slalom.csv": "4a9d11ad036f1d2680484db750f764fafe5b8ac51182dee650d8263b917550d1",
+  "ac/off_slalom.npz": "f2592875ba0b0ea764860ff3b8d02d3a3f7f9ea6349eded4ab7f673dd3f8d328",
+  "ac/slalom.npz": "53c24757d0e36d8e284743d3d0755402aaf794a9287854a5b04a7e582d4c5b75",
+  "switch_summary": "4029a458da16aceba17fe3819c2563dd1492dd274fdc3ce41aeca1b079e11372",
+  "results/steady.csv": "69467b5d122611ae8ebe76360c73940fa4ed1452d232f177dfaad2c6c9c135e3",
+  "results/limits.csv": "bfade55aa9ad5a20cbd8b7e50a717ae46a657a68629ec005970f1d67e7fe609b",
+  "results/limit_reserve.csv": "50f25850685f1adfcb831141caeb78f68549dc101c33b94523feb40311eec069",
+  "telemetry/drive36_L.csv": "8b2658c843d2ef62ac60ab435b19f3f0f2ea4683d6cb9c7731ae475fc79c2a32",
+  "results/rotation_pairs.csv": "6bac4f68827a3addf21178acdebfcc95c7b72dd86b0f09562c4b156a2a80c740"
+}

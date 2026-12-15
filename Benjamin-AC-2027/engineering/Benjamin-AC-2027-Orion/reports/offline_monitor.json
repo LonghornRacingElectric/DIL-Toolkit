@@ -1,0 +1,119 @@
+{
+  "straight": {
+    "true_peak_dbfs": -9.088176969664922,
+    "rms_dbfs": -24.368396566647903,
+    "channel_limits": {
+      "orion_low.wav": {
+        "max_volume": 0.4373123540295389,
+        "max_pitch": 1.99,
+        "min_pitch": 0.14
+      },
+      "orion_pull.wav": {
+        "max_volume": 0.5047857329375253,
+        "max_pitch": 1.99,
+        "min_pitch": 0.14
+      },
+      "orion_top.wav": {
+        "max_volume": 0.5152276028824049,
+        "max_pitch": 1.81052619734645,
+        "min_pitch": 0.14
+      },
+      "orion_lift.wav": {
+        "max_volume": 0.09425944123690319,
+        "max_pitch": 1.99,
+        "min_pitch": 0.14
+      },
+      "orion_overrun.wav": {
+        "max_volume": 0.25067591004660794,
+        "max_pitch": 1.81052619734645,
+        "min_pitch": 0.14
+      },
+      "orion_body.wav": {
+        "max_volume": 0.4579776812425331,
+        "max_pitch": 1.1199999999999999,
+        "min_pitch": 0.8900000043699152
+      },
+      "orion_fan.wav": {
+        "max_volume": 0.07829999999999998,
+        "max_pitch": 1.016,
+        "min_pitch": 0.9900010367271173
+      }
+    },
+    "active_controls": 7,
+    "seconds": 12.512,
+    "rms_per_second": [
+      -37.76,
+      -23.91,
+      -22.57,
+      -22.55,
+      -21.32,
+      -21.35,
+      -25.29,
+      -25.74,
+      -26.1,
+      -26.11,
+      -26.39,
+      -27.06
+    ]
+  },
+  "control": {
+    "true_peak_dbfs": -8.980358594585995,
+    "rms_dbfs": -24.892194631650074,
+    "channel_limits": {
+      "orion_low.wav": {
+        "max_volume": 0.39297953272349967,
+        "max_pitch": 1.99,
+        "min_pitch": 0.14
+      },
+      "orion_pull.wav": {
+        "max_volume": 0.5197921795299227,
+        "max_pitch": 1.99,
+        "min_pitch": 0.14
+      },
+      "orion_top.wav": {
+        "max_volume": 0.5279265981285571,
+        "max_pitch": 1.7543764981236798,
+        "min_pitch": 0.14
+      },
+      "orion_lift.wav": {
+        "max_volume": 0.2777578405892115,
+        "max_pitch": 1.99,
+        "min_pitch": 0.14
+      },
+      "orion_overrun.wav": {
+        "max_volume": 0.2554418610820445,
+        "max_pitch": 1.7543764981236798,
+        "min_pitch": 0.14
+      },
+      "orion_body.wav": {
+        "max_volume": 0.44502910103038285,
+        "max_pitch": 1.1050088221800032,
+        "min_pitch": 0.89
+      },
+      "orion_fan.wav": {
+        "max_volume": 0.0777132517907964,
+        "max_pitch": 1.015263021572981,
+        "min_pitch": 0.9900010367271173
+      }
+    },
+    "active_controls": 7,
+    "seconds": 15.0,
+    "rms_per_second": [
+      -37.77,
+      -25.98,
+      -22.78,
+      -24.75,
+      -26.58,
+      -23.25,
+      -27.33,
+      -25.3,
+      -22.36,
+      -22.85,
+      -21.29,
+      -25.17,
+      -27.06,
+      -27.69,
+      -33.52
+    ]
+  }
+}

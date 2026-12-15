@@ -1,0 +1,404 @@
+{
+  "Fz": [
+    581.1156718176322,
+    581.1156718176322,
+    682.1792669163503,
+    682.1792669163503
+  ],
+  "I": [
+    [
+      26.79625939970096,
+      0.29277861789244763,
+      -5.129430111154596
+    ],
+    [
+      0.29277861789244763,
+      94.18038191235979,
+      -0.04888080416570706
+    ],
+    [
+      -5.129430111154596,
+      -0.04888080416570706,
+      105.60936925068191
+    ]
+  ],
+  "aero_enabled": false,
+  "brakes": {
+    "front_bias": 0.84
+  },
+  "cg": [
+    -0.8366759999999996,
+    0.0,
+    0.2920999999999999
+  ],
+  "controller_defaults": {
+    "combined_brake_Nm": 1500.0,
+    "loss_rpm_W": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1000.0,
+        200.0
+      ],
+      [
+        2000.0,
+        550.0
+      ],
+      [
+        3000.0,
+        1050.0
+      ],
+      [
+        4000.0,
+        1750.0
+      ],
+      [
+        5000.0,
+        2800.0
+      ]
+    ],
+    "torque_time_s": 0.002
+  },
+  "digest": {
+    "/evaluator/tire.py": "f93070e109cfb6033c56e4ebf196c7f3a0b1059f782d1e960895b00a4c1453f0",
+    "/workspace/2027.yml": "dfd277922ab0f48b278ccae8403083922808e9fdbf26616edab3e4514da712db",
+    "/workspace/_0_Utils/dyn_py/models.py": "68d84239ca89333b861c88d5a79e6f0fa6c8c6edea67631f0714913400fbe7ff",
+    "/workspace/_0_Utils/dyn_py/parameters.py": "2abd828194c1fff46694e91c202a85e1d8639c7115edb440fba02433b45581de",
+    "/workspace/_0_Utils/external/BobLib/BobLib/Chassis/Brakes/BasicVCUBrakes.mo": "2aa1f256587d9d060ef24007df073b0d3a247a3ebaaf99fe59db6adf65fe2463",
+    "/workspace/_0_Utils/external/BobLib/BobLib/Chassis/Suspension/Tires/MF52/SlipModel/TransientSlip.mo": "4071d26df6b8d5577c091f17728369ac0ec1ecd96a19e23a00210f353c8bac93",
+    "/workspace/_0_Utils/external/BobLib/BobLib/Controllers/Internal/VCUCore.mo": "e838aa10e513143b395d1f95ab764cb4c9ca6a1ccc470d7d67cf77839728a15c",
+    "/workspace/_0_Utils/external/BobLib/BobLib/Controllers/VCU.mo": "c2da83755e861b017a2087b7cd2b6f19f4a0fc02b25c34bec8a977a6d3580dbb",
+    "/workspace/_0_Utils/external/BobLib/BobLib/Drivelines/Internal/Differential1D.mo": "a2407a68fdae06c0038a5542c7f553119b48e372d2f63bad87fa2523bb78af25",
+    "/workspace/_0_Utils/external/BobLib/BobLib/ElectricDrives/Internal/PowerLimitedMotor.mo": "eb36dcb73f496b69ed50c4a39cd06065b85084abe9d4978b1ba500a183d74d7d",
+    "/workspace/_0_Utils/external/BobLib/BobLib/Experiments/Standards/Templates/Vehicle/BaseVehicleSim.mo": "95753c854c61e089fdde7a968f960553f879af8de151ae4a781a18c94f82f70e",
+    "/workspace/_0_Utils/external/BobLib/BobLib/PowerElectronics/Internal/InverterDCCore.mo": "787240c581cdae1e52bce70726982cffd1bfeb005dd15ede1f377a83a6eff71d",
+    "/workspace/_0_Utils/external/BobLib/BobLib/Records/VehicleRecord/Controllers/VCURecord.mo": "61b79a0c3998dfced77b8f0da652487eec28608742c702dc89e7b0c0d88fac18",
+    "/workspace/_0_Utils/kin_py/kinematics.py": "1791a5d1d1d91b28cd074f9f42ef5a85b7ffa9fb4f65688db0bcaa590191440c",
+    "/workspace/_0_Utils/kin_py/rack_lookup.py": "2a1f567d5e1fd045d9785decfee30314f84e245fd7e0a1421bd3e0485ecfb241",
+    "/workspace/_0_Utils/tire_templates/Round9_Hoosier_43075_R20_16x7p5_10_7in_12psi_MF52_Hybrid.tir": "9e854e0c68ffe8533ceb5b266a0166dddfa80ea07f81c5ac18eaa0eff1831e0e",
+    "/workspace/_0_Utils/vehicle_io.py": "0756fcd9848ba9415362c45a217630f4905c5c7deaca6786f3365485a074210e",
+    "/workspace/studies/frozen_2027/radius_skidpad.py": "f0d72df69e55bba822c386d7c164879555776e7abfc7836d2bd74f60700a2c1d"
+  },
+  "driveline": {
+    "implementation": "EVBatInvMotDiff",
+    "pBattery": {
+      "Np": 4,
+      "Ns": 140,
+      "SOC_start": 1
+    },
+    "pDriveline": {
+      "diffInputRotorJ": 0.04,
+      "diff_T_capacity_max": 1000,
+      "diff_T_preload": 20,
+      "diff_c_viscous": 0.05,
+      "diff_clutchEffectiveRadius": 1,
+      "diff_driveSideTorqueSign": 1,
+      "diff_kineticFrictionRatio": 0.85,
+      "diff_lockFractionAccel": 0.35,
+      "diff_lockFractionDecel": 0.15,
+      "diff_use_lsd": true,
+      "diff_w_transition": 1,
+      "finalDriveRatio": 3.31,
+      "halfshaftLeftC": 15000,
+      "halfshaftLeftD": 34.64101615137755,
+      "halfshaftLeftJEquivalent": 0.02,
+      "halfshaftRightC": 15000,
+      "halfshaftRightD": 34.64101615137755,
+      "halfshaftRightJEquivalent": 0.02
+    },
+    "pInverter": {
+      "P_max_mot": 124000,
+      "P_max_reg": 124000,
+      "V_dc_max": 588
+    },
+    "pMotor": {
+      "I_cont": 180,
+      "I_peak_2min": 360,
+      "Kt_Nm_per_A": 0.61,
+      "P_cont_high": 75000,
+      "P_cont_low": 75000,
+      "P_mech_peak": 124000,
+      "T_cont": 130,
+      "T_peak": 220,
+      "Vdc_max": 630,
+      "eta_mot": 0.96,
+      "eta_reg": 0.95,
+      "peakTime": 120,
+      "rotorJ": 0.02521,
+      "rpm_max_peak": 6500,
+      "w_eps": 1
+    },
+    "pVCU": {
+      "P_max_mot": 80000,
+      "motorSpeedSign": 1,
+      "regenTorqueLimit": 220,
+      "tau_max": 230,
+      "w_eps": 1
+    }
+  },
+  "front": {
+    "C": 1470.062841565505,
+    "Ct": 115.844,
+    "K": 16377.019623212942,
+    "Kbar": 11949.79793540049,
+    "camber_deg": 0,
+    "effective": {
+      "arb_roll_stiffness_nm_per_rad": 11949.79793540049,
+      "damper_n_s_per_m": 3144.008604494809,
+      "motion_ratio_spring_per_wheel": 0.6837952617724479,
+      "spring_rate_n_per_m": 35025.36704929527
+    },
+    "pickups": {
+      "lower_aft_i_m": [
+        -0.0899922,
+        0.1987042,
+        0.0759968
+      ],
+      "lower_fore_i_m": [
+        0.09999979999999999,
+        0.1987042,
+        0.0759968
+      ],
+      "lower_o_m": [
+        0.008001,
+        0.5990082,
+        0.1100074
+      ],
+      "tie_o_m": [
+        0.0649986,
+        0.5999987999999999,
+        0.1447038
+      ],
+      "upper_aft_i_m": [
+        -0.10447020000000001,
+        0.24124919999999997,
+        0.18900139999999999
+      ],
+      "upper_fore_i_m": [
+        0.1659382,
+        0.23995379999999997,
+        0.2309876
+      ],
+      "upper_o_m": [
+        -0.0020066,
+        0.5708650000000001,
+        0.2949956
+      ],
+      "wheel_center_m": [
+        0.0,
+        0.635,
+        0.2045
+      ]
+    },
+    "spin": 0.02,
+    "steer": {
+      "rack_pickup_m": [
+        0.0199898,
+        0.2100072,
+        0.09999979999999999
+      ],
+      "rack_travel_per_rev_m": 0.0879
+    },
+    "toe_deg": 0,
+    "track": 1.27,
+    "unsprung": {
+      "cg_m": [
+        0.0,
+        0.635,
+        0.2045
+      ],
+      "inertia_kg_m2": [
+        [
+          0.10433677583358697,
+          0.0003613102784230875,
+          0.000601483927514006
+        ],
+        [
+          0.0003613102784230875,
+          0.1583853493373947,
+          -0.0007583434915601289
+        ],
+        [
+          0.000601483927514006,
+          -0.0007583434915601289,
+          0.10656642319805128
+        ]
+      ],
+      "mass_kg": 7.71107029
+    }
+  },
+  "front_fraction": 0.4600000000000002,
+  "inherited": [
+    "component inertias and mass allocation",
+    "wheel radius and inertia",
+    "tire MF coefficients and vertical damping",
+    "brake bias and powertrain",
+    "rack travel per handwheel revolution",
+    "static wheel alignment",
+    "chassis torsional stiffness"
+  ],
+  "limits": {
+    "continuous_drive_force_n": 2142.6985397396506,
+    "continuous_motor_torque_nm": 130.0,
+    "continuous_power_w": 75000.0,
+    "controller_power_limit_w": 80000.0,
+    "final_drive_ratio": 3.31,
+    "hardware_peak_power_w": 124000.0,
+    "maximum_vehicle_speed_mps": 41.297546731358814,
+    "peak_drive_force_n": 3626.1052210978705,
+    "peak_motor_torque_nm": 220.0,
+    "peak_power_w": 80000.0
+  },
+  "mass": 257.64046616000013,
+  "name": {
+    "name": "2027 Fv43 Rv60",
+    "version": "0.2.0"
+  },
+  "rear": {
+    "C": 1915.074374229114,
+    "Ct": 115.844,
+    "K": 23162.135158736222,
+    "Kbar": 0.0,
+    "camber_deg": 0,
+    "effective": {
+      "arb_roll_stiffness_nm_per_rad": 0.0,
+      "damper_n_s_per_m": 4343.911890530605,
+      "motion_ratio_spring_per_wheel": 0.6639759036144576,
+      "spring_rate_n_per_m": 52538.05057394291
+    },
+    "pickups": {
+      "lower_aft_i_m": [
+        -1.5756636,
+        0.2729992,
+        0.0839978
+      ],
+      "lower_fore_i_m": [
+        -1.390396,
+        0.2729992,
+        0.0839978
+      ],
+      "lower_o_m": [
+        -1.5530068,
+        0.5955284000000001,
+        0.1080008
+      ],
+      "tie_o_m": [
+        -1.5007081999999998,
+        0.5724906,
+        0.284988
+      ],
+      "upper_aft_i_m": [
+        -1.5649955999999998,
+        0.3236976,
+        0.21501099999999998
+      ],
+      "upper_fore_i_m": [
+        -1.4018514,
+        0.3234944,
+        0.2249932
+      ],
+      "upper_o_m": [
+        -1.5599918,
+        0.5724906,
+        0.284988
+      ],
+      "wheel_center_m": [
+        -1.5493999999999999,
+        0.6095999999999999,
+        0.2045
+      ]
+    },
+    "spin": 0.02,
+    "steer": {
+      "rack_pickup_m": [
+        -1.3750035999999999,
+        0.31998920000000003,
+        0.2232914
+      ],
+      "rack_travel_per_rev_m": 0.0889
+    },
+    "toe_deg": 0,
+    "track": 1.2191999999999998,
+    "unsprung": {
+      "cg_m": [
+        -1.5493999999999999,
+        0.6095999999999999,
+        0.2045
+      ],
+      "inertia_kg_m2": [
+        [
+          0.16258560739239386,
+          -0.07489579492894372,
+          0.0004680634520300747
+        ],
+        [
+          -0.07489579492894372,
+          0.26948473218047314,
+          -0.0018747709549448753
+        ],
+        [
+          0.0004680634520300747,
+          -0.0018747709549448753,
+          0.2667834980181255
+        ]
+      ],
+      "mass_kg": 7.71107029
+    }
+  },
+  "reduced_I": [
+    [
+      14.076075414126674,
+      0.29277861789244763,
+      -5.299025818733165
+    ],
+    [
+      0.29277861789244763,
+      74.45796993939419,
+      -0.04888080416570703
+    ],
+    [
+      -5.299025818733165,
+      -0.04888080416570703,
+      74.28304160118608
+    ]
+  ],
+  "road_scale": 0.6225437130779028,
+  "setup": "medium",
+  "sprung": 226.79618500000004,
+  "sprung_I": [
+    [
+      14.04388535503144,
+      0.29277861789244775,
+      -5.321799918076616
+    ],
+    [
+      0.29277861789244775,
+      74.40966746499181,
+      -0.04888080416570703
+    ],
+    [
+      -5.321799918076616,
+      -0.04888080416570703,
+      74.2669291858789
+    ]
+  ],
+  "sprung_cg": [
+    -0.8451047359999998,
+    -1.958098236308792e-18,
+    0.3040135999999999
+  ],
+  "tire": {
+    "FNOMIN": 667.0,
+    "FZMAX": 1207.0,
+    "FZMIN": 197.0,
+    "IP": 82737.1,
+    "RIM_RADIUS": 0.127,
+    "RIM_WIDTH": 0.1778,
+    "UNLOADED_RADIUS": 0.2008215304297,
+    "VERTICAL_STIFFNESS": 121304.6431807,
+    "WIDTH": 0.1905
+  },
+  "wb": 1.5493999999999999
+}

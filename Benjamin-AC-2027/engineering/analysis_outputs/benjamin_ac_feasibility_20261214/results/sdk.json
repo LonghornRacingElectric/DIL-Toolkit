@@ -1,0 +1,206 @@
+{
+  "scope": "Kunos stock SDK and CSP definitions only. No installed car data or profiles. Symbols are not proof of runtime semantics.",
+  "stock_example": [
+    {
+      "path": "sdk/dev/content/cars/formula_k/data/car.ini",
+      "sha256": "745086845dfa753ac7657ceff97e0e8188cb940b41a35e50795a50335c1cff5d",
+      "fields": {
+        "TOTALMASS": [
+          10
+        ],
+        "INERTIA": [
+          11
+        ],
+        "STEER_LOCK": [
+          32
+        ],
+        "STEER_RATIO": [
+          33
+        ]
+      }
+    },
+    {
+      "path": "sdk/dev/content/cars/formula_k/data/suspensions.ini",
+      "sha256": "8772c26b66ca9b63eeb746e9daa511be5aaa954421d3f9c49cad5ac730626f88",
+      "fields": {
+        "WHEELBASE": [
+          5
+        ],
+        "CG_LOCATION": [
+          6
+        ],
+        "FRONT": [
+          9
+        ],
+        "REAR": [
+          10
+        ],
+        "TYPE": [
+          14,
+          60
+        ],
+        "BASEY": [
+          15,
+          61
+        ],
+        "TRACK": [
+          16,
+          62
+        ],
+        "HUB_MASS": [
+          18,
+          64
+        ],
+        "WBCAR_TOP_FRONT": [
+          20,
+          66
+        ],
+        "WBTYRE_TOP": [
+          24,
+          70
+        ],
+        "WBCAR_STEER": [
+          26,
+          72
+        ],
+        "WBTYRE_STEER": [
+          27,
+          73
+        ],
+        "SPRING_RATE": [
+          30,
+          45,
+          76
+        ],
+        "DAMP_BUMP": [
+          36,
+          51,
+          82
+        ]
+      }
+    },
+    {
+      "path": "sdk/dev/content/cars/formula_k/data/tyres.ini",
+      "sha256": "5f5a2be5340cc720daf4ae30d1c012f21883d27f178e24b458dd5ea8e082e6c6",
+      "fields": {
+        "VERSION": [
+          2
+        ],
+        "RADIUS": [
+          12,
+          52,
+          124,
+          164,
+          236,
+          276
+        ],
+        "ANGULAR_INERTIA": [
+          14,
+          54,
+          126,
+          166,
+          238,
+          278
+        ],
+        "RATE": [
+          16,
+          56,
+          128,
+          168,
+          240,
+          280
+        ]
+      },
+      "tyre_version": 7
+    },
+    {
+      "path": "sdk/dev/content/cars/formula_k/data/aero.ini",
+      "sha256": "e81471e91093ea55e92527e57d91d9b917dbc8e3bb83decdf00d9cd5d9780e31",
+      "fields": {
+        "CL_GAIN": [
+          12,
+          34,
+          56,
+          78,
+          100
+        ],
+        "CD_GAIN": [
+          15,
+          37,
+          59,
+          81,
+          103
+        ]
+      }
+    },
+    {
+      "path": "sdk/dev/content/cars/formula_k/data/brakes.ini",
+      "sha256": "33dca68b485975d6366a638b098329a189b34c9e723ed35202e51ebe21405849",
+      "fields": {
+        "MAX_TORQUE": [
+          5
+        ],
+        "FRONT_SHARE": [
+          6
+        ]
+      }
+    },
+    {
+      "path": "sdk/dev/content/cars/formula_k/data/drivetrain.ini",
+      "sha256": "a3a3687708d73ab38b87c848d2ae394199f6d66aa470e2ae5eaa2fd4b4864f7a",
+      "fields": {
+        "TYPE": [
+          6
+        ],
+        "FINAL": [
+          19
+        ],
+        "POWER": [
+          22
+        ],
+        "COAST": [
+          23
+        ],
+        "PRELOAD": [
+          24
+        ]
+      }
+    }
+  ],
+  "patch": {
+    "path": "dwrite.dll",
+    "sha256": "6546fdf7854213dcc87a0b2bcb68155bebcc0d7892d3becb5795f310cbf24c6e",
+    "version": "0.2.11.0"
+  },
+  "physics_api": {
+    "path": "extension/internal/lua-sdk/ac_car_cphys/lib.lua",
+    "sha256": "7b04211153749024c8375c6ec4388d9714749d3a86ff92843a8a65f724348aad",
+    "symbols": {
+      "accessCarPhysics": 8446,
+      "addHubForce2": 8479,
+      "addTorque": 8485,
+      "getWheelsInertia": 8587,
+      "addWheelsFeedbackTorque": 8592,
+      "overrideSpecificValue": 8699,
+      "overrideBrakesTorque": 8730,
+      "overrideEngineTorque": 8708,
+      "ForcelessTyres": 8440,
+      "addFeedbackTorque_non_driven_caution": 8477
+    },
+    "wheel": {
+      "angularSpeed": 9045,
+      "slipAngle": 9051,
+      "slipRatio": 9052,
+      "load": 9054,
+      "fx": 9059,
+      "fy": 9060,
+      "mz": 9061,
+      "transform": 9066,
+      "velocity": 9071,
+      "contactPoint": 9072,
+      "contactNormal": 9073,
+      "finalForceMult": 9074,
+      "finalForceOffset": 9075
+    }
+  }
+}

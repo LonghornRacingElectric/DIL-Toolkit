@@ -1,0 +1,26 @@
+{
+  "name": "Michigan-AC-telemetry.zip",
+  "bytes": 22938848,
+  "sha256": "21bb149706acc4329f6b5fb4be4aa248db232a74f6084bc1900c150c951ccc1d",
+  "takes": [
+    "cab07",
+    "tail07b",
+    "beauty07",
+    "break01",
+    "lowSky01",
+    "step30",
+    "step36",
+    "step42",
+    "step48",
+    "highSky01"
+  ],
+  "files": [
+    "drive.csv",
+    "pictures.csv",
+    "audio.csv",
+    "run.json",
+    "restored.json",
+    "options.json",
+    "settings.json"
+  ]
+}

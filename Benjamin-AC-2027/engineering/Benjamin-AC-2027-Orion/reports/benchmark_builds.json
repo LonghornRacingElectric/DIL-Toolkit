@@ -1,0 +1,23 @@
+{
+  "base": {
+    "app": {},
+    "kn5": "f0be15e27a3c769475896d8bd6befe6d448c794a120baf46eabb69a888a1d2dc",
+    "script": "1ba44b66144fdbb426b2ed122bdfa3d17cbffe338526e475aed68567fd3e772d"
+  },
+  "compact02": {
+    "app": {
+      "Benjamin27Audio.lua": "7351b7e3f83d246ff910850458bc7b7b10cab9efdcea533e32af1a722961792d",
+      "manifest.ini": "22d7597a26c4a51263d32ff30dbe84a5905941e3132943c6f4aacd7f3aacced1"
+    },
+    "kn5": "d6e094648ccd7d180962c76b47f9d6a30c6dc47ad460c849e8c30b1b8cdb09e5",
+    "script": "1ba44b66144fdbb426b2ed122bdfa3d17cbffe338526e475aed68567fd3e772d"
+  },
+  "native02": {
+    "app": {
+      "Benjamin27Audio.lua": "7351b7e3f83d246ff910850458bc7b7b10cab9efdcea533e32af1a722961792d",
+      "manifest.ini": "22d7597a26c4a51263d32ff30dbe84a5905941e3132943c6f4aacd7f3aacced1"
+    },
+    "kn5": "c00c85f38cd2ba2a6df1b95af897b25bc9c21b536d8e1d0eaa4d00770d692b3b",
+    "script": "1ba44b66144fdbb426b2ed122bdfa3d17cbffe338526e475aed68567fd3e772d"
+  }
+}

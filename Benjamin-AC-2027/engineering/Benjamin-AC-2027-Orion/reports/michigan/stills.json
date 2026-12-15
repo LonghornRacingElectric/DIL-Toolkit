@@ -1,0 +1,50 @@
+{
+  "front": {
+    "capture": "beauty07",
+    "caption": "Through the gate",
+    "video_s": 46.98,
+    "game_ms": 51582.2109,
+    "measured_launch_s": 46.1873,
+    "sha256": "75047c71c7ee0955e2875f271622298552d5dd375d54d0645c5c9f637de3d95b"
+  },
+  "cockpit": {
+    "capture": "cab07",
+    "caption": "First right from the cockpit",
+    "video_s": 6.14,
+    "game_ms": 10083.0098,
+    "measured_launch_s": 5.3403,
+    "sha256": "860826553a92ada1ed6121d74d08062a53a948b6cbff9879f82d91694ac63b0c"
+  },
+  "chase": {
+    "capture": "tail07b",
+    "caption": "Through the final slalom",
+    "video_s": 70.18,
+    "game_ms": 74438.7578,
+    "measured_launch_s": 69.3897,
+    "sha256": "719dc76976385475db4cc408292eee22ab4b55c304cc700dd634e1aed3ee68b9"
+  },
+  "apex": {
+    "capture": "beauty07",
+    "caption": "Inside rear under power",
+    "video_s": 42.07,
+    "game_ms": 46665.2344,
+    "measured_launch_s": 41.2703,
+    "sha256": "1fa2dc1744b275a3cd3eb7f44c045d0979fe1976f2417f2f633759829dee631c"
+  },
+  "overhead": {
+    "capture": "beauty07",
+    "caption": "Braking for the direction change",
+    "video_s": 69.38,
+    "game_ms": 73983.6328,
+    "measured_launch_s": 68.5887,
+    "sha256": "62a15d8048970735c7a4a5c48860507d1aa2c49a1ff526f6fc322105efda7e4e"
+  },
+  "rear": {
+    "capture": "beauty07",
+    "caption": "On the return leg",
+    "video_s": 24.19,
+    "game_ms": 28781.207,
+    "measured_launch_s": 23.3863,
+    "sha256": "f190663a9f0f906278ac75514bc934c459122bd64f136742cdca0234d56ae84a"
+  }
+}

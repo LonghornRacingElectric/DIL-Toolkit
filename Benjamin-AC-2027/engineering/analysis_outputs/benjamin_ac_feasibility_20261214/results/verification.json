@@ -1,0 +1,46 @@
+{
+  "benchmark_excluding_timing_identical": true,
+  "deterministic_files": 27,
+  "median_four_wheels_with_relaxation_us": [
+    {
+      "jit": 1.38583984375,
+      "jit_off": 4.864957682291666,
+      "lua51": 8.612255859375
+    },
+    {
+      "jit": 1.4132649739583334,
+      "jit_off": 4.803125,
+      "lua51": 8.501904296875
+    }
+  ],
+  "note": "Two fresh force exports, Lua checks, shape tests and full 195-case Docker solutions. Timings vary. No AC game calls.",
+  "sha256": {
+    "reference/peaks.csv": "ada132ae29b0f0efec2327c70f0f635a048deec73871b66546d330b47831eb24",
+    "reference/road_parameters.json": "4bd7f0c6b827fc4dccbcac194634e434d6f6f5275e1bf51fc29f44c070e2f8a5",
+    "reference/scattered.csv": "0aa4188524166bb2de72d04ce37bd0a4bb5989fd0bfcc7bd47a2297d5639e50c",
+    "reference/source.json": "8779739c52326816fdb182828fbd6ec2979ccc77a5802f73970ff35771996e3e",
+    "results/baseline.json": "266986ae8b835b0450cd8c88fe45f44ec053f3f88ec9be917a793af8da14a316",
+    "results/combined.csv": "c98b1b7dba035f972a19644ea484eba476c646f7f166c6f90295cf4286951a1b",
+    "results/comparison.json": "e110d6595591c5a436134e6af8e14e2cbc50b1af15c9aaa8b2a2678e147122b1",
+    "results/corner_example.csv": "18e91618de5377c345436a62f0fe70818448b5eb216ece2677cf4ad25557c981",
+    "results/envelope.csv": "d5c23c4c35fa04667ead38119a5abd3fa50c4a6707cccd2cf1c2102f1d3eb65f",
+    "results/lateral.csv": "094a7e3c4cb2de51dfbea772a43540e473b03b88b307b6bef531fc74370e5833",
+    "results/lateral_scores.csv": "941907140cc1461ad152964ba45435881b99ec9ba3e39ea68a75039d2d5b1f40",
+    "results/lateral_shape.csv": "1803d1926d53cfb1744cba27082a9883509b10f52ffc8d86204b6b0e5dade3e9",
+    "results/lateral_stations.csv": "4cc2e223848655a3a77df9b2a395b4a7391ca5ce69377f8139794d190dabaa2a",
+    "results/longitudinal.csv": "4ccbc06ab5f1d527d777f4048cf68ce9ee5ae5e3b546d02bb4be3b70910ab8d6",
+    "results/matched_slips.csv": "2ce82f9845574cc20072eb510fbe9798b2a4189935aa50cfd456986bad2516d3",
+    "results/relaxation.csv": "b5804b7d20ae2c2f105908312dcd54b0a4838c17d77cd042d20d3c0d0b3ad0d0",
+    "results/sdk.json": "bf871aedc78dcfdb798540b11686eb9c030aaed2e5676a535f0a0bee6bfc6e92",
+    "results/shape.json": "2eefe732ce4876d68200743e021e57144d95e52a76aaf220f7e9414832739acf",
+    "results/sign_decomposition.csv": "f7d200694d2aed45a7be26335cd5286714a37db39d4b82902edadbee2cefe600",
+    "results/slip_conventions.csv": "0afab2370d84a879d0b4acb3587b69fb0eb5bbf1439238dba4e8ef1eca70c809",
+    "results/slopes.csv": "85de81833a9a37222d3fc5a7abdba504442a2a2d0a67c211016d85fa74f879c8",
+    "results/stability.csv": "f395c69ff498c7b9e3ae5eccf102073478eef3ef9628f8b93d1a22c00abf9bf4",
+    "results/stability.json": "86166633bb7fb80789e139fa33e6776183c4ef7acbb0dac70e724be2619d05fb",
+    "results/steady_sign_sensitivity.csv": "3425b2eda5da3f688be293c9b8b6244985918370a3a132d931bff38f407edf39",
+    "results/trim_states.csv": "1997aaeec325317f38e87c48db3c7faa4bdbcf06b36e862f5aa0590804407088",
+    "results/turns.csv": "e47ccc4fbb4fd56278bec8eac7b78b895f1c147e4d6cae2d47f3dc626976c9d3",
+    "results/turns.json": "9cf75f74be63bdc956f90ab3c7d0f685a31e9e4e9ade8ad78a430fbd2e07e444"
+  }
+}

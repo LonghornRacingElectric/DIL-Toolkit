@@ -1,0 +1,67 @@
+{
+  "audio_spread_max_ms": 0.0,
+  "audio_zero_to_launch_s": 1.49259,
+  "camera": "follow",
+  "crossing_times_s": [
+    1.74216748047,
+    98.897734375
+  ],
+  "drive": "chase",
+  "duplicate_intervals": [],
+  "duration": 101.019296875,
+  "frame_period_p01_p50_p99_ms": [
+    11.8965,
+    16.668,
+    17.4805
+  ],
+  "frame_placement_p99_ms": 3.0156,
+  "gain_db": 32.5,
+  "max_rpm": 6566.22314453,
+  "max_wheels_out": 0,
+  "native_samples": 6152,
+  "options": {
+    "blend": 0.24,
+    "delay": 0.0,
+    "fps": 180.0,
+    "lap": true,
+    "lat": 9.1,
+    "log": 12.0,
+    "long": 6.2,
+    "name": "chase02",
+    "record": true,
+    "seconds": 121.0,
+    "slow": 7.0,
+    "sound": true,
+    "stills": false,
+    "sun": -33.0,
+    "top": 138.0,
+    "view": "follow"
+  },
+  "original_first_frame": 45,
+  "original_stop_exclusive": 6076,
+  "peak_kmh": 140.44078064,
+  "published": {
+    "bytes": 584362873,
+    "duration": 100.5167,
+    "frames": 6031,
+    "output_audio": {
+      "lufs": -16.5,
+      "peak": -4.4
+    },
+    "rate": 60,
+    "sha256": "51794c91949789f82aa1330905fbc774c5928a40d7bce53d722714bcb4f5d9f4"
+  },
+  "qpc_spread_p99_ms": 1.4061,
+  "raw_audio": {
+    "lufs": -49.0,
+    "peak": -37.0
+  },
+  "recorded_speed_median_error_kmh": 0.007363970100776385,
+  "render_frames": 18109,
+  "resolution": [
+    2560,
+    1440
+  ],
+  "source": "chase02",
+  "start_finish_interval_s": 97.15556689453
+}

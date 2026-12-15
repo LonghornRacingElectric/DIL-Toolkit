@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benjamin 2027 · Vertical load check</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f5f2;margin:0;color:#142d34;font:16px/1.47 "Segoe UI",Arial,sans-serif;--ac:#007566;--bob:#a7401d;--dim:#53656c;--line:#d6dfdd}
+main{max-width:1140px;margin:24px auto 48px;padding:0 26px}
+header{border-top:4px solid #183941;display:flex;justify-content:space-between;color:var(--dim);font-size:12px;letter-spacing:.12em;font-weight:700;text-transform:uppercase;padding:11px 0}
+h1,h2,p{margin:0}h1{letter-spacing:-.038em;font-size:clamp(30px,3.7vw,43px);line-height:1.1;margin:8px 0}
+p{color:#3f5259;max-width:87ch}h2{font-size:19px;letter-spacing:-.015em}
+section{border:1px solid var(--line);background:white;margin:20px 0 0;border-radius:9px;overflow:hidden}
+.head{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:8px;background:#1b3941;color:white;padding:14px 18px}
+select{font:600 14px "Segoe UI",sans-serif;color:#12343a;border-radius:5px;border:1px solid white;background:white;padding:5px 22px 6px 9px}
+.body{display:grid;grid-template-columns:minmax(0,1fr) 345px;align-items:center}
+figure{margin:0;padding:18px 10px 15px 16px}
+.legend{display:flex;justify-content:space-between;gap:5px 12px;flex-wrap:wrap;font-size:14px;margin-left:12px}
+.bob{color:var(--bob)}.ac{color:var(--ac)}
+svg{width:100%;display:block;overflow:visible;margin-top:3px}
+svg text{font-size:13px;fill:var(--dim);font-family:"Segoe UI",sans-serif}
+circle[data-i]{cursor:pointer}
+button{cursor:pointer}
+aside{padding:18px 20px;border-left:1px solid var(--line);background:#fafbf9;align-self:stretch}
+#v,#h{padding:5px 8px;border-color:#aec1c2;max-width:100%}
+label,figcaption,.note{font-size:14px;color:var(--dim)}
+label{display:flex;gap:8px;justify-content:space-between;align-items:center;margin-top:10px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:13px 0;font-variant-numeric:tabular-nums}
+td,th{text-align:right;border-bottom:1px solid var(--line);padding:7px 0}tr>*:first-child{text-align:left}
+tr.delta{font-weight:700;background:#e9efef}
+figcaption{padding-left:12px}.bottom{border-top:1px solid var(--line);padding:12px 18px;color:var(--dim);font-size:14px}
+.info{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px;margin:20px 0 12px}
+.info p{font-size:14px;margin-top:4px}
+footer{border-top:1px solid var(--line);font-size:13px;padding-top:12px;color:var(--dim)}
+#fit{font-weight:600;font-size:13px;line-height:1.5}
+#summary{font-size:14px;color:#364c53;margin-bottom:12px}
+@media(max-width:890px){.body{grid-template-columns:1fr}aside{border:0;border-top:1px solid var(--line)}aside table{font-size:15px}aside label{display:inline-flex;margin-right:10px}.info{grid-template-columns:1fr;gap:10px}svg text{font-size:15px}}
+@media(max-width:560px){main{margin-top:10px;padding:0 10px}header{font-size:10px}figure{padding:10px 5px 12px}.legend{font-size:13px}.head{padding:11px}.head h2{font-size:16px}aside{padding:14px}aside label{display:flex;margin-right:0}svg text{font-size:18px}.legend{margin:0 6px}.bottom{padding:10px 14px}h2{font-size:17px}figcaption{font-size:13px}p{font-size:15px}}
+</style></head><body><main>
+<header><span>Benjamin 2027 &nbsp; / &nbsp; R20</span><span>15 December 2026</span></header>
+<h1>Does the road support the car’s weight?</h1>
+<p>On a level pad at constant ride height with no aero, four tire loads should sum to 2,526.6 N. AC stays close to that value. The reduced BobSim model loses apparent tire load as the car rolls into the turn.</p>
+<section>
+<div class="head"><h2>Tire load minus vehicle weight &nbsp;·&nbsp; N</h2>
+<select id="scope" aria-label="Station filter"><option value="all">All 144 paired turns</option><option value="fit">41 within tire load range</option><option value="low">24 below 1 g in both</option></select></div>
+<div class="body">
+<figure>
+<div class="legend"><b class="ac">● Assetto Corsa</b><b class="bob">● Reduced BobSim</b><span>Zero = expected total</span></div>
+<svg id="plot" viewBox="0 0 700 380" role="img" aria-label="Errors in total road normal load versus absolute lateral acceleration. AC stays near zero. BobSim reaches 78 newtons below weight."></svg>
+<figcaption>Each point uses that car’s own lateral acceleration. Select a point or use the speed and steering controls. The rings show the same input in each model.</figcaption>
+</figure>
+<aside><h2>Inspect a matched turn</h2>
+<label>Speed<select id="v"></select></label><label>Handwheel<select id="h"></select></label>
+<table><thead><tr><th>Measurement</th><th class="bob">BobSim</th><th class="ac">AC</th></tr></thead><tbody id="fields"></tbody></table>
+<p id="summary"></p><p id="fit"></p></aside>
+</div>
+<div class="bottom" id="recap"></div>
+</section>
+<div class="info">
+<div><h2>At rest</h2><p>The specified 54% rear weight means 1,364.4 N on the rear axle. AC measures 1,364.4 N. The reduced model settles at 1,352.3 N. Its nominal pitch equation has 18.75 N·m of unbalanced moment.</p></div>
+<div><h2>Under power</h2><p>Accounting for vertical motion across 12 pickups leaves a mean shortfall of 57.8 N in BobSim and 5.3 N in AC. AC’s script supplies about 5.4 N of upward force over those windows.</p></div>
+<div><h2>What still needs checking</h2><p>A correct total leaves the individual tire split open. The default AC script also adds a lateral force near the CG. Its effect is about 2% of the measured lateral inertial roll moment on this pad.</p></div>
+</div>
+<footer>Open-loop steering · 10, 16 and 22 m/s · Flat road · AC with CSP 0.2.11 and default correlation · Reduced 14-DOF BobSim · 257.640 kg with driver · The load filter covers 197–1,207 N per tire. It does not check inclination. No measured vehicle data.</footer>
+</main>
+<script>
+const raw=@ROWS@,W=@W@,by=id=>document.getElementById(id),v=by('v'),h=by('h'),scope=by('scope'),svg=by('plot');
+let rows=[],index=0;
+const cx=x=>64+608*x/1.4,cy=y=>50-3.25*y,abs=Math.abs;
+const fmt=(x,n)=>x.toFixed(n).replace('-','−');
+function draw(){
+ const c=rows[index];
+ let z='';
+ for(let y=0;y>=-80;y-=20)z+='<line x1="64" x2="672" y1="'+cy(y)+'" y2="'+cy(y)+'" stroke="'+(y===0?'#789195':'#d8e2e0')+'"/><text x="54" y="'+(cy(y)+5)+'" text-anchor="end">'+fmt(y,0)+'</text>';
+ for(let j=0;j<=7;j++)z+='<text x="'+cx(j*.2)+'" y="338" text-anchor="middle">'+(j*.2).toFixed(1)+'</text>';
+ z+='<text x="368" y="370" text-anchor="middle">Lateral acceleration magnitude (g)</text>';
+ for(const k of ['bob','ac']){
+  for(let i=0;i<rows.length;i++){
+    const p=rows[i],x=cx(abs(p['lat_g_'+k])),y=cy(p['normal_N_'+k]-W);
+    z+='<circle data-i="'+i+'" cx="'+x+'" cy="'+y+'" r="4" fill="var(--'+k+')" opacity=".60"><title>'+p.v+' m/s, '+abs(p.h)+'° '+(p.h>0?'left':'right')+' · '+fmt(p['normal_N_'+k]-W,2)+' N</title></circle>';
+  }
+ }
+ for(const k of ['bob','ac']){
+  const x=cx(abs(c['lat_g_'+k])),y=cy(c['normal_N_'+k]-W);
+  z+='<circle pointer-events="none" cx="'+x+'" cy="'+y+'" fill="white" stroke="var(--'+k+')" stroke-width="2.6" r="8"/><circle pointer-events="none" cx="'+x+'" cy="'+y+'" fill="var(--'+k+')" r="3.5"/>';
+ }
+ svg.innerHTML=z;
+ const pair=(label,b,a,n,style='')=>'<tr class="'+style+'"><td>'+label+'</td><td>'+fmt(b,n)+'</td><td>'+fmt(a,n)+'</td></tr>';
+ by("fields").innerHTML=pair("Acceleration (g)",abs(c.lat_g_bob),abs(c.lat_g_ac),3)+pair("Front (N)",c.normal_N_bob-c.rear_N_bob,c.normal_N_ac-c.rear_N_ac,1)+pair("Rear (N)",c.rear_N_bob,c.rear_N_ac,1)+pair("Total (N)",c.normal_N_bob,c.normal_N_ac,1)+pair("Error (N)",c.normal_N_bob-W,c.normal_N_ac-W,2,"delta");
+ by('summary').textContent='The lateral force projected upward in the reduced model contributes '+fmt(c.projected_lateral_N,1)+' N of apparent support. The tire model receives the lower load directly.';
+ by('fit').textContent=c.loads_inside?'All tires are within the fitted load range.':'At least one tire is outside the fitted load range.';
+}
+function options(sel,items,label){sel.replaceChildren(...items.map(x=>new Option(label(x),String(x))))}
+function changeSpeed(desired){
+ const items=rows.filter(q=>q.v==+v.value).map(q=>q.h).sort((a,b)=>Math.abs(a)-Math.abs(b)||b-a);
+ options(h,items,x=>abs(x)+'° '+(x>0?'left':'right'));
+ h.value=items.includes(desired)?desired:items[0];choose();
+}
+function choose(){index=rows.findIndex(q=>q.v==+v.value&&q.h==+h.value);draw()}
+function reset(){
+ const oldV=+v.value||16,oldH=+h.value||18;
+ rows=raw.filter(q=>scope.value=='all'||(scope.value=='fit'?q.loads_inside:(abs(q.lat_g_bob)<1&&abs(q.lat_g_ac)<1)));
+ options(v,[...new Set(rows.map(r=>r.v))],x=>x+' m/s');v.value=oldV;
+ changeSpeed(oldH);
+ const err=k=>rows.map(q=>abs(q['normal_N_'+k]-W)),mean=k=>err(k).reduce((a,b)=>a+b)/rows.length;
+ by('recap').textContent='Across these '+rows.length+' turns the mean absolute error is '+fmt(mean("ac"),2)+' N in AC and '+fmt(mean("bob"),2)+' N in BobSim. The largest errors are '+fmt(Math.max(...err("ac")),2)+' N and '+fmt(Math.max(...err("bob")),2)+' N respectively.';
+}
+svg.addEventListener('click',e=>{if(!e.target.hasAttribute('data-i'))return;const q=rows[+e.target.getAttribute('data-i')];v.value=q.v;changeSpeed(q.h)});
+v.onchange=()=>changeSpeed(+h.value);h.onchange=choose;scope.onchange=reset;reset();
+</script></body></html>

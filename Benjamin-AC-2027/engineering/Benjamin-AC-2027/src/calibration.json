@@ -1,0 +1,71 @@
+{
+  "coast_ref": 0.01,
+  "drag_comp": 0.00997327,
+  "slow_speed": 1,
+  "mass_adjust": 0,
+  "inertia_scale": [
+    1,
+    1,
+    1
+  ],
+  "use_total_for_box": true,
+  "rod_offset_m": [
+    0,
+    0
+  ],
+  "cg_height_shift_m": 0,
+  "front_transfer_offset": 0,
+  "steer_mul": 1,
+  "steer_sign": 1,
+  "toe_link_offset_m": [
+    0,
+    0
+  ],
+  "camber_offset_deg": [
+    0,
+    0
+  ],
+  "spring_factor": [
+    1,
+    1
+  ],
+  "damper_factor": [
+    1,
+    1
+  ],
+  "bar_factor": 1,
+  "spins": [
+    0.02,
+    0.04
+  ],
+  "motor_J": 0.02521,
+  "gear_J": 0.04,
+  "mu_x_scale": 1,
+  "mu_y_scale": 1,
+  "fa_deg": 6.24,
+  "flex_gain": 0.055,
+  "tire_relax": 0.08,
+  "camber_gain": 0.12,
+  "cx_mult": 1.42,
+  "falloff_level": 0.8,
+  "falloff_speed": 3,
+  "brake_dx": -0.025,
+  "combined_factor": 2,
+  "pressure": 12,
+  "motor_multiplier": 1,
+  "brake_max": 750,
+  "steer_ff": 3,
+  "preload": 0,
+  "drive_lock": 0,
+  "coast_lock": 0,
+  "rolling_drag": 0,
+  "vertical_damping_multiplier": 1,
+  "fz0": 667,
+  "idle": 1,
+  "fuel_l": 0.1,
+  "substeps": 24,
+  "skid_fade": 1,
+  "lead_s": 0.0095,
+  "lead_tau": 0.012,
+  "yaw_fraction": 0.6
+}

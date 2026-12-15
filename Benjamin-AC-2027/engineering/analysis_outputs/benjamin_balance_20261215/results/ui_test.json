@@ -1,0 +1,17 @@
+{
+  "report_sha256": "ef9608efc12f147dfa043aae77a53a2c2fc0d61c2e76f7ef6fbcf082cb3a88e4",
+  "browser": "159.0.8154.59",
+  "verified_downloads": 99,
+  "channel_groups": 17,
+  "verified_widths": [
+    1360,
+    1024,
+    820,
+    768,
+    420,
+    375,
+    320
+  ],
+  "script_errors": [],
+  "external_requests": []
+}

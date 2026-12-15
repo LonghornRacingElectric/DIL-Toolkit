@@ -1,0 +1,231 @@
+key,name,assembly,original,external_px,cockpit_px,target0,target1,target2,lod0,lod1,lod2
+main:5:0,26-BDY-1600-02-R2 (BottomSupport)-7,26-BDY-1000-R1 (Ergonomics Assembly),368,391,0,44,24,0,44,24,0
+main:12:0,26-BDY-1600-01-R2 (CarbonFiberBackplate)-1,26-BDY-1000-R1 (Ergonomics Assembly),508,3438,0,104,54,12,104,52,10
+main:14:0,26-BDY-1600-06-R1 (Foam Pad)-1,26-BDY-1000-R1 (Ergonomics Assembly),12,1927,31188,12,12,12,12,12,12
+main:15:0,26-BDY-1600-05-R2 (LBracket)-7,26-BDY-1000-R1 (Ergonomics Assembly),754,435,0,44,24,0,42,24,0
+main:16:0,26-BDY-1600-02-R2 (BottomSupport)-8,26-BDY-1000-R1 (Ergonomics Assembly),368,395,0,44,24,0,44,24,0
+main:26:0,26-BDY-1500-01-R1 (Closeouts)-1,26-BDY-1000-R1 (Ergonomics Assembly),2092,12378,0,584,370,140,584,368,138
+main:26:1,26-BDY-1500-01-R1 (Closeouts)-1,26-BDY-1000-R1 (Ergonomics Assembly),3220,5298,0,584,370,140,584,370,138
+main:28:0,25-BDY-1200-01-R1 ( Driver Torso)-2,26-BDY-1000-R1 (Ergonomics Assembly),13294,15487,0,469,244,90,466,230,90
+main:36:0,25-BDY-1200-08-R1 (Neck)-3,26-BDY-1000-R1 (Ergonomics Assembly),9388,1151,16172,80,45,24,80,44,24
+main:47:0,25-BDY-1200-11-R1 (2015 Helmet)-2,26-BDY-1000-R1 (Ergonomics Assembly),7971,3695,426400,1240,445,120,1240,445,120
+main:47:1,25-BDY-1200-11-R1 (2015 Helmet)-2,26-BDY-1000-R1 (Ergonomics Assembly),11689,7512,1210111,668,294,90,667,294,90
+main:50:0,26-BDY-2100-01-R01 (Frame)-1,_26-BDY-2000-R1 (Frame Assembly),82897,26135,0,5248,3041,1600,5198,2912,1527
+main:50:1,26-BDY-2100-01-R01 (Frame)-1,_26-BDY-2000-R1 (Frame Assembly),249,0,0,157,76,0,157,76,0
+main:51:0,26-BDY-2600-01-R2 (VCU Enclosure)-3,_26-BDY-2000-R1 (Frame Assembly),10502,589,0,44,24,0,40,22,0
+main:113:0,26-DYN-4000-01-R1 (Rideheight Sensor)-1,26-DYN-4000-01-R1 (Rideheight Sensor)-1,12234,302,0,44,24,0,44,24,0
+main:117:0,26-DYN-1300-01-R2 (Front Bellcrank)-1,26-DYN-1000 (Suspension),4900,364,0,136,50,0,134,44,0
+main:118:0,26-DYN-1300-02-R2 (Frame Tabs)-2,26-DYN-1000 (Suspension),2904,327,0,51,24,0,46,24,0
+main:119:0,26-DYN-1300-01-R2 (Front Bellcrank)-5,26-DYN-1000 (Suspension),4900,330,0,136,50,0,134,44,0
+main:132:0,Spring-1,26-DYN-1000 (Suspension),37402,390,0,495,185,0,494,184,0
+main:136:0,Piston-1,26-DYN-1000 (Suspension),4083,37,0,133,42,0,132,42,0
+main:136:1,Piston-1,26-DYN-1000 (Suspension),7819,156,0,133,42,16,132,41,16
+main:137:1,Body-1,26-DYN-1000 (Suspension),770,160,0,133,42,16,132,41,16
+main:137:2,Body-1,26-DYN-1000 (Suspension),9594,452,0,133,42,16,133,42,16
+main:137:3,Body-1,26-DYN-1000 (Suspension),92,104,0,92,42,16,92,42,16
+main:139:4,LPPS-12-075-sensor body (shock pot)-1,26-DYN-1000 (Suspension),142,334,0,51,24,0,51,24,0
+main:144:0,Piston-1,26-DYN-1000 (Suspension),4083,33,0,133,42,0,133,42,0
+main:144:1,Piston-1,26-DYN-1000 (Suspension),7819,158,0,133,42,16,132,42,15
+main:146:0,Spring-1,26-DYN-1000 (Suspension),37402,380,0,495,185,0,494,184,0
+main:147:1,Body-1,26-DYN-1000 (Suspension),770,161,0,133,42,16,132,41,16
+main:147:2,Body-1,26-DYN-1000 (Suspension),9594,456,0,133,42,16,133,42,15
+main:147:3,Body-1,26-DYN-1000 (Suspension),92,85,0,92,42,0,92,42,0
+main:152:4,LPPS-12-075-sensor body (shock pot)-1,26-DYN-1000 (Suspension),142,324,0,51,24,0,51,24,0
+main:154:0,26-DYN-1300-10-R1 (Shock Pot Top Mount)-3,26-DYN-1000 (Suspension),19770,334,0,51,24,0,50,22,0
+main:155:1,26-DYN-1300-10-R1 (Shock Pot Top Mount)-4,26-DYN-1000 (Suspension),18464,329,0,51,24,0,49,23,0
+main:232:0,26-DYN-1200-02-R1 (Front Upper Apex)-1,26-DYN-1000 (Suspension),1520,908,0,199,88,44,199,88,42
+main:233:0,26-DYN-1200-03-R1 (Rear Lower Apex)-1,26-DYN-1000 (Suspension),2270,1187,0,138,88,44,138,88,42
+main:252:0,26-DYN-1200-01-R1 (Front Lower Apex)-1,26-DYN-1000 (Suspension),2334,660,0,199,88,44,188,84,40
+main:256:0,26-DYN-1200-01-R1 (Front Lower Apex)-2,26-DYN-1000 (Suspension),2328,660,0,199,88,44,193,86,42
+main:257:0,26-DYN-1200-02-R1 (Front Upper Apex)-2,26-DYN-1000 (Suspension),1468,909,0,199,88,44,198,86,42
+main:258:0,26-DYN-1200-06-R1 (Front Push Rod)-1,26-DYN-1000 (Suspension),208,376,0,97,39,18,96,38,18
+main:259:0,26-DYN-1200-05-R1 (Rear Push Rod)-2,26-DYN-1000 (Suspension),1824,476,0,67,39,18,66,38,16
+main:260:0,26-DYN-1200-04-R1 (Rear Upper Apex)-1,26-DYN-1000 (Suspension),1996,966,0,138,88,44,130,80,44
+main:261:0,26-DYN-1200-06-R1 (Front Push Rod)-2,26-DYN-1000 (Suspension),208,375,0,97,39,18,96,38,18
+main:262:0,26-DYN-1200-07-R1 (Rear Toe Rods)-1,26-DYN-1000 (Suspension),2000,488,0,67,39,18,66,36,18
+main:263:0,26-DYN-1200-04-R1 (Rear Upper Apex)-2,26-DYN-1000 (Suspension),1996,967,0,138,88,44,126,86,44
+main:264:0,26-DYN-1200-07-R1 (Rear Toe Rods)-2,26-DYN-1000 (Suspension),2000,488,0,67,39,18,66,38,16
+main:265:0,26-DYN-1200-08-R1 (Front Tie Rods)-2,26-DYN-1000 (Suspension),2116,299,0,97,39,18,94,38,18
+main:266:0,26-DYN-1200-05-R1 (Rear Push Rod)-1,26-DYN-1000 (Suspension),1824,476,0,67,39,18,66,38,18
+main:267:0,26-DYN-1200-03-R1 (Rear Lower Apex)-2,26-DYN-1000 (Suspension),2002,1187,0,138,88,44,134,82,42
+main:268:0,26-DYN-1200-08-R1 (Front Tie Rods)-1,26-DYN-1000 (Suspension),2116,299,0,97,39,18,96,36,18
+main:272:0,26-DYN-1200-06-R1 (Front Push Rod)-5,26-DYN-1000 (Suspension),208,0,0,97,39,18,96,38,18
+main:280:0,26-DYN-1400-03-R1 (Droplink)-3,26-DYN-1000 (Suspension),248,348,0,51,24,0,50,24,0
+main:281:0,26-DYN-1400-03-R1 (Droplink)-2,26-DYN-1000 (Suspension),248,350,0,51,24,0,50,24,0
+main:283:0,26-DYN-1400-01-R1 (Torsion Bar)-5,26-DYN-1000 (Suspension),264,322,0,51,24,0,50,24,0
+main:288:0,26-DYN-1400-02-R1 (Lever Arm)-4,26-DYN-1000 (Suspension),1504,183,0,51,0,0,46,0,0
+main:289:0,26-DYN-1400-02-R1 (Lever Arm)-6,26-DYN-1000 (Suspension),752,105,0,51,0,0,50,0,0
+main:293:0,26-DYN-1300-04-R1 (Rear Bellcranks)-1,26-DYN-1000 (Suspension),14130,499,0,94,50,0,86,42,0
+main:296:0,26-DYN-1300-07 R1 (Rear Frame Tabs)-1,26-DYN-1000 (Suspension),2852,592,0,36,24,0,32,20,0
+main:297:0,26-DYN-1300-04-R1 (Rear Bellcranks)-2,26-DYN-1000 (Suspension),14130,499,0,94,50,0,92,48,0
+main:300:1,Body-1,26-DYN-1000 (Suspension),770,128,0,92,42,16,92,42,15
+main:300:2,Body-1,26-DYN-1000 (Suspension),9594,493,0,92,42,16,92,41,15
+main:300:3,Body-1,26-DYN-1000 (Suspension),92,85,0,92,42,0,92,42,0
+main:301:1,Piston-1,26-DYN-1000 (Suspension),7013,163,0,92,42,16,91,41,16
+main:302:0,Spring-1,26-DYN-1000 (Suspension),37402,307,0,343,185,0,342,184,0
+main:304:0,Tightening nut-1,26-DYN-1000 (Suspension),3736,119,0,36,0,0,36,0,0
+main:306:0,Tightening nut-1,26-DYN-1000 (Suspension),3736,112,0,36,0,0,36,0,0
+main:307:0,Piston-1,26-DYN-1000 (Suspension),3843,87,0,92,42,0,92,42,0
+main:307:1,Piston-1,26-DYN-1000 (Suspension),7013,136,0,92,42,16,91,42,16
+main:310:0,Spring-1,26-DYN-1000 (Suspension),37402,317,0,343,185,0,342,184,0
+main:311:1,Body-1,26-DYN-1000 (Suspension),770,218,0,92,42,16,92,41,15
+main:311:2,Body-1,26-DYN-1000 (Suspension),9594,484,0,92,42,16,91,41,16
+main:311:3,Body-1,26-DYN-1000 (Suspension),92,94,0,92,42,0,92,42,0
+main:315:0,26-DYN-1300-13-R1 (Rear Shock Pot Top Mount)-2,26-DYN-1000 (Suspension),17134,518,0,36,24,0,34,24,0
+main:317:0,26-DYN-1300-13-R1 (Rear Shock Pot Top Mount)-3,26-DYN-1000 (Suspension),5318,427,0,36,24,0,34,24,0
+main:322:0,26-DYN-1400-05-R1 (Rear Parts)-3,26-DYN-1000 (Suspension),1768,221,0,36,0,0,36,0,0
+main:324:0,26-DYN-1400-05-R1 (Rear Parts)-7,26-DYN-1000 (Suspension),224,260,0,36,24,0,36,24,0
+main:327:0,26-DYN-1400-05-R1 (Rear Parts)-9,26-DYN-1000 (Suspension),224,260,0,36,24,0,36,24,0
+main:329:0,26-DYN-1400-05-R1 (Rear Parts)-1,26-DYN-1000 (Suspension),268,1433,0,76,24,0,76,24,0
+main:330:0,26-DYN-1400-05-R1 (Rear Parts)-2,26-DYN-1000 (Suspension),1768,221,0,36,0,0,36,0,0
+main:364:1,26-DYN-2100-01-R8 (Base Frame Simplified)-1,_26-DYN-2100-R1 (Pedal Box Assembly),9552,272,0,44,24,0,44,24,0
+main:374:0,26-DYN-2100-18-R15 (Heel Rest)-1,_26-DYN-2100-R1 (Pedal Box Assembly),20352,256,0,44,24,0,44,20,0
+main:379:0,26-DYN-3100-01-R1 (Front Upright)-1,_26-DYN-3000 (Unsprung Assembly),53588,148,0,207,118,0,206,106,0
+main:380:0,26-DYN-07-3100-R5 (Front Upright Enclosure)-2,_26-DYN-3000 (Unsprung Assembly),17474,352,0,39,0,0,38,0,0
+main:382:0,Copy of Copy of Brembo p2.34^_26-DYN-3100 (Upright Assembly)-1,_26-DYN-3000 (Unsprung Assembly),2342,13,0,92,55,0,92,52,0
+main:382:1,Copy of Copy of Brembo p2.34^_26-DYN-3100 (Upright Assembly)-1,_26-DYN-3000 (Unsprung Assembly),29102,488,0,92,55,0,86,54,0
+main:388:0,26-DYN-2220-01-R1 (Front Rotor)-1,_26-DYN-3000 (Unsprung Assembly),12184,1247,0,193,106,0,178,96,0
+main:389:0,26-DYN-3200-02-R1 (Front Hub)-1,_26-DYN-3000 (Unsprung Assembly),46670,212,0,115,108,35,110,108,34
+main:397:0,26-DYN-3200-01-R1 (Centerlock Nut)-1,_26-DYN-3000 (Unsprung Assembly),29762,285,0,70,35,0,70,34,0
+main:398:0,26-DYN-3200-03-R2 (Front Hub Nut)-1,_26-DYN-3000 (Unsprung Assembly),9742,83,0,39,0,0,38,0,0
+main:413:1,25-DYN-2300-03-R1 (Mounted Tires Multibody)-1,_26-DYN-3000 (Unsprung Assembly),54148,6230,0,1618,731,265,1618,730,264
+main:416:0,26-DYN-1100-02-R1 (Steering Column Tube)-1,_26-DYN-1100-R1 (Steering Assembly),4256,332,0,174,50,0,174,46,0
+main:418:0,26-DYN-1100-04-R1 (Steering Rack Support Platform)-1,_26-DYN-1100-R1 (Steering Assembly),1752,197,0,44,0,0,40,0,0
+main:423:2,26-DYN-1100-01-R1 (Housing-1,_26-DYN-1100-R1 (Steering Assembly),5436,245,0,44,24,0,44,24,0
+main:425:0,26-DYN-1100-03-R1 (Carbon Tube)-1,_26-DYN-1100-R1 (Steering Assembly),318,612,0,44,24,0,44,24,0
+main:435:0,26-DYN-1100-07-R1 (Wedge)-1,_26-DYN-1100-R1 (Steering Assembly),2264,118,0,44,0,0,40,0,0
+main:437:0,24-DYN-1200-04 (Quick Disconnect)-1,_26-DYN-1100-R1 (Steering Assembly),1604,326,0,44,24,0,44,24,0
+main:443:0,26-DYN-1100-04-R1 Shreyas Block-1,_26-DYN-1100-R1 (Steering Assembly),2584,230,0,44,0,0,44,0,0
+main:457:0,26-DYN-2220-01-R1 (Front Rotor)-1,_26-DYN-3000 (Unsprung Assembly),12184,1238,0,193,106,0,190,96,0
+main:458:0,26-DYN-3200-02-R1 (Front Hub)-1,_26-DYN-3000 (Unsprung Assembly),46670,212,0,115,108,35,112,106,34
+main:461:0,Copy of skf_bearing_32910_2_02^Copy of skf_bearing_32910_2_26-DYN-3200 (Hub Assembly)-1,_26-DYN-3000 (Unsprung Assembly),5226,5,0,92,55,0,92,54,0
+main:466:0,26-DYN-3200-01-R1 (Centerlock Nut)-1,_26-DYN-3000 (Unsprung Assembly),29762,285,0,70,35,0,70,34,0
+main:467:0,26-DYN-3200-03-R2 (Front Hub Nut)-1,_26-DYN-3000 (Unsprung Assembly),9742,82,0,39,0,0,38,0,0
+main:484:0,26-DYN-07-3100-R5 (Front Upright Enclosure)-1,_26-DYN-3000 (Unsprung Assembly),17474,352,0,39,0,0,38,0,0
+main:485:0,26-DYN-3100-01-R1 (Front Upright)-1,_26-DYN-3000 (Unsprung Assembly),53676,167,0,207,118,0,200,114,0
+main:487:0,Copy of Copy of Brembo p2.34^_26-DYN-3100 (Upright Assembly)-1,_26-DYN-3000 (Unsprung Assembly),2342,10,0,92,55,0,92,48,0
+main:487:1,Copy of Copy of Brembo p2.34^_26-DYN-3100 (Upright Assembly)-1,_26-DYN-3000 (Unsprung Assembly),29102,506,0,92,55,0,92,54,0
+main:492:1,25-DYN-2300-03-R1 (Mounted Tires Multibody)-1,_26-DYN-3000 (Unsprung Assembly),54148,6232,0,1618,731,265,1618,730,262
+main:502:0,26-DYN-3200-03-R1 (Rear Hub)-1,_26-DYN-3000 (Unsprung Assembly),45058,221,0,115,108,35,112,108,28
+main:503:0,26-DYN-3200-01-R2  (Tripod Bearing Seal Mount)-1,_26-DYN-3000 (Unsprung Assembly),13134,309,0,39,0,0,38,0,0
+main:504:0,26-DYN-3200-03-R2 (Rear Hub Nut)-1,_26-DYN-3000 (Unsprung Assembly),12496,134,0,70,35,0,70,34,0
+main:511:0,25-DYN-2100-05-R1 (Centerlock)-1,_26-DYN-3000 (Unsprung Assembly),35490,345,0,70,35,0,70,34,0
+main:512:1,25-DYN-2300-03-R1 (Mounted Tires Multibody)-1,_26-DYN-3000 (Unsprung Assembly),54148,6791,0,1618,731,265,1618,730,264
+main:515:0,26-DYN-3100-04-R2 (Rear Upright)-1,_26-DYN-3000 (Unsprung Assembly),8800,705,0,207,118,0,206,110,0
+main:520:0,26-DYN-07-3100-R2 (Rear Upright Enclosure )-2,_26-DYN-3000 (Unsprung Assembly),17070,417,0,39,0,0,38,0,0
+main:524:0,26-DYN-3100-04-R2 (Rear Upright)-2,_26-DYN-3000 (Unsprung Assembly),8852,692,0,207,118,0,206,118,0
+main:529:0,26-DYN-07-3100-R2 (Rear Upright Enclosure )-1,_26-DYN-3000 (Unsprung Assembly),17070,405,0,39,0,0,38,0,0
+main:530:1,25-DYN-2300-03-R1 (Mounted Tires Multibody)-1,_26-DYN-3000 (Unsprung Assembly),54148,6784,0,1618,731,265,1618,730,262
+main:539:0,26-DYN-3200-03-R1 (Rear Hub)-1,_26-DYN-3000 (Unsprung Assembly),45058,217,0,115,108,35,112,108,34
+main:540:0,26-DYN-3200-01-R2  (Tripod Bearing Seal Mount)-1,_26-DYN-3000 (Unsprung Assembly),13134,309,0,39,0,0,36,0,0
+main:541:0,26-DYN-3200-03-R2 (Rear Hub Nut)-1,_26-DYN-3000 (Unsprung Assembly),12496,139,0,70,35,0,68,32,0
+main:548:0,25-DYN-2100-05-R1 (Centerlock)-1,_26-DYN-3000 (Unsprung Assembly),35490,354,0,70,35,0,70,34,0
+main:550:0,"DL-ZB5AS864-Mouser (E-Stop, 60 mm)-2","DL-ZB5AS864-Mouser (E-Stop, 60 mm)-2",7530,390,0,104,54,12,104,54,12
+main:550:1,"DL-ZB5AS864-Mouser (E-Stop, 60 mm)-2","DL-ZB5AS864-Mouser (E-Stop, 60 mm)-2",1148,91,0,104,54,12,104,54,11
+main:552:0,"DL-ZB5AS864-Mouser (E-Stop, 60 mm)-1","DL-ZB5AS864-Mouser (E-Stop, 60 mm)-1",7530,390,0,104,54,12,104,53,11
+main:552:1,"DL-ZB5AS864-Mouser (E-Stop, 60 mm)-1","DL-ZB5AS864-Mouser (E-Stop, 60 mm)-1",1148,91,0,104,54,12,103,54,12
+main:738:0,26-PTN-1100-02 (Sideplates)-2,26-PTN-1000-R1 (Battery Assembly),75421,283,0,115,106,54,110,104,52
+main:741:0,26-PTN-1100-06 (Case Lid)-2,26-PTN-1000-R1 (Battery Assembly),44,3950,0,44,44,44,44,44,44
+main:746:0,26-PTN-1100-01 (Baseplate)-1,26-PTN-1000-R1 (Battery Assembly),60,450,0,28,0,0,28,0,0
+main:746:1,26-PTN-1100-01 (Baseplate)-1,26-PTN-1000-R1 (Battery Assembly),6052,44,0,28,0,0,28,0,0
+main:748:0,26-PTN-1100-03 (Backplate)-2,26-PTN-1000-R1 (Battery Assembly),12,161,0,12,12,12,12,12,12
+main:748:1,26-PTN-1100-03 (Backplate)-2,26-PTN-1000-R1 (Battery Assembly),816,5069,0,115,106,54,114,106,54
+main:749:0,26-PTN-1100-05 (Front Plate)-2,26-PTN-1000-R1 (Battery Assembly),564,40,0,28,0,0,28,0,0
+main:749:1,26-PTN-1100-05 (Front Plate)-2,26-PTN-1000-R1 (Battery Assembly),12,12,0,12,0,0,12,0,0
+main:751:0,26-PTN-1100-11 (Case Seal)-1,26-PTN-1000-R1 (Battery Assembly),280,52,0,28,0,0,28,0,0
+main:1553:0,26-PTN-3200-05-R1 (Left Differential Mount)-1,_26-PTN-3000 (Drivetrain Assembly),8598,1520,0,94,57,20,94,56,20
+main:1556:0,26-PTN-3200-04-R1 (TRE Steel Shaft)-7,_26-PTN-3000 (Drivetrain Assembly),5956,1297,0,42,40,20,42,40,20
+main:1557:0,26-PTN-3200-04-R1 (TRE Steel Shaft)-3,_26-PTN-3000 (Drivetrain Assembly),5956,1292,0,42,40,20,42,40,20
+main:1561:0,26-PTN-3200-06-R1 (Right Differential Mount)-2,_26-PTN-3000 (Drivetrain Assembly),8980,818,0,94,57,0,94,56,0
+main:1582:1,DRX00002471^Adjustable Drexler V2(2)_Adjustable Drexler V2-1,_26-PTN-3000 (Drivetrain Assembly),32972,702,0,33,57,0,30,53,0
+main:1603:2,DSD-240-600-0006-00_Sperrdifferenzial_Geh_use_F.S._4_HAG^Adjustable Drexler V2(2)_Adjustable Drexler V2-1,_26-PTN-3000 (Drivetrain Assembly),29078,688,0,33,57,0,0,0,0
+main:1688:0,26-PTN-3200-03-R1 (Stub Shaft)-1,_26-PTN-3000 (Drivetrain Assembly),13860,524,0,33,57,0,32,56,0
+main:1689:0,26-PTN-3200-03-R1 (Stub Shaft)-2,_26-PTN-3000 (Drivetrain Assembly),14140,557,0,33,57,0,32,56,0
+main:1691:1,Brembo p2.34-1,_26-PTN-3000 (Drivetrain Assembly),30132,1035,0,94,57,0,90,56,0
+main:1693:0,26-PTN-3210-02 (Jacking Point)-1,_26-PTN-3000 (Drivetrain Assembly),3744,1745,0,94,57,20,88,56,20
+main:1694:0,26-PTN-3000-01-R2 (Driven Sprocket)-1,_26-PTN-3000 (Drivetrain Assembly),10172,2238,0,94,57,20,68,50,16
+main:1701:0,26-DYN-2210-02-R1 (Rear Rotor)-1,_26-PTN-3000 (Drivetrain Assembly),12132,1163,0,112,109,0,104,100,0
+main:1704:0,26-PTN-3200-11-R1 (Chain Guard)-1,_26-PTN-3000 (Drivetrain Assembly),1120,2980,0,94,57,20,94,56,20
+main:1707:2,26-PTN-3200-09-R1 (Sprocket-Spline Adaptor)-1,_26-PTN-3000 (Drivetrain Assembly),23610,369,0,33,57,0,0,0,0
+main:1761:0,26-PTN-3100-02 (Stator-Side Mount)-1,_26-PTN-3000 (Drivetrain Assembly),5176,965,0,94,57,0,90,56,0
+main:1765:0,EMRAX 228 LC-1,_26-PTN-3000 (Drivetrain Assembly),43054,1299,0,178,122,64,177,118,61
+main:1769:0,26-PTN-3100-01-R1 (Rotor Side Mount)-1,_26-PTN-3000 (Drivetrain Assembly),8050,1468,0,112,109,0,110,106,0
+main:1773:0,26-PTN-3100-03-R1 (Motor Output Shaft)-2,_26-PTN-3000 (Drivetrain Assembly),13866,379,0,33,57,0,32,52,0
+main:1779:0,26-PTN-3100-07-R1 (Motor Backshell)-2,_26-PTN-3000 (Drivetrain Assembly),9534,730,0,33,57,0,32,54,0
+main:1780:0,26-PTN-3100-05-R2 (Scatter Shield)-1,_26-PTN-3000 (Drivetrain Assembly),2024,2579,0,94,57,20,94,56,18
+main:1786:0,h4k180-w20035xx-bba_100_shrink-1,_26-PTN-3000 (Drivetrain Assembly),135485,524,0,33,57,0,0,0,0
+main:1796:0,26-PTN-3300-01-R3 (Inverter Mount)-2,_26-PTN-3000 (Drivetrain Assembly),3756,1793,0,94,57,20,94,56,0
+main:1809:0,26_PTN_2200_01_R1 (EBP40)-2,26-PTN-2000 (Thermals Assembly),43056,558,0,33,57,0,32,56,0
+main:1810:0,26-PTN-2200-03-R1 (Catch Can Mount)-1,26-PTN-2000 (Thermals Assembly),8208,137,0,33,0,0,28,0,0
+main:1819:0,26_PTN_2200_01_R1 (EBP40)-1,26-PTN-2000 (Thermals Assembly),43056,606,0,33,57,0,32,56,0
+main:1820:0,26_PTN_2200_02_R1 (Amazon Catch Can)-1,26-PTN-2000 (Thermals Assembly),9992,906,0,94,57,0,94,54,0
+main:1823:0,AFB1224EHE-EP-1,26-PTN-2000 (Thermals Assembly),31172,1682,0,94,57,20,94,56,16
+main:1824:0,AFB1224EHE-EP-2,26-PTN-2000 (Thermals Assembly),31172,1971,0,94,57,20,92,56,20
+main:1827:0,AFB1224EHE-EP-3,26-PTN-2000 (Thermals Assembly),31172,1761,0,94,57,20,94,52,18
+main:1828:0,26-PTN-2200-03-R1 (Catch Can Mount)-2,26-PTN-2000 (Thermals Assembly),8208,150,0,33,0,0,32,0,0
+main:1854:0,Tube-250X010_3^Tube_10-26-PTN-2000 (Thermals Assembly)-1,26-PTN-2000 (Thermals Assembly),7356,157,0,33,0,0,32,0,0
+main:1856:0,Tube-625X020^Tube_13-26-PTN-2000 (Thermals Assembly)-1,26-PTN-2000 (Thermals Assembly),13716,284,0,33,57,0,32,56,0
+main:1857:0,Tube-625X020_4^Tube_13-26-PTN-2000 (Thermals Assembly)-1,26-PTN-2000 (Thermals Assembly),12762,284,0,33,57,0,32,56,0
+main:1860:0,Tube-625X020_5^Tube_13-26-PTN-2000 (Thermals Assembly)-1,26-PTN-2000 (Thermals Assembly),12818,265,0,33,57,0,32,56,0
+main:1862:0,Tube-500X020^Tube_15-26-PTN-2000 (Thermals Assembly)-001-1,26-PTN-2000 (Thermals Assembly),11312,147,0,33,0,0,32,0,0
+main:1864:0,Tube-313X016^Tube_14-26-PTN-2000 (Thermals Assembly)-1,26-PTN-2000 (Thermals Assembly),17628,198,0,33,0,0,22,0,0
+main:1868:0,26-PTN-2200-05-R1 (Radiator Mount)-1,26-PTN-2000 (Thermals Assembly),19972,738,0,33,57,0,30,48,0
+main:1869:0,26-PTN-2200-04-R2 (Pump Mount Round Stilts)-1,26-PTN-2000 (Thermals Assembly),37386,1051,0,94,57,0,84,54,0
+main:1871:0,26-PTN-2200-06-R1 (Thermal Sensor Enclosure)-1,26-PTN-2000 (Thermals Assembly),63848,384,0,33,57,0,32,54,0
+main:1884:0,Mirror26-AER-2402-02 (Element 2 Composite)-1,_26-AER-2400 (Side Wing Assem),452,6489,0,248,134,55,248,134,54
+main:1889:0,Mirror26-AER-2401-02 (Element 1 Composite)-1,_26-AER-2400 (Side Wing Assem),602,6496,0,248,134,55,248,134,54
+main:1893:0,Mirror26-AER-2400-01 (Side Wing Mounting Rods)-7,_26-AER-2400 (Side Wing Assem),304,299,0,48,25,12,48,24,12
+main:1896:0,26-AER-2400-01 (30315T570_316 SS TURNBUCKLE)-2,_26-AER-2400 (Side Wing Assem),65816,160,0,48,0,0,46,0,0
+main:1906:0,Mirror26-Aer-2400-04 (Endplate Inner Composite)-3,_26-AER-2400 (Side Wing Assem),512,3855,0,248,134,55,248,134,54
+main:1909:0,Mirror26-AER-2400-01 (Side Wing Mounting Back Rods)-8,_26-AER-2400 (Side Wing Assem),288,308,0,48,25,12,48,24,12
+main:1913:0,26-AER-2400-01 (Side Wing Mounting Rods)-1,_26-AER-2400 (Side Wing Assem),304,299,0,48,25,12,48,24,12
+main:1925:0,26-AER-2402-02 (Element 2 Composite)-1,_26-AER-2400 (Side Wing Assem),598,6479,0,248,134,55,248,134,54
+main:1928:0,26-AER-2401-02 (Element 1 Composite)-1,_26-AER-2400 (Side Wing Assem),452,6488,0,248,134,55,248,134,54
+main:1939:0,26-AER-2400-01 (Side Wing Mounting Back Rods)-1,_26-AER-2400 (Side Wing Assem),288,308,0,48,25,12,48,24,12
+main:1947:0,26-AER-2403-03 (Cables)-1,_26-AER-2400 (Side Wing Assem),192,80,0,90,29,0,90,28,0
+main:1948:0,26-AER-2400-04 (Inboard Composite)-2,_26-AER-2400 (Side Wing Assem),416,3833,0,248,134,55,248,134,50
+main:1949:0,26-AER-2400-01 (30315T570_316 SS TURNBUCKLE)-1,_26-AER-2400 (Side Wing Assem),65816,160,0,48,0,0,44,0,0
+main:1970:0,26-AER-2200-01 (RW 5th Element Composite Shell)-1,_26-AER-2200-01 (Rear Wing Assembly With Airfoils),444,9446,0,248,134,55,248,134,54
+main:1976:0,26-AER-2200-01 (RW 4th Element Composite Shell)-1,_26-AER-2200-01 (Rear Wing Assembly With Airfoils),552,14176,0,248,134,55,248,134,54
+main:1982:0,Carbon Tube^26-AER-2200-01 (Mounting Rod 1 Assembly)-1,_26-AER-2200-01 (Rear Wing Assembly With Airfoils),324,451,0,48,25,0,48,24,0
+main:1986:0,26-AER-2200-01 (RW 1st Element Composite Shell)-1,_26-AER-2200-01 (Rear Wing Assembly With Airfoils),516,18800,0,248,134,55,248,134,54
+main:1991:0,Carbon Tube^26-AER-2200-01 (Mounting Rod 1 Assembly)-1,_26-AER-2200-01 (Rear Wing Assembly With Airfoils),324,451,0,48,25,0,48,24,0
+main:1999:0,26-AER-2200-01 (RW 2nd Element Composite Shell)-1,_26-AER-2200-01 (Rear Wing Assembly With Airfoils),516,20987,0,248,134,55,248,134,54
+main:2001:0,26-AER-2200-01 (RW 3rd Element Composite Shell)-1,_26-AER-2200-01 (Rear Wing Assembly With Airfoils),504,30632,0,248,134,55,248,134,54
+main:2005:0,26-AER-1100-R1 (Swan Necks)-1,_26-AER-2200-01 (Rear Wing Assembly With Airfoils),11612,4176,0,402,185,80,386,180,64
+main:2043:0,Part5^_26-AER-2200-01 (Rear Wing Assembly With Airfoils)-1,_26-AER-2200-01 (Rear Wing Assembly With Airfoils),48,418,0,48,29,0,48,29,0
+main:2045:0,Mirror26-AER-2300-14-R1 (Cable Insert)-6,_26-AER-2300-01 (Front Wing Assembly),1476,520,0,48,25,12,48,22,6
+main:2049:0,26-AER-2304-04-R1 (2nd Element Composite Right)-1,_26-AER-2300-01 (Front Wing Assembly),604,13017,0,248,134,55,248,134,54
+main:2053:0,26-AER-2305-02-R1 (3rd Element Composite)-2,_26-AER-2300-01 (Front Wing Assembly),536,6313,0,248,134,55,248,134,54
+main:2058:0,26-AER-2304-03-R1 (2nd Element Composite Left)-1,_26-AER-2300-01 (Front Wing Assembly),600,13019,0,248,134,55,248,134,54
+main:2066:0,26-AER-2303-02-R1 (1st Element Composite)-3,_26-AER-2300-01 (Front Wing Assembly),684,45640,0,248,134,55,248,134,54
+main:2078:0,26-AER-2305-02-R1 (3rd Element Composite)-2,_26-AER-2300-01 (Front Wing Assembly),536,6313,0,248,134,55,248,134,54
+main:2088:0,26-AER-2300-02-R1 (Mount Swan Neck)-1,_26-AER-2300-01 (Front Wing Assembly),2720,254,0,48,25,0,32,20,0
+main:2095:0,26-AER-2300-02-R1 (Mount Swan Neck)-2,_26-AER-2300-01 (Front Wing Assembly),2720,254,0,48,25,0,32,20,0
+main:2099:0,26-AER-2300-13-R1 (Carbon Rod)-1,_26-AER-2300-01 (Front Wing Assembly),192,531,0,48,25,12,48,24,12
+main:2107:0,26-AER-2300-13-R1 (Carbon Rod)-1,_26-AER-2300-01 (Front Wing Assembly),192,532,0,48,25,12,48,24,12
+main:2124:0,26-AER-2300-14-R1 (Cable Insert)-1,_26-AER-2300-01 (Front Wing Assembly),1476,520,0,48,25,12,48,24,10
+main:2136:0,26-AER-2100 (Nosecone - Andrew)-1,26-AER-2100 (Nosecone - Andrew)-1,5116,99224,0,2788,1176,450,2787,1176,450
+rim:1:0,25-BDY-1300-01-R1 (Wheel)-2,rim,5350,297,0,342,143,0,342,138,0
+rim:1:1,25-BDY-1300-01-R1 (Wheel)-2,rim,3896,1038,0,1170,143,0,1170,130,0
+rim:2:0,25-BDY-1300-02-R1 (Longhorn)-1,rim,924,45,0,450,34,0,450,34,0
+rim:3:0,DL-PBS33BBUX-Amazon (Waterproof Push-Button Switches)-1,rim,734,17,0,86,12,0,86,11,0
+rim:3:1,DL-PBS33BBUX-Amazon (Waterproof Push-Button Switches)-1,rim,1886,14,0,86,12,0,86,11,0
+rim:4:2,DL-7105TCWZQE-DigiKey (Momentary 3pos Toggle Switch)-1,rim,14395,2,0,81,0,0,81,0,0
+rim:4:3,DL-7105TCWZQE-DigiKey (Momentary 3pos Toggle Switch)-1,rim,6267,16,0,81,0,0,0,0,0
+rim:5:2,DL-7105TCWZQE-DigiKey (Momentary 3pos Toggle Switch)-4,rim,14395,3,0,81,0,0,81,0,0
+rim:5:3,DL-7105TCWZQE-DigiKey (Momentary 3pos Toggle Switch)-4,rim,6267,15,0,81,0,0,0,0,0
+rim:6:2,DL-7105TCWZQE-DigiKey (Momentary 3pos Toggle Switch)-2,rim,14395,2,0,81,0,0,81,0,0
+rim:6:3,DL-7105TCWZQE-DigiKey (Momentary 3pos Toggle Switch)-2,rim,6267,15,0,81,0,0,0,0,0
+rim:7:0,DL-PBS33BBUX-Amazon (Waterproof Push-Button Switches)-2,rim,734,17,0,86,12,0,86,12,0
+rim:7:1,DL-PBS33BBUX-Amazon (Waterproof Push-Button Switches)-2,rim,1886,14,0,86,12,0,86,12,0
+rim:8:2,DL-7105TCWZQE-DigiKey (Momentary 3pos Toggle Switch)-3,rim,14395,2,0,81,0,0,81,0,0
+rim:8:3,DL-7105TCWZQE-DigiKey (Momentary 3pos Toggle Switch)-3,rim,6267,15,0,81,0,0,0,0,0
+rim:10:0,25-BDY-1300-04-R1 (Top Grips)-2,rim,11268,1124,0,1665,302,0,1664,302,0
+dash:1:0,25-BDY-1700-12-R1 (RTDS Cover)-2,dash,14625,99,0,115,0,0,115,0,0
+dash:1:1,25-BDY-1700-12-R1 (RTDS Cover)-2,dash,831,27,0,115,0,0,114,0,0
+dash:1:2,25-BDY-1700-12-R1 (RTDS Cover)-2,dash,532,3,0,115,0,0,115,0,0
+dash:898:0,26-BDY-1700-01-R3 (Dash Body Respin)-3,dash,14414,2629,0,900,143,0,896,142,0
+dash:900:0,BIVAR__INC_Part20^PM5-KNXXXWXX.X_A-2,dash,38178,14,0,115,0,0,114,0,0
+dash:902:0,Estop Kippling-1,dash,32896,122,0,230,42,0,230,42,0
+dash:903:0,BIVAR__INC_Part20^PM5-KNXXXWXX.X_A-1,dash,38178,13,0,115,0,0,114,0,0

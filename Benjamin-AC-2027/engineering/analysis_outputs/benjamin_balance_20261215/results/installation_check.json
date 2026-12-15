@@ -1,0 +1,16 @@
+{
+  "sessions": 7,
+  "restored_path_counts": [
+    103,
+    103,
+    103,
+    103,
+    103,
+    103,
+    103
+  ],
+  "last_snapshot_verified": true,
+  "live_test_paths_clear": true,
+  "pad_and_driver_hashes_verified": true,
+  "preserved_release_files": 57
+}

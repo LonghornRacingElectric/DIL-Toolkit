@@ -1,0 +1,121 @@
+{
+  "note": "This checks playback against simulated RPM. No microphone calibration or Benjamin acoustic measurement.",
+  "peak_kmh": 139.622391,
+  "peak_rpm": 6261.01318,
+  "pitch": {
+    "analysed_windows": 479,
+    "bin_spacing_hz": 5.859375,
+    "median_abs_pct": 0.29922203686751164,
+    "p95_abs_pct": 2.7239144874162387,
+    "pct_within_5": 97.7035490605428,
+    "rpm_cutoff": 650,
+    "search_half_width_hz": 164.0625,
+    "single_alignment_s": 2.5900000000000025
+  },
+  "preview": {
+    "fade_s": 0.065,
+    "gain_db": 29.03837522001538,
+    "sha256": "c7573cee31c6d5b140ff17ea5c686d618fab9598e7349775615805583a0b2325",
+    "trim_s": [
+      1.9200000000000026,
+      14.290000000000003
+    ]
+  },
+  "raw_capture_sha256": "8dd9f677e4c9001f4c1b0b44d7f11098d1c14539e767ce66608ce383c381aa1c",
+  "rows": 2520,
+  "sample_rate": 24000,
+  "session": "sound07",
+  "timeline": {
+    "body": {
+      "active_peak_volume": 0.4512818,
+      "actual_advance_s": 24.987999999999996,
+      "all_in_range": true,
+      "all_playing": true,
+      "error_pct": -0.006310604606207804,
+      "expected_advance_s": 24.989576993396813,
+      "length_s": 2.323,
+      "pitch_while_active": [
+        0.8932,
+        1.1129
+      ]
+    },
+    "fan": {
+      "active_peak_volume": 0.077476,
+      "actual_advance_s": 26.507000000000012,
+      "all_in_range": true,
+      "all_playing": true,
+      "error_pct": -0.011522663222440777,
+      "expected_advance_s": 26.510054664319068,
+      "length_s": 1.408,
+      "pitch_while_active": [
+        0.99,
+        1.015
+      ]
+    },
+    "lift": {
+      "active_peak_volume": 0.2741691,
+      "actual_advance_s": 17.27,
+      "all_in_range": true,
+      "all_playing": true,
+      "error_pct": -0.06452062617368082,
+      "expected_advance_s": 17.281149906129446,
+      "length_s": 1.965,
+      "pitch_while_active": [
+        0.5864,
+        1.5611
+      ]
+    },
+    "low": {
+      "active_peak_volume": 0.4183222,
+      "actual_advance_s": 20.338,
+      "all_in_range": true,
+      "all_playing": true,
+      "error_pct": -0.130641746157234,
+      "expected_advance_s": 20.364604675145628,
+      "length_s": 1.698,
+      "pitch_while_active": [
+        0.14,
+        1.7073
+      ]
+    },
+    "overrun": {
+      "active_peak_volume": 0.2522643,
+      "actual_advance_s": 12.198999999999998,
+      "all_in_range": true,
+      "all_playing": true,
+      "error_pct": -0.09452365682656172,
+      "expected_advance_s": 12.210541850675595,
+      "length_s": 2.485,
+      "pitch_while_active": [
+        0.6315,
+        1.7006
+      ]
+    },
+    "pull": {
+      "active_peak_volume": 0.4830454,
+      "actual_advance_s": 17.733,
+      "all_in_range": true,
+      "all_playing": true,
+      "error_pct": -0.0655042128788419,
+      "expected_advance_s": 17.744623475936226,
+      "length_s": 2.707,
+      "pitch_while_active": [
+        0.6264,
+        1.7154
+      ]
+    },
+    "top": {
+      "active_peak_volume": 0.5251725,
+      "actual_advance_s": 12.190999999999999,
+      "all_in_range": true,
+      "all_playing": true,
+      "error_pct": -0.1600408148514254,
+      "expected_advance_s": 12.210541850675595,
+      "length_s": 5.556,
+      "pitch_while_active": [
+        0.6215,
+        1.7337
+      ]
+    }
+  }
+}

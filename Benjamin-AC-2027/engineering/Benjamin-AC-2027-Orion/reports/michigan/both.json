@@ -1,0 +1,14 @@
+{
+  "video": {
+    "frames": 4766,
+    "rate": 60,
+    "duration": 79.4333,
+    "output_audio": {
+      "lufs": -16.2,
+      "peak": -3.7
+    },
+    "bytes": 162980833,
+    "sha256": "b27be6b06646bd6b9039d4e8d5468bff38e83f71a1a041af3f9051af94d8cf6c"
+  },
+  "caption": "Two separate practices synchronized to launch. Cockpit sound and telemetry."
+}

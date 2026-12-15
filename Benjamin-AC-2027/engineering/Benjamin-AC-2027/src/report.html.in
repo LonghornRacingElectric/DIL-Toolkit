@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Benjamin 2027 · Assetto Corsa and BobSim</title>
+<style>
+:root{--ink:#122632;--muted:#536979;--rule:#d7dfdf;--paper:#f8f8f5;--flame:#bb4400;--aqua:#007970;--navy:#122a38;--sky:#e6f8f4}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.48 "Segoe UI",Arial,sans-serif}
+main,header{max-width:1250px;margin:auto;padding:0 32px}b,strong,h1,h2,h3{font-weight:650}h1,h2,h3,p{margin:0}
+h1{font-size:clamp(38px,6vw,74px);letter-spacing:-.05em;line-height:1.06}h2{font-size:27px;line-height:1.25;letter-spacing:-.03em}
+h3{font-size:18px;letter-spacing:-.015em}a{color:var(--aqua);text-underline-offset:3px} small,.small{font-size:13px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:19px 0 15px}
+.eyebrow,legend,label,.label{font:650 11px/1.4 "Segoe UI",Arial,sans-serif;text-transform:uppercase;letter-spacing:.105em;color:var(--muted)}
+.brand{display:flex;align-items:center;gap:12px;letter-spacing:.1em;font-weight:700;font-size:12px}
+.brand i{background:var(--flame);transform:skewX(-18deg);display:inline-block;width:8px;height:20px;box-shadow:12px 0 var(--flame);margin-right:14px}
+.hero{display:grid;background:var(--navy);grid-template-columns:1fr 46%;color:white;border-radius:16px;overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover;display:block;object-position:50% 51%}
+.intro{padding:32px 35px;align-self:center}.intro p{max-width:530px;font-size:16px;color:#d4e1e7;margin:14px 0 20px}
+.intro .eyebrow{color:#ffb47c;margin-bottom:10px;display:block}
+.audio{display:flex;align-items:center;gap:12px;color:#cddde5;font-size:12px}audio{width:240px;height:35px;max-width:100%}
+.metrics{margin:18px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card,.block{border:1px solid var(--rule);background:white;border-radius:14px;padding:21px;min-width:0}
+.card b{display:block;font:650 30px/1.35 "Segoe UI";letter-spacing:-.035em;margin:2px 0;font-variant-numeric:tabular-nums}
+.card small,.muted{color:var(--muted)}
+nav{display:flex;gap:25px;border-bottom:1px solid #c4d0d4;overflow-x:auto;scrollbar-width:thin;margin-bottom:20px}
+button{cursor:pointer;color:var(--muted);background:none;border:0;font:600 15px "Segoe UI";padding:13px 0 12px;white-space:nowrap;border-bottom:3px solid transparent}
+button[aria-pressed=true]{color:var(--flame);border-color:var(--flame)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #54b6b2;outline-offset:2px}
+.block+.block{margin-top:16px}.block>p,.summary{max-width:92ch;color:var(--muted);margin:9px 0}
+.toolbar{display:flex;justify-content:flex-start;align-items:end;gap:12px;flex-wrap:wrap;margin:18px 0 10px}
+.toolbar label{display:flex;flex-direction:column;gap:5px;max-width:100%}
+select{font:550 14px "Segoe UI",Arial;padding:9px 30px 9px 9px;min-height:40px;max-width:100%;color:var(--ink);border:1px solid #b5c1c6;background:white;border-radius:7px}
+.outcome{font-size:14px;padding:11px 15px;border-left:4px solid var(--aqua);background:#eaf5f2;margin:16px 0}
+.warn{border-color:#ca5802;background:#fff1dc;color:#653312}
+.legend{display:flex;flex-wrap:wrap;align-items:center;gap:16px;font-size:14px;font-weight:600;margin:9px 0}
+.ac{color:var(--flame)}.bob{color:var(--aqua)}.legend .ac:before,.legend .bob:before{content:"";display:inline-block;width:24px;border-top:3px solid currentColor;vertical-align:middle;margin-right:7px}
+.legend .bob:before{border-top-style:dashed}.legend .muted{margin-left:auto;font-weight:400}
+.graph{position:relative;width:100%;overflow:hidden}.graph canvas{display:block;width:100%;height:340px;cursor:crosshair;touch-action:pan-y}
+.cursor{display:grid;grid-template-columns:92px 1fr;align-items:center;gap:12px;margin:7px 0 12px;font-variant-numeric:tabular-nums}
+input[type=range]{accent-color:var(--flame);margin:0;min-width:0;width:100%}
+.valuebar{display:grid;grid-template-columns:repeat(4,1fr);background:#f3f6f6;border-radius:10px;padding:14px 16px;gap:10px;margin:6px 0 13px}
+.valuebar b{font-size:21px;letter-spacing:-.028em;font-variant-numeric:tabular-nums;display:block;overflow-wrap:anywhere}
+.scroll{overflow-x:auto;margin:12px 0;scrollbar-width:thin}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;vertical-align:top;border-bottom:1px solid #e1e7e7;white-space:nowrap;padding:8px 10px}
+thead th{background:#f2f5f5;color:#485e69;font-size:12px;font-weight:650}
+th:first-child,td:first-child{text-align:left}td:first-child{font-weight:600}
+tbody tr:last-child td{border-bottom:0}tbody tr:hover{background:#f3f8fa}
+tr.warn td{background:#fff3df}td.g{color:var(--aqua)}td.o{color:var(--flame)}
+section[hidden]{display:none}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.bottom{font-size:14px;color:var(--muted);margin:25px 0 54px;max-width:100ch}
+.details p{margin:5px 0 14px;color:var(--muted)}.details li{padding-bottom:5px}
+code{font-size:13px;overflow-wrap:anywhere}.legend span:last-child:not(.muted){margin:0}
+@media(max-width:850px){main,header{padding:0 16px}.hero{grid-template-columns:1fr}.hero img{height:auto;max-height:none}.intro{padding:24px}.card,.block{padding:14px}.metrics{gap:9px}.card b{font-size:22px}.twocol{grid-template-columns:1fr}.valuebar{grid-template-columns:1fr 1fr}.graph canvas{height:300px}.audio{flex-wrap:wrap}}
+@media(max-width:560px){main,header{padding:0 11px}body{font-size:15px}.top .eyebrow{display:none}.metrics{grid-template-columns:1fr;margin:10px 0}.card{display:grid;grid-template-columns:1fr 1fr;gap:4px 8px;align-items:center;padding:10px 12px}.card small{grid-column:1/-1}.card b{text-align:right;font-size:21px}.toolbar label{width:100%}.legend{gap:10px}.legend .muted{margin:0}.brand{font-size:11px}.block{padding:12px}.intro{padding:19px}.valuebar b{font-size:18px}h2{font-size:23px}.graph canvas{height:278px}nav{gap:4px 18px;flex-wrap:wrap;padding:4px 0}button{padding:7px 0 6px;font-size:14px}}
+</style>
+</head>
+<body>
+<header>
+<div class="top"><div class="brand"><i></i>LONGHORN RACING ELECTRIC</div><div class="eyebrow">Vehicle dynamics &nbsp; / &nbsp; Driver-in-the-loop &nbsp; / &nbsp; 2027</div></div>
+<div class="hero">
+<div class="intro"><span class="eyebrow">Assetto Corsa &nbsp; × &nbsp; BobSim &nbsp; / &nbsp; Dry asphalt</span><h1>Benjamin <span style="color:#ff9c50">27</span></h1>
+<p>How closely does the driver-in-the-loop car follow the 2027 model? Compare the same inputs, inspect each tire and see where the predictions separate.</p>
+<div class="audio"><audio controls preload="metadata" aria-label="Synthesized Benjamin motor, telemetry-driven preview" src="data:audio/wav;base64,%%AUDIO%%"></audio><span>Motor preview<br>from AC telemetry</span></div></div>
+<img alt="Original number 27 electric car on the dynamics pad in Assetto Corsa" src="data:image/jpeg;base64,%%PREVIEW%%">
+</div>
+</header>
+<main>
+<div class="metrics" id="kpis"></div>
+<nav aria-label="Test groups" id="nav"><button data-target="history" aria-pressed="true">Time histories</button><button data-target="steady" aria-pressed="false">Steady turns</button><button data-target="r20" aria-pressed="false">R20 curves</button><button data-target="edge" aria-pressed="false">Traction limit</button><button data-target="method" aria-pressed="false">Model &amp; limits</button></nav>
+<section id="history">
+<div class="block">
+<h2 id="historyTitle">Matched driver inputs</h2>
+<div class="toolbar">
+<label>Maneuver<select id="case"></select></label>
+<label>Signal<select id="signal"></select></label>
+<label>AC setup<select id="setup"></select></label>
+<label>BobSim reference<select id="ref"></select></label></div>
+<div class="outcome" id="note"></div>
+<div class="legend"><span class="ac">Assetto Corsa</span><span class="bob">BobSim reference</span><span class="muted small" id="unit"></span></div>
+<div class="graph"><canvas id="curve" aria-label="Time histories of the selected channel, with a separate signed difference below"></canvas></div>
+<div class="cursor"><b id="stamp"></b><input type="range" id="tick" min="0" value="0" aria-label="Time cursor"></div>
+<div class="valuebar" id="readout"></div>
+<div class="scroll"><table><thead><tr><th>Wheel at cursor</th><th>AC load · N</th><th>Ref. load · N</th><th>Δ N</th><th>AC Fx · N</th><th>AC Fy · N</th><th>α · °</th><th>κ · %</th><th>Mz · Nm</th></tr></thead><tbody id="wheels"></tbody></table></div>
+<p class="small" id="wheelcaption"></p>
+</div>
+<div class="block"><h2>Default setup errors over each run</h2>
+<p>Root mean square error at common timestamps. Yaw rate is in degrees per second. Roll and sideslip are in degrees. Sideslip excludes speeds below 3 m/s. Wheel load pools all four corners. Amber rows reached slip outside the tire fit.</p>
+<div class="scroll"><table><thead><tr><th>Maneuver</th><th>Speed · m/s</th><th>Yaw · °/s</th><th>Roll · °</th><th>Sideslip · °</th><th>Load · N</th><th>AC load range · N</th></tr></thead><tbody id="scorecard"></tbody></table></div>
+</div>
+</section>
+<section id="steady" hidden><div class="block">
+<h2>Constant-speed cornering</h2>
+<p>AC held the requested speed with a pedal controller. Steering followed the prescribed handwheel angle. Each result averages the last 680 ms of a hold. Positive steering turns left.</p>
+<div class="toolbar"><label>Test series<select id="turnType"><option value="turns">20 signed handwheel angles</option><option value="circle">9.125 m and 25 m radius targets</option><option value="off">Correlation off · 20 angles</option><option value="sensitivity">Default AC vs forces-only BobSim</option><option value="simple">Forces only in both · test rig</option></select></label><label>Wheel load coverage<select id="coverage"><option value="all">Show all</option><option value="inside">197 to 1,207 N</option><option value="outside">Outside the fitted load range</option></select></label></div>
+<div class="outcome" id="trimNote"></div>
+<div class="valuebar" id="turnMetrics"></div>
+<div class="scroll"><table><thead><tr><th>Speed · m/s</th><th>Hand · °</th><th>AC · g</th><th>Ref. · g</th><th>Δ g</th><th>Δ roll · °</th><th>Δ sideslip · °</th><th>Load MAE · N</th><th>Min. load · N</th></tr></thead><tbody id="turnRows"></tbody></table></div>
+<p class="small">Only converged reference trims are shown. The radius cases use the speed and steering from a prescribed-radius BobSim solve. AC can follow a slightly different radius. Amber flags a tire outside the fitted load range in either model. Camber coverage is a separate limitation.</p>
+</div></section>
+<section id="r20" hidden><div class="block"><h2>R20 force and moment curves</h2>
+<p>The two traces overlap at plotting precision. This tests the equations inside the car’s Lua script against the independent tire evaluator. Both use the same hybrid coefficients.</p>
+<div class="toolbar">
+<label>Vertical load<select id="fz"></select></label><label>Inclination<select id="gamma"></select></label><label>Quantity<select id="axis"><option value="fy">Lateral force</option><option value="fx">Longitudinal force</option><option value="mz">Aligning moment</option><option value="cx">Combined longitudinal force</option><option value="cy">Combined lateral force</option><option value="cm">Combined aligning moment</option></select></label>
+<label id="alphaSelect" style="display:none">Slip angle<select id="theta"></select></label></div>
+<div class="legend"><span class="ac">Shipped Lua kernel</span><span class="bob">Reference evaluator</span><span id="axisText" class="small muted"></span></div>
+<div class="graph"><canvas id="tireGraph" aria-label="R20 force or moment curve at fixed wheel load and inclination"></canvas></div>
+<div class="cursor"><b id="position"></b><input id="sample" type="range" min="0" aria-label="Slip cursor"></div>
+<div class="valuebar" id="tireValues"></div><div class="outcome" id="tireNote"></div>
+<h3>Forces during driving</h3>
+<p>21 AC recordings, separated by operating range. The Python tire evaluator used the measured wheel load, slip, speed and inclination from each AC tick. This checks the force calculation at a given state. Whole-car errors also include differences in how the two simulations arrive at that state.</p>
+<div class="scroll"><table><thead><tr><th>Logged wheel states</th><th>Count</th><th>Fx RMS · N</th><th>Fy RMS · N</th><th>Mz RMS · N·m</th><th>Worst |ΔFx| · N</th></tr></thead><tbody id="contact"></tbody></table></div>
+<p class="small">AC reports the applied Fx and Fy one tick later. Mz here is the script request. AC averages 24 force evaluations per tick. The Python check uses the average slip once. Rows below 3 m/s are grouped first. Large differences beyond the fit include the deliberate sliding-force and low-speed corrections.</p>
+<h3>What was measured</h3><p>Round 9 target runs 2, 4 and 6 supply 16-inch lateral and moment data. Longitudinal and combined-slip behavior uses the 18-inch donor. Neither tire code nor a close launch time establishes the real 16-inch traction limit. The road scale is 0.622544 on the four peak coefficients.</p>
+</div></section>
+<section id="edge" hidden><div class="block">
+<h2>Where traction breaks away</h2><p>Each run starts from rest with a linear 300 ms ramp to the indicated pedal position. The table reports the maximum of the two driven slip ratios through 1.38 s. A crossing is the first time either exceeds the positive fit boundary of 0.25.</p>
+<div class="outcome warn" id="threshold"></div>
+<div class="scroll"><table><thead><tr><th>Throttle</th><th>AC peak κ</th><th>Ref. peak κ</th><th>AC crossing · s</th><th>Ref. crossing · s</th><th>AC end · m/s</th><th>Ref. end · m/s</th></tr></thead><tbody id="edgeRows"></tbody></table></div>
+<p class="small">Amber rows cross the fit boundary in at least one model. A dash means no crossing during the sample. Both models bound reported slip at ±2. AC fades toward directional sliding after leaving the fit. The spin path is unvalidated.</p>
+<h3>Why the launch reference uses 0.5 ms</h3>
+<p>The centered 65% launch is sensitive to numerical integration near standstill. Each row holds the same 41 × 41 suspension grid, driver and R20 equations. The AC recording stays fixed. A negative offset means the car moved right.</p>
+<div class="scroll"><table><thead><tr><th>BobSim step</th><th>Time to 75 m · s</th><th>Lateral offset · m</th><th>Peak rear κ · %</th></tr></thead><tbody id="precision"></tbody></table></div>
+<p class="small">At 0.5 ms the reference offset agrees with the 0.25 and 0.125 ms solves to the displayed precision. The 1 ms case is available in Time histories as a numerical check. Resolving the equations more closely gives no new measurements beyond the tire fit.</p>
+</div></section>
+<section id="method" hidden><div class="block details"><h2>What the comparison means</h2>
+<div class="outcome">The baseline is a no-aero 2027 BobSim 14-DOF vehicle with the R20 hybrid, explicit driveline and transient slip. The results describe agreement between simulations. No track measurements were used to validate the whole car.</div>
+<div class="twocol">
+<div><h3>Vehicle model</h3><p>Frozen Fv43 / Rv60, medium front bar and rear bar disconnected. Mass including driver is 257.640 kg. Static front share is 46%. Wheelbase is 1.5494 m and CG height is 0.2921 m.</p>
+<h3>Reference extensions</h3><p>BobSim supplies geometry, suspension, body dynamics and contact loads. The comparison adds a rigid single-speed driveline, the BobLib differential and motor equations, the R20 aligning moment and tire relaxation. The instantaneous option removes relaxation only. The effective 2027 suspension has no physical Modelica actuation assembly.</p><p id="plain"></p>
+<h3>Calibration controls</h3><p>Correlation adds a bounded steering lead, contact-frame corrections and a limited moment for inertia coupling and reduced yaw inertia. The optional right-side mirror reverses signed lateral tire offsets. Practice changes pedal authority. Each is reversible in the Driver tab.</p></div>
+<div><h3>How to read a run</h3><p>AC physics ran at a 3 ms tick. Every second sample lines up with the reference at 6 ms. From rest, BobSim integrates transient slip at 0.5 ms after a timestep sensitivity test. Rolling starts use an adaptive stiff solver. The chassis pulse test reports at 3 ms for both. Positive steering and yaw turn left. The solid lower trace is AC minus the selected reference. Driver inputs skipped the wheel and pedal hardware.</p><p id="consistency"></p>
+<h3>Operating limits</h3><p>Fixed 12 psi, flat dry asphalt and no aero. Temperature, wear, battery depletion, sustained derating and physical steering effort still need verification. The file declares bounds of 197–1,207 N, ±12.25° slip angle and 0–4° inclination. Negative inclination extrapolates the fitted data. The hybrid declares a slip ratio window of −0.35 to +0.25.</p>
+<h3>Audio</h3><p>The preview uses the four synthesized loops, motor torque, RPM and pedal telemetry. It is normalized for listening, without the in-game spatial mixer.</p></div>
+</div></div></section>
+<div class="bottom">LHRe &nbsp; / &nbsp; Benjamin 2027 &nbsp; / &nbsp; R20 hybrid &nbsp; / &nbsp; Assetto Corsa with CSP 0.2.11. All measurements are from the included flat pad. The build folder contains the calibration log, source hashes and CSV scores.</div>
+</main>
+<script type="application/json" id="dataset">%%DATA%%</script>
+<script>
+'use strict'
+const D=JSON.parse(document.getElementById('dataset').textContent), $=id=>document.getElementById(id)
+const f=(n,p=3)=>n==null || !Number.isFinite(n)?'—':n.toFixed(p).replace(/^-0\.0+$/,a=>a.slice(1))
+const mean=a=>a.reduce((s,n)=>s+n,0)/a.length
+const peak=a=>Math.max(...a.map(Math.abs)), mag=arr=>Math.sqrt(mean(arr.map(n=>n*n)))
+const ax=['FL','FR','RL','RR'], rad=180/Math.PI
+const cells=(v,cl='')=>'<tr class="'+cl+'">'+v.map(s=>'<td>'+s+'</td>').join('')+'</tr>'
+const values=a=>a.map(([s,v,c])=>'<div><span class="label">'+s+'</span><b class="'+(c||'')+'">'+v+'</b></div>').join('')
+const choice=(id,a,d)=>{const el=$(id);el.replaceChildren();for(const [k,s] of a)el.add(new Option(s,k));el.value=a.some(v=>v[0]===d)?d:a[0][0]}
+const keys={
+ speed_mps:['Speed','km/h',3.6],yaw_rps:['Yaw rate','°/s',rad],roll_deg:['Body roll','°'],pitch_deg:['Pitch','°'],beta_deg:['Sideslip','°'],
+ lat_g:['Lateral acceleration','g'],acc_g:['Longitudinal acceleration','g'],s_m:['Forward distance','m'],y_m:['Lateral position','m'],
+ heading_rad:['Heading','°',rad],rpm:['Motor speed','rpm'],torque_Nm:['Drive torque at axle','Nm'],hand_deg:['Handwheel request','°'],gas:['Accelerator','%',100],brake:['Brake','%',100],heave_mm:['Vertical displacement','mm']}
+for (const a of ax)for (const [k,t,u,v] of [['Fz_N','vertical load','N'],['Fx_N','longitudinal force','N'],['Fy_N','lateral force','N'],['Mz_Nm','aligning moment','Nm'],['alpha_deg','slip angle','°'],['kappa','slip ratio','%',100],['jounce_mm','jounce','mm'],['camber_deg','camber','°'],['heading_deg','wheel heading','°'],['omega','wheel speed','rad/s']])keys[a+'_'+k]=[a+' '+t,u,v||1]
+const chartState={}
+function plot(id,x,y,r,i,diff=true){
+  const c=$(id),ctx=c.getContext('2d')
+  let W=c.clientWidth,H=c.clientHeight
+  if(!W||!H)return
+  const dpr=Math.min(2,window.devicePixelRatio||1)
+  c.width=Math.round(W*dpr);c.height=Math.round(H*dpr);ctx.scale(dpr,dpr)
+  const l=W<470?49:69, right=W-20, top=16, bottom=diff?H-113:H-32, end=H-29
+  const span=right-l, N=x.length
+  const X=j=>l+span*(x[j]-x[0])/(x[N-1]-x[0])
+  chartState[id]={l,right,x}
+  const lo=Math.min(...y,...r),hi=Math.max(...y,...r)
+  const margin=Math.max((hi-lo)*.09,.0001),min=lo-margin,max=hi+margin
+  const Y=v=>bottom-(bottom-top)*(v-min)/(max-min)
+  const gray='#58707c',rule='#dce4e5',orange='#c94900',teal='#007b70'
+  function lin(x0,y0,x1,y1,col,w=1){
+    ctx.setLineDash([]);ctx.lineWidth=w;ctx.strokeStyle=col;ctx.beginPath();ctx.moveTo(x0,y0);ctx.lineTo(x1,y1);ctx.stroke()
+  }
+  function lab(t,x,y,pos='right',col=gray){ctx.font='12px Segoe UI, sans-serif';ctx.textAlign=pos;ctx.fillStyle=col;ctx.fillText(t,x,y)}
+  const dec=max-min<.1?4:max-min<1.2?3:max-min<8?2:max-min<28?1:0
+  for(let j=0;j<=4;j++){
+    let v=min+(max-min)*j/4,oy=Y(v);lin(l,oy,right,oy,rule);lab(f(v,dec),l-8,oy+4)
+  }
+  if(min<0&&max>0)lin(l,Y(0),right,Y(0),'#a6b9bf')
+  let ticks=W<470?4:8
+  for(let j=0;j<=ticks;j++){
+    let x0=l+span*j/ticks
+    lin(x0,top,x0,end,'#e9eeee');lab(f(x[0]+j*(x[N-1]-x[0])/ticks,2),x0,end+20,'center')
+  }
+  function trace(v,fn,col,dash=[],size=2){
+    ctx.strokeStyle=col;ctx.lineWidth=size;ctx.setLineDash(dash);ctx.lineJoin='round'
+    ctx.beginPath();for(let j=0;j<N;j++){let u=X(j),z=fn(v[j]);if(!j)ctx.moveTo(u,z);else ctx.lineTo(u,z)}ctx.stroke()
+  }
+  trace(y,Y,orange,[],2.8);trace(r,Y,teal,[7,4],2.1)
+  if(diff){
+    const er=y.map((n,j)=>n-r[j]),amp=Math.max(.00001,peak(er)),mid=(bottom+22+end)/2
+    const E=q=>mid-q*(end-mid-2)/amp
+    ctx.fillStyle='rgba(28,63,80,.045)';ctx.fillRect(l,bottom+20,span,end-bottom-20)
+    lin(l,mid,right,mid,'#a0b3bb')
+    const p=amp<.1?4:amp<1.2?3:amp<10?2:amp<50?1:0
+    lab('Δ',l-8,mid+4);lab(f(amp,p),l-8,E(amp)+4);lab(f(-amp,p),l-8,E(-amp)+4)
+    trace(er,E,'#23404f',[],1.6)
+  }
+  lin(X(i),top,X(i),end,'#384e60',1.3)
+  for(const [v,color,radius] of [[y[i],orange,5.5],[r[i],teal,3.6]]){
+    ctx.beginPath();ctx.arc(X(i),Y(v),radius,0,Math.PI*2);ctx.fillStyle=color;ctx.fill();ctx.strokeStyle='white';ctx.lineWidth=1;ctx.stroke()
+  }
+}
+function connect(id,slider,render){
+  let active=false
+  function move(e){
+    let q=chartState[id];if(!q)return
+    const u=e.clientX-$(id).getBoundingClientRect().left
+    const at=q.x[0]+(u-q.l)/(q.right-q.l)*(q.x[q.x.length-1]-q.x[0])
+    const j=q.x.reduce((best,v,i)=>Math.abs(v-at)<Math.abs(q.x[best]-at)?i:best,0)
+    $(slider).value=j;render()
+  }
+  $(id).onpointermove=e=>{if(e.pointerType==='mouse'||active)move(e)}
+  $(id).onpointerdown=e=>{active=true;move(e)}
+  $(id).onpointerup=$(id).onpointercancel=()=>active=false
+  $(slider).oninput=render
+}
+const runNames=['slalom','lane_accel','lane_fast','accel','fast','cones','chirp','transfer','step','weave','brake','trail','exit','chicane','hairpin','pull','coast','stop','compliance','lock','launch','wide']
+choice('case',runNames.map(n=>[n,D.names[n]]),'slalom')
+function sync(){
+  const key=$('case').value,run=D.runs[key]
+  const sig=key.startsWith('lane_')?'hand_deg':key==='compliance'?'heave_mm':(['launch','wide','lock'].includes(key)?(key==='lock'?'FL_kappa':'RL_kappa'):
+      (['accel','fast','pull','brake','coast','stop'].includes(key)?'speed_mps':'yaw_rps'))
+  choice('signal',Object.entries(keys).filter(([k,v])=>run.r[k]).map(([k,v])=>[k,v[0]+' ('+v[1]+')']),sig)
+  choice('setup',[['x','Default'],['raw','Correlation off'],['mirror','Right-side mirror']].filter(v=>run[v[0]]),'x')
+  choice('ref',[['r',key==='compliance'?'Stationary rig':run.original?'Transient · 0.5 ms':'Transient'],['original','Transient · 1 ms'],['direct','Instantaneous']].filter(v=>run[v[0]]),'r')
+  $('tick').max=run.r.time_s.length-1;$('tick').value=Math.floor(run.r.time_s.length*.56);update()
+}
+function update(){
+  const name=$('case').value,t=D.runs[name],k=$('signal').value,mode=$('setup').value,ref=$('ref').value,a=t[mode],b=t[ref]
+  const ae=t[mode+'_events'],be=t[ref+'_events']
+  let warn=D.stress.includes(name)
+  let note=warn?'Stress test. At least one model leaves the tire fit. Interpret the breakaway qualitatively.':
+      D.hold.includes(name)?'Independent input sequence. No parameter was adjusted using this run.':
+      'The same driver command is replayed in both simulations. The residual below is AC minus the selected reference.'
+  if(['accel','fast'].includes(name)){
+    note='At 75 m, AC took '+f(ae.t75)+' s and the reference took '+f(be.t75)+' s. Lateral positions were '+f(ae.y75,2)+' m and '+f(be.y75,2)+' m. The handwheel stayed centered.'
+    warn=true
+  }
+  $('historyTitle').textContent=name.startsWith('lane_')?'Matched pedals with steering feedback':name==='compliance'?'Chassis response to load pulses':'Matched driver inputs'
+  if(name.startsWith('lane_')){
+    note='At 75 m, AC took '+f(ae.t75)+' s and the reference took '+f(be.t75)+' s. Each model steered independently using the same rule. The peak lateral offsets to 75 m were '+f(peak(a.y_m.filter((v,i)=>a.s_m[i]<=75))*100,1)+' cm and '+f(peak(b.y_m.filter((v,i)=>b.s_m[i]<=75))*100,1)+' cm. Steering feedback exists only in the test rig.'
+  }
+  if(name==='transfer'){note+=' An inside front wheel crossed the braking slip limit briefly.';warn=true}
+  if(name==='compliance')note='Heave, roll and pitch pulses applied after settling. The reference starts with a small pitch offset. The test isolates the chassis response at rest.'
+  if(mode==='raw')note+=' The correlation switch is off.'
+  if(mode==='mirror')note+=' Only AC reflects the right tires.'
+  if(ref==='original'){note+=' Earlier 1 ms integration. For launches use the 0.5 ms result as the benchmark.';warn=true}
+  if(ref==='direct')note+=' The reference computes slip directly from wheel velocities.'
+  $('note').className='outcome'+(warn?' warn':'');$('note').textContent=note
+  let i=+$('tick').value,u=keys[k][1],s=keys[k][2]||1,y=a[k].map(v=>v*s),r=b[k].map(v=>v*s)
+  const err=y.map((v,j)=>v-r[j]).filter((v,j)=>k!=='beta_deg'||(a.speed_mps[j]>3&&b.speed_mps[j]>3))
+  let n=u==='N'||u==='rpm'?1:3
+  $('stamp').textContent=f(a.time_s[i])+' s';$('unit').textContent=keys[k][0]+' · '+u+'   /   time · s'
+  $('readout').innerHTML=values([['Assetto Corsa',f(y[i],n)+' '+u,'ac'],['Reference',f(r[i],n)+' '+u,'bob'],['Difference',f(y[i]-r[i],n)+' '+u],['Whole run RMS',f(mag(err),n)+' '+u]])
+  $('wheels').innerHTML=ax.map(w=>{
+    let val=(d,q)=>d[w+'_'+q]?.[i],L=val(a,'Fz_N'),V=val(b,'Fz_N'),alpha=val(a,'alpha_deg'),kap=val(a,'kappa')
+    let out=Math.min(L,V)<197||Math.max(L,V)>1207||Math.abs(alpha)>12.25||kap<-.35||kap>.25
+    return cells([w,f(L,1),f(V,1),f(L-V,1),f(val(a,'Fx_N'),1),f(val(a,'Fy_N'),1),f(alpha,2),f(kap*100,2),f(val(a,'Mz_Nm'),2)],out?'warn':'')
+  }).join('')
+  $('wheelcaption').textContent=name==='compliance'?'Only forces normal to the road and wheel displacement are compared on this rig.':'Amber flags wheel load beyond the fit in either simulation, or AC slip outside the fit. Signed inclination is a separate limitation. The native AC forces are read one physics tick after being requested.'
+  plot('curve',a.time_s,y,r,i)
+}
+$('case').onchange=sync
+for(const id of ['setup','ref','signal'])$(id).onchange=update
+connect('curve','tick',update)
+
+function turns(){
+  const type=$('turnType').value,filter=$('coverage').value
+  $('trimNote').textContent=type==='simple'?'Diagnostic rig only. Both simulations split torque equally and omit tire aligning moment. AC retains the transient tire and rotating driveline inertia.':type==='sensitivity'?'The delivered car includes the limited-slip differential and aligning moment. Here the reference uses equal drive torque and applies only tire forces.':type==='off'?'AC uses the same R20 and motor with the three correlation corrections disabled. The reference includes the differential and aligning moment.':'Both simulations use the limited-slip differential and the R20 aligning moment.'
+  $('trimNote').className='outcome'+(['simple','sensitivity'].includes(type)?' warn':'')
+  let rows=D.steady[type].filter(v=>filter==='all'||v[8]===(filter==='inside'))
+  let err=rows.map(v=>Math.abs(v[3]-v[2]))
+  $('turnMetrics').innerHTML=values([['Cases',String(rows.length)],['Mean |Δ g|',f(mean(err),4)],['Max |Δ g|',f(Math.max(...err),4)],['Load MAE',f(mean(rows.map(r=>r[6])),1)+' N']])
+  $('turnRows').innerHTML=rows.length?rows.map(v=>cells([f(v[0],2),f(v[1],2),f(v[3]),f(v[2]),f(v[3]-v[2],4),f(v[4],4),f(v[5],3),f(v[6],1),f(v[7],1)],v[8]?'':'warn')).join(''):'<tr><td colspan="9">No cases in this selection.</td></tr>'
+}
+$('turnType').onchange=$('coverage').onchange=turns
+choice('fz',[222,300,445,650,667,890,1000,1112].map(k=>[String(k),k+' N']),'667')
+choice('gamma',['0','2','4'].map(k=>[k,k+'°']),'0')
+choice('theta',[-12,-6,-3,3,6,12].map(a=>[String(a),a+'°']),'3')
+function tires(init=false){
+  const k=$('axis').value,j={fx:2,fy:3,mz:4,cx:2,cy:3,cm:4}[k],u=j===4?'Nm':'N'
+  const combined=k.startsWith('c'),ratio=combined||k==='fx'
+  $('alphaSelect').style.display=combined?'flex':'none'
+  const data=D.tires[$('fz').value+'/'+$('gamma').value].filter(v=>combined?v[0]===+$('theta').value:ratio?v[0]===0:v[1]===0)
+  const axis=v=>ratio?v[1]*100:v[0]
+  data.sort((a,b)=>axis(a)-axis(b))
+  const x=data.map(axis),a=data.map(v=>v[j]),b=data.map(v=>v[j+3])
+  $('sample').max=x.length-1
+  if(init)$('sample').value=Math.round((x.length-1)*.7)
+  let i=+$('sample').value
+  $('position').textContent=f(x[i],2)+(ratio?'%':'°')
+  $('axisText').textContent=u+' versus '+(ratio?'longitudinal slip · %':'slip angle · °')
+  $('tireValues').innerHTML=values([['AC kernel',f(a[i])+' '+u,'ac'],['Reference',f(b[i])+' '+u,'bob'],['Absolute peak',f(peak(a),2)+' '+u],['Grid points',String(a.length)]])
+  plot('tireGraph',x,a,b,i,false)
+}
+for(const id of ['fz','gamma','axis','theta'])$(id).onchange=()=>tires(true)
+connect('tireGraph','sample',tires)
+const tests=['grid','inside','negative_camber','edge'].map(k=>D.tire_test[k])
+const count=tests.reduce((s,k)=>s+k.count,0)
+$('tireNote').textContent=count.toLocaleString('en-US')+' force and moment checks per Lua runtime. Maximum force error of '+Math.max(...tests.flatMap(v=>v.max_abs_Fx_Fy_Mx_My_Mz.slice(0,2))).toExponential(2)+' N against the evaluator. These include negative inclinations and boundary tests. The plotted values are rounded.'
+$('scorecard').innerHTML=D.scores.map(v=>cells([D.names[v.name],f(v.speed_mps_rms,4),f(rad*v.yaw_rps_rms),f(v.roll_deg_rms,4),f(v.beta_deg_rms,4),f(v.Fz_N_rms,1),f(v.AC_min_Fz_N,0)+'–'+f(v.AC_max_Fz_N,0)],v.AC_excess_slip_share>0||v.BobSim_excess_slip_share>0?'warn':'')).join('')
+const bracket=p=>{
+  let i=D.edges.findIndex(v=>v[p+'_outside_positive_slip'])
+  return i>0?f(D.edges[i-1].pedal*100,1)+'% to '+f(D.edges[i].pedal*100,1)+'%':'outside sweep'
+}
+const categories={declared_domain:'Inside all declared bounds',outside_inclination_only:'Inclination outside only',outside_load_or_slip:'Load or slip outside',below_3_mps:'Wheel center below 3 m/s'}
+$('contact').innerHTML=Object.entries(categories).map(([key,label])=>{
+  const v=D.contact.find(x=>x.name==='all'&&x.group===key)
+  return cells([label,v.n.toLocaleString('en-US'),f(v.Fx_N_RMS,4),f(v.Fy_N_RMS,4),f(v.Mz_Nm_RMS,6),f(v.Fx_N_worst,3)],key==='declared_domain'?'':'warn')
+}).join('')
+$('precision').innerHTML=D.convergence.map(v=>cells([f(v.step_ms,3)+' ms',f(v.time_75_s,4),f(v.offset_75_m,4),f(v.peak_rear_kappa*100,3)],v.step_ms===1?'warn':'')).join('')
+$('threshold').textContent='First positive-slip crossing on the tested grid. AC transitioned from '+bracket('AC')+'. The reference transitioned from '+bracket('BobSim')+'. These values apply only to this ramp and starting state.'
+$('edgeRows').innerHTML=D.edges.map(v=>cells([f(100*v.pedal,1)+'%',f(v.AC_k_max),f(v.BobSim_k_max),f(v.AC_t_exit_s),f(v.BobSim_t_exit_s),f(v.AC_end_speed_mps,2),f(v.BobSim_end_speed_mps,2)],v.AC_outside_positive_slip||v.BobSim_outside_positive_slip?'warn':'')).join('')
+const ev=D.runs.lane_accel.x_events,ref=D.runs.lane_accel.r_events,tg=D.summary.turns.lat_g
+const kpi=(title,v,caption)=>'<div class="card"><span class="label">'+title+'</span><b>'+v+'</b><small>'+caption+'</small></div>'
+$('kpis').innerHTML=kpi('75 m · 65% ramp',f(ev.t75)+' s','BobSim '+f(ref.t75)+' s · lane following')+kpi('Cornering error',f(tg.mae,4)+' g','Mean absolute error · 20 signed turns')+kpi('Slalom yaw error',f(D.scores.find(v=>v.name==='slalom').yaw_rps_rms*rad,2)+'°/s','RMS · 0.78 Hz handwheel input')
+$('plain').textContent='Removing the differential and aligning moment from the steady reference changes lateral acceleration by '+f(D.summary.coupled_to_forces_only.lat_g.mae)+' g on average. AC differs from that simpler model by '+f(D.summary.AC_to_forces_only.lat_g.mae)+' g on the same 20 turns. Removing these same effects from AC in the test rig reduces that gap to '+f(D.summary.simple.lat_g.mae,4)+' g.'
+$('consistency').textContent='Over '+D.pairs.toLocaleString('en-US')+' wheel samples, the largest difference between requested and next-tick reported planar contact force was '+f(D.worst,4)+' N. This checks delivery within AC. It does not measure tire accuracy against real track data.'
+let active='history'
+function render(){
+  if(active==='history')update()
+  if(active==='r20')tires()
+  if(active==='steady')turns()
+}
+for(const b of document.querySelectorAll('nav button'))b.onclick=()=>{
+  active=b.dataset.target
+  for(const el of document.querySelectorAll('nav button'))el.setAttribute('aria-pressed',String(el===b))
+  for(const el of document.querySelectorAll('section'))el.hidden=el.id!==active
+  render()
+}
+window.onresize=render
+sync();turns();tires(true)
+</script></body></html>

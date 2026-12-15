@@ -1,0 +1,12 @@
+{
+  "engine_and_patch_verified": true,
+  "final_snapshot_verified": true,
+  "no_active_test": true,
+  "release_paths_verified": 57,
+  "temporary_builds_absent": true,
+  "verified_profile_file_counts": [
+    103,
+    103,
+    103
+  ]
+}

@@ -1,0 +1,9 @@
+# Windows 64-bit. Reproduce the driver payload and engineering checks on Python 3.12.
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.0.2
+Pillow==12.2.0
+lupa==2.8
+pywin32==312 ; sys_platform == "win32"
+# Optional UI regression check with a locally installed Chrome.
+playwright==1.66.0

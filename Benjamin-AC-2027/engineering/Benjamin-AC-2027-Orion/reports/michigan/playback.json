@@ -1,0 +1,48 @@
+{
+  "browser": "Chrome 159.0.8154.59",
+  "widths_px": [
+    320,
+    360,
+    390,
+    450,
+    510,
+    536,
+    580,
+    625,
+    740,
+    780,
+    795,
+    800,
+    980,
+    1040,
+    1061,
+    1150,
+    1200,
+    1340,
+    1600,
+    1920
+  ],
+  "views": [
+    "both",
+    "cockpit",
+    "chase",
+    "exterior",
+    "limit",
+    "exit",
+    "sweep"
+  ],
+  "checks": [
+    "play while switching",
+    "preserve paused time",
+    "hold and speed controls",
+    "highlight to full run",
+    "separate lap and exit times",
+    "map keyboard seek",
+    "native image widths",
+    "no horizontal overflow",
+    "one active video",
+    "local links"
+  ],
+  "errors": [],
+  "sha256": "838655368973865076588db9309b3b69600f9a082612f778864e0bec8c88bc36"
+}

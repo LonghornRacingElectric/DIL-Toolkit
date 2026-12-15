@@ -1,0 +1,13 @@
+case,horizon_s,rule
+drive36_L,0.966,BobSim rotation confirmation
+drive32_R,1.122,BobSim rotation confirmation
+drive35_L,0.984,Last BobSim tick before 5 degrees
+drive37_L,0.81,BobSim rotation confirmation
+drive38_L,0.702,BobSim rotation confirmation
+drive32.5_L,1.482,Last BobSim tick before 5 degrees
+drive30.5_R,1.308,BobSim rotation confirmation
+drive31_R,1.242,BobSim rotation confirmation
+drive31.5_R,1.182,BobSim rotation confirmation
+drive34_R,0.942,BobSim rotation confirmation
+drive35_R,0.87,BobSim rotation confirmation
+drive30_R,1.386,BobSim rotation confirmation

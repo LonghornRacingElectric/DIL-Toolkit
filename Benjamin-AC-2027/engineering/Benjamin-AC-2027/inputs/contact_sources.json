@@ -1,0 +1,35 @@
+{
+  "columns": [
+    "Fx_N",
+    "Fy_N",
+    "Mz_Nm"
+  ],
+  "evaluator": "f93070e109cfb6033c56e4ebf196c7f3a0b1059f782d1e960895b00a4c1453f0",
+  "image": "sha256:bfbc03acd890b9ecdd082e424699a6072827b44834c2556f3872397d7fe14e52",
+  "inputs": {
+    "accel.npz": "d46d4bf4b767f0ae857dbeca074c901cf39ff2e6613e1ffebb1c746d156df628",
+    "brake.npz": "e233d55590012fe087707887da8c184240b45d27830b4e96991760502878d5f9",
+    "chicane.npz": "abf82d25a86ee1bb662cad60dd1fdb6e660a06b4138b557b9e164d2459f51dd8",
+    "chirp.npz": "0332787d6512e7cc4e6a387cb772523ef9e13c45014caae2edc2995e7da9bc6a",
+    "coast.npz": "6cc6579837ccbf28762a79471ab2a1b18d663231fc0eb2cba93585e7a173e050",
+    "cones.npz": "575975179d15fdb514dad4c4d32ead2385d071af4d8ded2a9f0f44981a5dda7c",
+    "exit.npz": "95477491efe24cbacd8cfa69190e7b1684647b2336e9149a6a864b1a2950c4c6",
+    "fast.npz": "7395dd04360efd1ca2eef48503747dd8b3181ec5c72e3e97e2af7604138aa311",
+    "hairpin.npz": "5c4fc83ae944fa29758dbb1653a09c4a4055371805ab9240c9d7e6f6b4e8e362",
+    "launch.npz": "0f1ec69f3ef58910db0e9e10c77225003cce688343e7b0c47876ef85d1839e6f",
+    "lock.npz": "13a382a9e2ce795e7c22f6808a6cdc9fffdfa3e8b2483addd9d7b4cbb8664726",
+    "long.npz": "95d1b4638e815baea3d810c2f773a0b06cbe722fba8b70591aaa83739d9fd68b",
+    "practice.npz": "1d539233b12a71131879e855a627d6843c54b7c5bb5478ef13480cf351ea8f65",
+    "pull.npz": "3d8b3f1de527085f3891caad62c53f8fc56dd871dbdb5a8bec04e30bc84279db",
+    "slalom.npz": "e0d42671221fbf1b00254b2eb8d3fa0bd6a76572e319fd917ccd3c90aaf224ab",
+    "step.npz": "2eb50bf97c7eedffd936eda97fca88a8d30789915cfaba3ced845039798c4f7e",
+    "stop.npz": "81c24dbb515cd11cd53a770c8b94934d7bf9499e041be60cdf737b0a9bce144a",
+    "trail.npz": "bc9ac8a46f0d7e2efa9d96f0c49c662ac3b73c4fb277655acf455e70b77603ee",
+    "transfer.npz": "af8b190446c9ad09ffdfc75923fb34d1aef2ef894ff12f2f7453052e5bcc5b8d",
+    "weave.npz": "9d126ead53649d363e78a1bfa5c53554dd7f257b0993d864bf5ab3bc2763dec0",
+    "wide.npz": "30cfda2616d51e0110af671bbb63bce693063a2c5b14913063174f4131c8f5be"
+  },
+  "method": "071bc070b7b8dd2d165779c5bec081f7f89d5bb3b6e7d8517117202178a6034a",
+  "npz": "3744e1388698917f7dddba35f7d0ef1b2f8c3a35895a8ea98022b36b4e2ca0d6",
+  "wheel_pairs": 108368
+}

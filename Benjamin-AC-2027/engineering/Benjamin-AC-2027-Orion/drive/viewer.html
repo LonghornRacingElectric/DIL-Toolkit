@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Benjamin 2027 · Magione</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#131618;--pan:#1c2023;--muted:#b7bec1;--ink:#f8f7f3;--hot:#ff833e;--line:#373e42}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Arial,sans-serif;font-size:16px}
+main{width:min(1520px,94%);margin:0 auto;padding:clamp(21px,3.2vw,46px) 0}
+header,.foot,.bar,.data,.strip,.tools{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{margin-bottom:23px;flex-wrap:wrap}
+.eyebrow{font-size:11px;font-weight:650;text-transform:uppercase;letter-spacing:.17em;color:var(--hot)}
+h1,h2,p{margin:0}
+h1{font-size:clamp(28px,3.25vw,51px);font-weight:620;letter-spacing:-.046em;line-height:1.1;margin-top:5px}
+h1 span{color:var(--muted);font-weight:320}
+.sub,.small{color:var(--muted);font-size:14px;line-height:1.52}
+nav{display:flex;gap:4px;background:#080a0b;padding:4px;border-radius:9px}
+button{color:var(--muted);background:transparent;border:none;font:inherit;font-weight:600;font-size:15px;cursor:pointer;padding:12px 21px;border-radius:6px}
+button[aria-pressed=true]{color:#191c1d;background:var(--ink)}
+button:not([aria-pressed=true]):hover{background:#22272a;color:var(--ink)}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.unit{display:grid;grid-template-columns:minmax(0,1fr) 268px;gap:2px;overflow:hidden;border-radius:9px;background:#090a0b}
+.movie{background:#070808;align-self:center;min-width:0}
+video{display:block;width:100%;aspect-ratio:16/9;background:#050606}
+aside{background:var(--pan);padding:clamp(16px,1.55vw,24px);display:flex;flex-direction:column;justify-content:space-evenly;gap:clamp(11px,1.2vw,19px);font-variant-numeric:tabular-nums}
+.data{align-items:baseline;gap:8px}
+h2{font-size:19px;letter-spacing:-.025em;font-weight:600}
+#loc{font-size:16px;font-weight:600;min-height:1.35em}
+#plot{width:100%;display:block;margin:6px 0 0;overflow:visible}
+.track{fill:none;stroke:#9ba7ac;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}
+#point{fill:var(--hot);stroke:var(--bg);stroke-width:3}
+.reading{display:flex;gap:6px;align-items:baseline;min-width:0}
+.speed{font-size:clamp(43px,4.25vw,72px);font-weight:550;letter-spacing:-.055em;line-height:1.05}
+.units{font-size:13px;color:var(--muted);white-space:nowrap}
+.bars{display:grid;gap:13px}
+.bar{font-size:13px;margin-bottom:6px;color:var(--muted)}
+.bar b{font-weight:600;color:var(--ink)}
+.gauge{background:#383f42;height:5px;overflow:hidden;border-radius:2px}
+.gauge div{height:100%;width:100%;transform:scaleX(0);transform-origin:0% 50%;background:var(--hot)}
+#gasMeter{background:#88d5c8}
+#rpmMeter{background:#f0ece3}
+.strip{border-top:1px solid var(--line);padding-top:14px;font-size:13px;color:var(--muted)}
+#steer{color:var(--ink)}
+.tools{padding:12px 0 24px;align-items:baseline;flex-wrap:wrap}
+a{color:var(--ink);text-decoration-color:#899598;text-underline-offset:4px}
+a:hover{color:var(--hot)}
+#download{font-size:14px;font-weight:600;white-space:nowrap}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:15px 0 25px}
+figure{margin:0;min-width:0}
+figure a{display:block;background:var(--pan);border-radius:6px;overflow:hidden}
+img{width:100%;aspect-ratio:16/9;display:block;object-fit:cover}
+figcaption{font-size:14px;color:var(--muted);padding-top:8px}
+.foot{border-top:1px solid var(--line);padding-top:18px;align-items:baseline;flex-wrap:wrap}
+.foot p{max-width:900px;font-size:13px}
+strong{font-weight:600}
+@media(max-width:1149px){
+.unit{grid-template-columns:100%}aside{display:grid;grid-template-columns:1fr 1fr 1.3fr;align-items:center;gap:24px}.strip{padding-top:10px}.speed{font-size:44px}#plot{max-height:84px}.data{display:block}.map{max-width:260px}
+}
+@media(max-width:740px){
+main{width:94%}header{gap:16px;margin-bottom:16px}nav{width:100%}button{flex:1;font-size:14px;padding:12px 4px}aside{grid-template-columns:1fr 1fr;gap:14px;padding:14px}.map{grid-column:1;grid-row:1}.number{grid-column:2;grid-row:1}.bars{grid-column:1/-1;display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:14px}.bar{flex-wrap:wrap;gap:3px;font-size:12px}.gallery{grid-template-columns:1fr}.tools{gap:7px}.strip{font-size:12px;gap:6px}.small{font-size:13px}.units{font-size:12px}.speed{font-size:38px}#loc{font-size:14px}.eyebrow{font-size:10px}
+}
+@media(max-width:366px){nav{gap:2px}button{font-size:12px;padding:11px 3px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><div class="eyebrow">Longhorn Racing Electric &nbsp; / &nbsp; Assetto Corsa</div><h1>Benjamin 2027 <span>at Magione</span></h1></div>
+<nav aria-label="Video">
+<button type="button" data-view="edit" aria-pressed="true">Highlights</button>
+<button type="button" data-view="cockpit" aria-pressed="false">Cockpit</button>
+<button type="button" data-view="chase" aria-pressed="false">Chase</button>
+<button type="button" data-view="both" aria-pressed="false">Both</button>
+<button type="button" data-view="exterior" aria-pressed="false">Exterior</button>
+</nav>
+</header>
+<div class="unit">
+<div class="movie">
+<video controls playsinline preload="metadata" poster="Benjamin-front.jpg" src="Benjamin-Magione.mp4" aria-label="Benjamin on track with in-game sound"></video>
+</div>
+<aside aria-label="Recorded car telemetry">
+<div class="map">
+<div id="loc">Start / finish</div>
+<svg id="plot" viewBox="0 0 303 124" role="img" aria-label="Position on the lap at Magione">
+<path id="loop" class="track" d=""></path>
+<path id="line" fill="none" stroke="#f8f7f3" stroke-width="3" d=""></path>
+<circle id="point" cx="10" cy="20" r="8"></circle>
+</svg>
+</div>
+<div class="number">
+<div class="reading"><span id="speed" class="speed">0</span><span class="units">km/h</span></div>
+<div class="strip"><span>Steering</span><strong id="steer">0°</strong></div>
+</div>
+<div class="bars">
+<div><div class="bar"><span>Motor</span><b id="rpm">0 rpm</b></div><div class="gauge"><div id="rpmMeter"></div></div></div>
+<div><div class="bar"><span>Throttle</span><b id="gas">0%</b></div><div class="gauge"><div id="gasMeter"></div></div></div>
+<div><div class="bar"><span>Brake</span><b id="brake">0%</b></div><div class="gauge"><div id="brakeMeter"></div></div></div>
+</div>
+</aside>
+</div>
+<div class="tools">
+<div class="small" id="context" aria-live="polite">Switch views at the same point in the run. The highlights cover the first 50 seconds.</div>
+<a href="Benjamin-Magione.mp4" id="download" download>Save highlights · 1080p60</a>
+</div>
+<h2>On track</h2>
+<div class="gallery">
+<figure><a href="Benjamin-front.jpg"><img alt="Front three-quarter view of the carbon and orange number 27 car" src="Benjamin-front.jpg"></a><figcaption>On the grid</figcaption></figure>
+<figure><a href="Benjamin-cockpit.jpg"><img alt="Driver view with working dash and mirrors" src="Benjamin-cockpit.jpg"></a><figcaption>Driver’s view</figcaption></figure>
+<figure><a href="Benjamin-chase.jpg"><img alt="Rear view of Benjamin cornering" src="Benjamin-chase.jpg"></a><figcaption>Chase camera</figcaption></figure>
+<figure><a href="Benjamin-turn.jpg"><img alt="Driver and front wheels on the turn" src="Benjamin-turn.jpg"></a><figcaption>Curva Muro</figcaption></figure>
+<figure><a href="Benjamin-detail.jpg"><img alt="Close three-quarter view of the rear wing and suspension" src="Benjamin-detail.jpg"></a><figcaption>Rear three-quarter view</figcaption></figure>
+<figure><a href="Benjamin-overhead.jpg"><img alt="Benjamin from a high camera over the corner" src="Benjamin-overhead.jpg"></a><figcaption>Above Tornantino</figcaption></figure>
+</div>
+<div class="foot">
+<p class="small">Recorded in Assetto Corsa with scripted steering and pedals. The cockpit, chase and exterior runs are aligned to launch. Benjamin’s 2027 model uses the R20 hybrid at 12 psi and zero aerodynamic forces. The visible wings are cosmetic. The body uses Orion CAD, and the motor sound uses Orion onboard recordings.</p>
+<a class="small" href="Benjamin-preview.mp4" download>Save 720p highlights · 23 MB</a>
+</div>
+</main>
+<script>
+const rig=@@READINGS@@, map=@@COURSE@@
+const file={edit:'Benjamin-Magione.mp4',cockpit:'Benjamin-cockpit.mp4',chase:'Benjamin-chase.mp4',both:'Benjamin-both.mp4',exterior:'Benjamin-exterior.mp4'}
+const title={edit:'highlights',cockpit:'cockpit lap',chase:'chase lap',both:'both angles',exterior:'exterior shots'}
+const poster={edit:'Benjamin-front.jpg',cockpit:'Benjamin-cockpit.jpg',chase:'Benjamin-chase.jpg',both:'Benjamin-cockpit.jpg',exterior:'Benjamin-turn.jpg'}
+const bias={edit:.7,cockpit:.75,chase:.75,both:.75,exterior:.75}
+const sections=[[.063,.132,'Traliccio'],[.186,.237,'Vecchi Box'],[.287,.318,'Esse Tornantino'],[.323,.350,'Tornantino'],[.356,.403,'Muro'],[.677,.770,'Curvone'],[.781,.820,'Monte Sperello'],[.831,.856,'Zampini'],[.861,.881,'Prima Esse'],[.884,.925,'Seconda Esse']]
+const $=id=>document.getElementById(id)
+const video=document.querySelector('video')
+let view='edit', wanted=0, busy=false, resume=false, tick=-1
+$('loop').setAttribute('d','M'+map.map(p=>p.join(',')).join(' L')+' Z')
+const [x0,y0]=map[0], [x1,y1]=map[6]
+const n=Math.hypot(y1-y0,x1-x0),u=7*(y1-y0)/n,v=7*(x1-x0)/n
+$('line').setAttribute('d','M'+(x0-u)+','+(y0+v)+'L'+(x0+u)+','+(y0-v))
+function show(t){
+ const rows=rig[view==='both'?'cockpit':view]
+ const k=Math.min(rows.length-1,Math.max(0,Math.round(t*15)))
+ if(k===tick)return
+ tick=k
+ const [speed,rpm,wheel,gas,brake,at]=rows[k]
+ $('speed').textContent=Math.round(speed/10)
+ $('steer').textContent=(wheel>4?'R ':wheel< -4?'L ':'')+Math.round(Math.abs(wheel)/10)+'°'
+ $('rpm').textContent=rpm.toLocaleString('en-US')+' rpm'
+ $('gas').textContent=gas+'%'
+ $('brake').textContent=brake+'%'
+ for(const [el,value] of [['rpm',rpm/7100],['gas',gas/100],['brake',brake/100]])$(el+'Meter').style.transform='scaleX('+Math.min(1,value)+')'
+ const dot=map[Math.round(at/20)%map.length]
+ $('point').setAttribute('cx',dot[0]);$('point').setAttribute('cy',dot[1])
+ const z=at/24555
+ const zone=sections.find(s=>z>=s[0]&&z<s[1])
+ $('loc').textContent=zone?zone[2]:(z<.063||z>.925?'Start / finish':z>.403&&z<.677?'Back straight':'Magione')
+}
+function redraw(){if(!busy)show(video.currentTime)}
+function animate(){redraw();if(!video.paused&&!video.ended)requestAnimationFrame(animate)}
+video.addEventListener('play',animate)
+for(const k of ['pause','seeked','timeupdate','ended'])video.addEventListener(k,redraw)
+video.addEventListener('loadedmetadata',()=>{
+ if(!busy)return
+ const pos=wanted+bias[view]
+ video.currentTime=pos>=video.duration?0:Math.max(0,pos)
+ busy=false;show(video.currentTime)
+ if(resume)video.play().catch(()=>{})
+})
+const buttons=document.querySelectorAll('nav button')
+for(const b of buttons)b.addEventListener('click',()=>{
+ const next=b.dataset.view
+ if(view===next)return
+ if(!busy){wanted=video.currentTime-bias[view];resume=!video.paused&&!video.ended}
+ busy=true;video.pause();view=next;tick=-1
+ for(const e of buttons)e.setAttribute('aria-pressed',String(e===b))
+ video.poster=poster[view];video.src=file[view]
+ $('download').href=file[view];$('download').textContent='Save '+title[view]+' · '+((view==='edit'||view==='both')?'1080p60':'1440p60')
+ $('context').textContent=view==='edit'?'The highlights cover the first 50 seconds. Switch to the cockpit or chase camera for a full lap.':view==='both'?'Cockpit lap with the synchronized chase view inset. Sound and telemetry follow the cockpit.':view==='exterior'?'Nine exterior angles from the grid to the back straight. Switch to a full lap to continue.':'Full lap from the grid. Switch between cockpit and chase at any point.'
+ video.load()
+})
+show(0)
+</script>
+</body>
+</html>

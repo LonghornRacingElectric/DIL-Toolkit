@@ -1,0 +1,38 @@
+{
+  "base": {
+    "load_rms": 10.01373886043955,
+    "roll": 0.048320114000000025,
+    "steering": 1.3761468200000024,
+    "transfer_pp": 0.46511397999999815
+  },
+  "brake": {
+    "in_game_min": 72.916519,
+    "outside": 150,
+    "rebalanced_min": 66.94502663,
+    "ref_min": 0.4640474923,
+    "total": 657
+  },
+  "extended": {
+    "load_rms": 9.883028952644963,
+    "roll": 0.04268971499999985,
+    "steering": 4.803632190000002,
+    "transfer_pp": 0.5162197099999988
+  },
+  "yaw": [
+    {
+      "Hz": 0.5,
+      "coupled_gain_delta_pct": -2.310689679,
+      "coupled_phase_delta_deg": -3.079369759
+    },
+    {
+      "Hz": 1.0,
+      "coupled_gain_delta_pct": -3.494691832,
+      "coupled_phase_delta_deg": -5.968295826
+    },
+    {
+      "Hz": 2.0,
+      "coupled_gain_delta_pct": -6.762410691,
+      "coupled_phase_delta_deg": -10.91109198
+    }
+  ]
+}

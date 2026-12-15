@@ -1,0 +1,12 @@
+# Matched 2027 R20 / LSD trials are not covered by a stock Make target.
+[CmdletBinding()]
+param([ValidateSet('perturb','tyrebench','lsdbench')][string]$Study='perturb', [string[]]$Run=@(), [string]$Workspace=(Split-Path -Parent (Split-Path -Parent $PSScriptRoot)))
+$ErrorActionPreference='Stop'
+$bob=(Resolve-Path -LiteralPath (Join-Path $Workspace 'BobDyn\BobSim')).Path
+$mf=(Resolve-Path -LiteralPath (Join-Path $Workspace 'analysis_outputs\bobsim_round9_20261129')).Path
+$base=(Resolve-Path -LiteralPath (Join-Path $Workspace 'analysis_outputs\benjamin_balance_20261215')).Path
+$release=(Resolve-Path -LiteralPath (Join-Path $Workspace 'Benjamin-AC-2027')).Path
+$image=(Get-Content -LiteralPath (Join-Path $release 'inputs\source.json') -Raw | ConvertFrom-Json).image
+if ($image -ne 'sha256:bfbc03acd890b9ecdd082e424699a6072827b44834c2556f3872397d7fe14e52' -or (docker image inspect --format '{{.Id}}' $image) -ne $image) {throw 'Check the pinned BobSim image'}
+docker run --rm --network none --read-only --tmpfs /tmp -e MPLCONFIGDIR=/tmp/mpl -e PYTHONPATH=/study/tools:/balance -e PYTHONDONTWRITEBYTECODE=1 -e OMP_NUM_THREADS=1 -e OPENBLAS_NUM_THREADS=1 -e "IMAGE_ID=$image" --mount "type=bind,source=$bob,target=/workspace,readonly" --mount "type=bind,source=$mf,target=/evaluator,readonly" --mount "type=bind,source=$release,target=/study,readonly" --mount "type=bind,source=$base,target=/balance,readonly" --mount "type=bind,source=$PSScriptRoot,target=/cause" -w /workspace $image python -u ("/cause/"+$Study+".py") @Run
+if ($LASTEXITCODE -ne 0) {throw "BobSim $Study failed"}

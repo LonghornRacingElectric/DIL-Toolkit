@@ -1,0 +1,67 @@
+{
+  "audio_spread_max_ms": 0.0,
+  "audio_zero_to_launch_s": 1.61979,
+  "camera": "cockpit",
+  "crossing_times_s": [
+    1.74323925781,
+    98.89471875
+  ],
+  "drive": "cockpit",
+  "duplicate_intervals": [],
+  "duration": 101.018625,
+  "frame_period_p01_p50_p99_ms": [
+    11.7382,
+    16.668,
+    17.5127
+  ],
+  "frame_placement_p99_ms": 2.7604,
+  "gain_db": 29.4,
+  "max_rpm": 6564.64550781,
+  "max_wheels_out": 0,
+  "native_samples": 6151,
+  "options": {
+    "blend": 0.24,
+    "delay": 0.0,
+    "fps": 180.0,
+    "lap": true,
+    "lat": 9.1,
+    "log": 12.0,
+    "long": 6.2,
+    "name": "cockpit01",
+    "record": true,
+    "seconds": 121.0,
+    "slow": 7.0,
+    "sound": true,
+    "stills": false,
+    "sun": -33.0,
+    "top": 138.0,
+    "view": "cockpit"
+  },
+  "original_first_frame": 44,
+  "original_stop_exclusive": 6075,
+  "peak_kmh": 140.442703247,
+  "published": {
+    "bytes": 583245306,
+    "duration": 100.5167,
+    "frames": 6031,
+    "output_audio": {
+      "lufs": -16.5,
+      "peak": -3.7
+    },
+    "rate": 60,
+    "sha256": "ae3fb4dcebf697bafc3c727a84035ff6eb338ae3079f29337b8b3ac46fd0244b"
+  },
+  "qpc_spread_p99_ms": 1.3325,
+  "raw_audio": {
+    "lufs": -45.9,
+    "peak": -33.0
+  },
+  "recorded_speed_median_error_kmh": 0.0077466841372384465,
+  "render_frames": 18099,
+  "resolution": [
+    2560,
+    1440
+  ],
+  "source": "cockpit01",
+  "start_finish_interval_s": 97.15147949218999
+}

@@ -1,0 +1,15 @@
+{
+  "no_network_requests": true,
+  "no_script_errors": true,
+  "report_sha256": "a5d924414bb7136c98e8b2d71276a491f3cfc029b6cfc1958a6ee101a98cd6fa",
+  "view_combinations": 36,
+  "viewport_widths": [
+    340,
+    390,
+    670,
+    768,
+    920,
+    1050,
+    1230
+  ]
+}

@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Benjamin · R20 tire fidelity in Assetto Corsa and rFactor 1</title>
+<style>
+:root{--ink:#142f3b;--text:#274453;--muted:#516874;--line:#cfdbda;--paper:#f4f6f3;--white:#fff;--sea:#006c69;--rust:#ae450f;--warm:#fff1df;--cool:#e3f2ed;--gold:#e7be73}*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;background:var(--paper);color:var(--text);font:16px/1.55 'Segoe UI',system-ui,sans-serif;font-variant-numeric:tabular-nums}a{color:var(--sea);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}h1,h2,h3,p,ul,ol{margin:0 0 14px}h1,h2,h3,b,strong{color:var(--ink)}h1,h2,h3{line-height:1.15;letter-spacing:-.025em}h1{font-size:clamp(36px,4.4vw,56px);max-width:900px;font-weight:650;color:white}h2{font-weight:650;font-size:clamp(27px,3vw,35px)}h3{font-size:20px;font-weight:650}.wrap{max-width:1140px;margin:auto;padding:0 34px}header{background:var(--ink);color:#ecf5f4;padding:32px 0 34px;border-top:5px solid #d98c4d}.eyebrow{font-weight:650;letter-spacing:.12em;font-size:12px;color:var(--sea);text-transform:uppercase;margin:0 0 10px}.mast{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #47616b;padding-bottom:16px;margin-bottom:24px;color:#b3dcd6;gap:15px;flex-wrap:wrap}.mast span{font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-weight:600}.mast span:first-child{color:#ffcf9e}.lead{max-width:870px;font-size:clamp(18px,1.8vw,21px);line-height:1.48;margin:0}.lead strong{color:#c1eadb}.detail{max-width:880px;color:#cadadc;font-size:14px;margin:14px 0 0}nav{background:white;border-bottom:1px solid var(--line)}nav .wrap{display:flex;gap:14px 28px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px;font-size:14px;font-weight:600}nav a{text-decoration:none}nav a:hover{text-decoration:underline}main{padding-bottom:55px!important}section{margin-top:42px;scroll-margin:25px}.intro{font-size:17px;max-width:915px}.rule{margin-top:36px;border-top:1px solid var(--line);padding-top:33px}.grid,.charts,.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:25px}.card,.lab,.box{background:white;border:1px solid var(--line);border-radius:12px;padding:21px 23px}.card h3{margin-bottom:10px;font-size:19px}.card{padding:18px 20px 19px;border-top:3px solid var(--sea)}.card:nth-child(2){border-top-color:#bc6325}.card:nth-child(3){border-top-color:#47669b}.card p{font-size:15px}.card p:last-child,.box p:last-child,.lab p:last-child{margin-bottom:0}.lab{padding:0;overflow:hidden}.controls{display:flex;align-items:flex-end;gap:12px 22px;padding:16px 22px 18px;background:#e5efee;border-bottom:1px solid var(--line);flex-wrap:wrap}.controls label{display:flex;flex-direction:column;min-width:100px;gap:5px;font-weight:600;font-size:14px;color:var(--ink)}.controls label.slider{flex:1;min-width:150px}.slider span{display:flex;justify-content:space-between;align-items:center}output{font-weight:700;color:var(--sea)}select,button{background:white;border:1px solid #9fb7b9;color:var(--ink);font:inherit;padding:6px 9px;height:37px;border-radius:5px}button{cursor:pointer;padding:6px 13px;font-weight:600;font-size:14px}input{margin:0;height:37px;accent-color:var(--sea);width:100%}input:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(--rust);outline-offset:3px}.controls button:hover{background:var(--ink);color:white}.keys{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;font-weight:600;padding:16px 23px 0;align-items:center}.keys .quiet{margin-left:auto;font-weight:400}.key{display:inline-flex;align-items:center;gap:7px}.key::before{content:"";width:23px;border-top:3px solid var(--sea)}.key.brake:before{border-top:3px dashed var(--rust)}.charts{padding:16px 22px 0;gap:24px}.chart{min-width:0}.chart h3{font-size:18px;margin-bottom:1px}.small,.quiet,figcaption,.sub{font-size:14px;color:var(--muted)}.small a{font-weight:600}svg{width:100%;height:auto;display:block;overflow:visible}svg text{font-family:'Segoe UI',system-ui,sans-serif;fill:var(--muted);font-size:13px}svg .gridline{stroke:#dee8e8;stroke-width:1}svg .axis{stroke:#91a7ad;stroke-width:1}.nums{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:4px;padding:10px 0;border-top:1px solid var(--line);font-size:14px}.nums b{display:block;font-size:21px;line-height:1.25}.drive,.drive b{color:var(--sea)}.brake,.brake b{color:var(--rust)}.labfoot{border-top:1px solid var(--line);padding:13px 22px 16px;background:#f9fbfb}.labfoot p{margin:2px 0 4px}.call{border-left:4px solid var(--sea);background:var(--cool);padding:15px 20px;margin:18px 0;border-radius:0 8px 8px 0}.warn{background:var(--warm);border-color:var(--rust)}.scroll{overflow-x:auto;border-radius:8px;background:white;border:1px solid var(--line);margin:16px 0}table{width:100%;border-spacing:0;font-size:15px;line-height:1.35}th,td{padding:10px 15px;text-align:right;vertical-align:middle}th{color:white;background:#274858;font-size:14px;font-weight:600}td{white-space:nowrap}th:first-child,td:first-child{text-align:left}td:first-child{font-weight:600;color:var(--ink)}tr:nth-child(even){background:#f0f5f5}td{border-top:1px solid #e3ebeb}th{border-top:0}code{font-family:Consolas,monospace;font-size:.93em;white-space:normal;overflow-wrap:anywhere}ul,ol{padding-left:22px}li{margin:8px 0}li::marker{color:var(--sea);font-weight:bold}.bars{margin:18px 0;padding:14px 21px 12px}.bar{display:grid;grid-template-columns:minmax(320px,43%) 1fr 63px;align-items:center;gap:16px;line-height:1.2;padding:7px 0;font-size:14px}.bar div{background:#edf1f0;height:9px;border-radius:3px}.bar i{display:block;background:var(--sea);height:100%;border-radius:3px}.bar:first-child i{background:#b05b25}.bar b{text-align:right}.box .sub{margin:8px 0}.box .scroll{margin-left:0}.split .box h3{font-size:19px}.split .box{min-width:0}.split .box p{font-size:15px}.box li{font-size:15px}.ref{font-size:15px;columns:2;column-gap:42px}.ref li{break-inside:avoid;margin:0 0 11px}details{margin:12px 0}summary{font-weight:650;color:var(--sea);cursor:pointer}details p{margin-top:10px}footer{border-top:1px solid var(--line);padding-top:18px;margin-top:30px;display:flex;gap:15px;flex-wrap:wrap;font-size:14px}
+@media(max-width:890px){.grid{grid-template-columns:1fr}.split{grid-template-columns:1fr}.charts{grid-template-columns:1fr}.chart{max-width:650px;width:100%;margin:auto}.wrap{padding:0 24px}.bar{grid-template-columns:1fr 35% 53px;gap:10px}.keys .quiet{margin-left:0}.ref{columns:1}.mast{gap:5px}}
+@media(max-width:540px){body{font-size:15px}.wrap{padding:0 16px}header{padding:22px 0}.mast span{font-size:11px}h1{font-size:34px}.card,.box{padding:16px}.charts,.controls{padding:14px}.keys{padding:15px 14px 0;font-size:13px;gap:5px 17px}.labfoot{padding:12px 15px}.controls{gap:10px}.controls label{flex:1;min-width:75px;font-size:13px}.nums b{font-size:18px}.nums{font-size:13px}.bar{grid-template-columns:1fr 55px;gap:5px}.bar div{grid-area:2/1/3/3}.bar b{grid-area:1/2}th,td{padding:8px 9px}.call{padding:13px 15px}.rule{margin-top:25px;padding-top:22px}section{margin-top:26px}nav .wrap{gap:6px 15px}.intro{font-size:16px}}
+@media print{*{print-color-adjust:exact}body{background:white;font-size:10pt}.wrap{max-width:none;padding:0}header{padding:18px}h1{font-size:27pt}.lead,.intro{font-size:12pt}h2{font-size:18pt}h3{font-size:13pt}nav,button,input,.mast span+span{display:none}.grid{grid-template-columns:repeat(3,1fr)}.charts,.split{grid-template-columns:repeat(2,1fr)}.box,.card,.bars,.lab,.scroll,.call{break-inside:avoid}section{margin-top:17px}.rule{padding-top:16px;margin-top:16px}.scroll{overflow:visible}th,td{font-size:9pt;padding:6px}.small,.card p,.box p,.box li,.split .box p,.bar,.ref,.sub{font-size:9pt}.bar{padding:4px 0}.ref{columns:2}.controls{flex-wrap:nowrap}.controls label{min-width:75px}.nums b{font-size:15px}.nums{font-size:11px}.box,.card{padding:12px}.chart h3{font-size:14px}.chart{width:100%}.labfoot{font-size:10pt}a{color:var(--ink)}}
+</style>
+</head>
+<body id="top">
+<header><div class="wrap">
+<div class="mast"><span>LHRe &nbsp;/&nbsp; Benjamin &nbsp; · &nbsp; 2027</span><span>Vehicle dynamics &nbsp; / &nbsp; Dry, no aero &nbsp; / &nbsp; 14 Dec 2026</span></div>
+<h1>Can Assetto Corsa match our rFactor 1 simulator?</h1>
+<p class="lead"><strong>Likely for driver practice and steady cornering.</strong> I would keep rFactor 1 as the reference for now. The decision hinges on how AC reproduces steering effort, braking into a turn and power on exit.</p>
+<p class="detail">Independent feasibility study of the original PC title. All numbers below come from the R20 equations, BobSim, measured rFactor 1 runs or labeled offline experiments. The AC evaluation used documentation and SDK definitions only.</p>
+</div></header>
+<nav><div class="wrap"><a href="#r20">Explore the R20</a><a href="#fit">Fit quality</a><a href="#turns">Steering sensitivity</a><a href="#target">rFactor benchmark</a><a href="#path">AC test plan</a><a href="#evidence">Sources</a></div></nav>
+<main class="wrap">
+<div class="grid">
+<div class="card"><h3>Steady corners</h3><p>In the extended BobSim solution, <b>@@minangle@@ of 52</b> wheel states stayed within 3° slip angle. All stayed below 2% longitudinal slip. That is where a well-tuned AC tire has the best chance.</p></div>
+<div class="card"><h3>Braking and power</h3><p>rFactor accepts separate drive and brake curves. Stock AC gives the builder fewer independent controls. At high slip, matching the peak can still leave a large error in the forces the driver feels.</p></div>
+<div class="card"><h3>Custom physics</h3><p>The R20 equations run quickly in Lua. A Custom Shaders Patch (CSP) prototype needs to prove that force reaches wheel spin, suspension and steering once, at the correct point in the physics step.</p></div>
+</div>
+<section id="r20">
+<div class="eyebrow">01 &nbsp; / &nbsp; Interactive model</div>
+<h2>What the R20 asks of the simulator</h2>
+<p class="intro">Choose the normal load on one wheel, then compare equal amounts of drive and braking slip. Flip the slip angle to test the opposite turn. Positive slip drives the wheel. The charts show the signed MF5.2 target at 10 m/s.</p>
+<div class="lab">
+<div class="controls">
+<label>Wheel load<select id="load" aria-label="Wheel load in newtons"></select></label>
+<label>Slip angle<select id="angle" aria-label="Slip angle in degrees"></select></label>
+<label>Camber<select id="camber" aria-label="Tire model camber in degrees"></select></label>
+<label class="slider"><span>Absolute slip <output for="k" id="slipout">10%</output></span><input id="k" type="range" min="0" max="50" value="20" step="1" aria-label="Absolute longitudinal slip in half percent steps"></label>
+<button id="reset" type="button">Reset</button>
+</div>
+<div class="keys"><span class="key drive">Drive (+κ)</span><span class="key brake">Brake (−κ)</span><span class="quiet">43075 R20 &nbsp;·&nbsp; 7″ rim &nbsp;·&nbsp; 12 psi &nbsp;·&nbsp; road scale applied once</span></div>
+<div class="charts">
+<div class="chart"><h3>Longitudinal force magnitude</h3><p class="sub">Straight wheel &nbsp;·&nbsp; α = 0° &nbsp;·&nbsp; |F<sub>x</sub>| in N</p><svg id="long" viewBox="0 0 474 244" role="img" aria-label="Longitudinal force magnitude by slip"></svg><div class="nums" id="xn"></div></div>
+<div class="chart"><h3>Signed lateral force</h3><p class="sub" id="angleLabel">Selected slip angle &nbsp;·&nbsp; α = +6° &nbsp;·&nbsp; F<sub>y</sub> in N</p><svg id="lat" viewBox="0 0 474 244" role="img" aria-label="Lateral force by longitudinal slip at selected angle"></svg><div class="nums" id="yn"></div></div>
+</div>
+<div class="labfoot" aria-live="polite"><p id="reading">At +6° and 667 N, lateral force is 645 N braking, 1,016 N at zero longitudinal slip and 752 N driving, for |κ| = 10% at zero camber.</p><p class="small" id="mz"></p></div>
+<noscript><p class="call">Enable JavaScript to explore the model. The analysis below remains available.</p></noscript>
+</div>
+<p class="call"><b>Read the sign carefully.</b> At 667 N, zero camber and ±10% longitudinal slip, reversing the slip angle from +6° to −6° changes the drive/brake pair from +752/+645 N to −523/−623 N. Most of the difference is a signed lateral offset. Applying one extra grip factor in both turn directions would miss it. Validate left and right wheel conventions before inferring vehicle balance.</p>
+<p class="small">Target boundaries are 197–1,207 N, ±12.25° slip angle, −35% to +25% longitudinal slip and 0° to +4° in the file’s camber convention. The chart uses the common ±25% range. The 16×7.5-10 Hybrid tire uses 16-inch lateral data and scaled 18-inch 43100 R20 drive and combined-slip data. The latter remain provisional. <a href="../../analysis_outputs/r20_mf52_build/hybrid/README.md">Tire provenance</a> · <a href="results/sign_decomposition.csv">Sign check</a></p>
+</section>
+
+<section id="fit" class="rule">
+<div class="eyebrow">02 &nbsp; / &nbsp; Tire fit</div>
+<h2>Peak grip is the easy part</h2>
+<p class="intro">From 222 to 1,112 N, the centered lateral friction peak drops from <b>1.576 to 1.463</b>. Drive friction rises from <b>1.212 to 1.428</b>. Independent load tables can represent both trends. The harder task is matching how quickly the force builds and falls away.</p>
+<div class="split">
+<div class="box"><h3>rFactor 1</h3><p>The <a href="../../DIL-Toolkit/rfactor1/build/GameData/Vehicles/LHRe27/R20_R9.tbc">current file</a> assigns separate lateral, braking and drive shapes. Peak slip and load sensitivity still constrain how those shapes vary with load. The engine blends the axes in a turn. <a href="https://repository.tudelft.nl/file/File_d227fb52-2202-4128-9861-64f8f882f29a#page=118">TU Delft, Appendix B</a></p></div>
+<div class="box"><h3>Assetto Corsa v10</h3><p><code>DX_CURVE</code> and <code>DY_CURVE</code> map load to grip. The documented controls include a friction-limit angle, flex, camber, relaxation, shared falloff, brake scaling and a combined-slip factor. The public controls do not expose an arbitrary signed MF5.2 force surface. <a href="https://github.com/archibaldmilton/Girellu/wiki/Physics-Pipeline/686faddc31d1ae226258ba28a0cdc1be11f2e4a2">Community parameter guide</a></p></div>
+</div>
+<h3 style="margin-top:24px">How much shape control does the car need?</h3>
+<p>These are <b>offline examples</b>. I took the centered 667 N R20 lateral curve, changed its peak with load, then varied how its initial slope changes with load. The serialized rFactor table is evaluated on the same signed points at 300, 650 and 1,000 N. All tests use zero camber.</p>
+<div class="scroll"><table aria-label="Lateral force relative root mean square error"><thead><tr><th>Slip angle</th><th>Points</th><th>rF1 table</th><th>Peak only</th><th>One slope term</th><th>Tapered slope</th></tr></thead><tbody>@@fit@@</tbody></table></div>
+<p class="small">Each percentage is the RMS force error divided by the RMS target force. Lower is better. The five calibration loads were 222, 445, 667, 890 and 1,112 N. One slope term scales angle by 1 + (@@beta@@) × (F<sub>z</sub>/667 − 1). The tapered option uses the measured slope of the model at each calibration load and fades its correction to zero at 6.72°. These illustrate the control needed from AC. Neither is an AC fit. <a href="results/lateral_scores.csv">Errors by load</a></p>
+<h3 style="margin-top:24px">Can one drive curve and a brake multiplier do it?</h3>
+<p>Suppose the signed longitudinal force differs only by a single brake multiplier at the same absolute slip. Give that model every advantage, including a free force value at each load and slip. Fit its multiplier on the very points being scored. The resulting error is the <b>best possible under that assumption</b>. Real AC could use different slip definitions or internal laws.</p>
+<div class="scroll"><table aria-label="Longitudinal force error under shared curve assumption"><thead><tr><th>Slip range</th><th>Points</th><th>rF1 table</th><th>Best per range</th><th>Full-range ratio</th><th>Best ratio</th></tr></thead><tbody>@@long@@</tbody></table></div>
+<p class="small">Absolute force ratio in braking versus drive. The full sweep has 51 pairs. Six unpaired braking points beyond 25% get zero error in the hypothetical fit. Each rF1 cell uses the existing table without retuning. A multiplier optimized for 8% does not also deliver the wide-range result. <a href="results/longitudinal.csv">All fits</a> · <a href="results/slip_conventions.csv">Other slip definitions</a></p>
+<p class="call warn"><b>Why test a brake release?</b> At 667 N and zero camber, both longitudinal peaks are about 880 N. At 20% slip, the target retains about 879 N under braking but only 777 N driving. At higher loads, some braking maxima occur at the −35% data boundary. A true peak and full lock are outside what those points establish.</p>
+</section>
+<section id="turns" class="rule">
+<div class="eyebrow">03 &nbsp; / &nbsp; Vehicle response</div>
+<h2>What changes the steering the most?</h2>
+<p class="intro">I solved 13 measured speed and yaw combinations with a 14-degree-of-freedom BobSim model. Each bar shows the largest change in required handwheel angle after one change to the extended model. The tire changes preserve all other effects unless specified.</p>
+<div class="box bars">
+<p class="sub"><b>Maximum absolute change in handwheel angle</b> &nbsp; / &nbsp; common scale from 0° to 5°</p>@@bars@@
+</div>
+<p><b>Differential and aligning moment matter.</b> Equalizing rear torque changed steering by up to @@lsd@@°. Omitting the tire’s aligning moment changed it by @@mz@@°. Removing just the dependence of lateral force on longitudinal slip sign changed it by @@sign@@°. These small-slip turns do not exercise a deep trail brake or power slide.</p>
+<p>The one-shape tests retain the original camber, combined-slip and force-offset increments. The front-angle tests change only the argument of lateral force. The trail tests replace tire aligning moment by −trail × lateral force. A small change in equilibrium angle does not prove correct steering torque or force feedback.</p>
+<p class="small">@@nsolves@@ converged cases, including the baseline. The model holds speed and yaw fixed and solves for steering, sideslip, wheel speeds, loads and drive torque. 28 of 52 baseline wheel states have negative model camber, outside the tire file’s declared 0° to +4°. Treat those as extrapolations. <a href="results/turns.csv">Every solve</a> · <a href="results/trim_states.csv">Reference states</a></p>
+</section>
+<section id="target" class="rule">
+<div class="eyebrow">04 &nbsp; / &nbsp; Measured reference</div>
+<h2>What matching rFactor 1 would mean</h2>
+<p class="intro">The installed rFactor model already matches much of the mechanical balance. The comparisons below use measured rFactor data against two BobSim formulations. Neither is a real-car measurement.</p>
+<div class="scroll"><table aria-label="rFactor errors against the two reduced models"><thead><tr><th>BobSim reference</th><th>Wheel load RMS</th><th>Max front transfer error</th><th>Max roll error</th><th>Max handwheel error</th></tr></thead><tbody>@@referrors@@</tbody></table></div>
+<p>On straight sections above 14 m/s, <a href="../../DIL-Toolkit/rfactor1/validation/straight_errors.csv">rFactor longitudinal force inferred from wheel dynamics</a> differed from the R20 by 1.32% driving and 3.98% braking over 932 samples. This estimate depends on loaded radius, inertia and brake torque. It excludes wheel lock.</p>
+<p class="small">The base model has equal rear torque. The extended model adds the BobLib limited-slip differential law, rigid-shaft inertias and tire aligning moment. Both use nonlinear linkage geometry, the same road-scaled R20 and zero aero. “pp” means percentage points of lateral load transfer. <a href="../../DIL-Toolkit/rfactor1/VALIDATION.md">rFactor validation record</a></p>
+<div class="split">
+<div class="box"><h3>Turn-in and response</h3><p>At roughly 59 km/h with ±4° handwheel input, compare yaw gain and lag against the extended replay. The difference grows at faster inputs.</p>
+<div class="scroll"><table aria-label="Frequency response relative to extended replay"><thead><tr><th>Input</th><th>Yaw gain</th><th>Extra lag</th></tr></thead><tbody>@@yaw@@</tbody></table></div>
+<p class="small">The reference choice matters. Against the base replay the yaw gain difference was roughly 16–19%. Time alignment includes the input and logging path.</p></div>
+<div class="box"><h3>Braking into a corner</h3><p>The inside front slowed to <b>@@worst@@ rad/s</b> in one extended replay. The game stayed above <b>@@observed@@ rad/s</b>. Substituting the rFactor wheel inertia allocation raised the replay minimum to <b>@@rebalanced@@ rad/s</b>.</p><p>The rFactor port increased front spin inertia from 0.02 to 0.13 kg·m² to limit chatter and moved inertia out of the driveline. Equal-speed total inertia is conserved. Individual wheel response changes.</p><p class="small">@@outside@@ of 657 samples left load or reference-slip bounds in the original replay. This test flags sensitivity. It cannot certify lockup in either model.</p></div>
+</div></section>
+
+<section id="path" class="rule">
+<div class="eyebrow">05 &nbsp; / &nbsp; Decision</div>
+<h2>Test a stock tire first</h2>
+<p class="intro">Keep the no-aero suspension and driveline fixed. Spend the first AC test on the tire at Formula Student loads. Move to CSP corrections only if the native tire misses a driver-relevant measurement.</p>
+<div class="split">
+<div class="box"><h3>What maps to AC</h3>
+<p>The stock Kunos SDK exposes double wishbones and steering points, wheel rates and dampers, hub mass, center of gravity, body inertia dimensions, wheel spin inertia, brake bias, gearing and a clutch differential. I would start with the source geometry and verify the resulting loads and rates.</p>
+<ul>
+<li><b>257.64 kg</b> with driver, 46% front, 292.1 mm CG. Expect about 581 N per front and 682 N per rear. Match 26.80 / 94.18 / 105.61 kg·m² total roll / pitch / yaw inertias after accounting for unsprung masses.</li>
+<li><b>1,549.4 mm</b> wheelbase, 1,270 / 1,219.2 mm tracks, 16.38 / 23.16 N/mm wheel rates. Verify 11.95 kN·m/rad front bar, no rear bar. Check wheel steer, camber and toe through travel.</li>
+<li><b>RWD</b>, 3.31 reduction, 220 N·m and 80 kW caps. Test coast torque, differential, brake split and pedal gain separately. Zero lift and drag.</li>
+</ul><p class="small">The AC inertia input is an equivalent box. Match the assembled vehicle, including the hub contribution. The source has nonzero products of inertia. The rFactor build omits them.</p></div>
+<div class="box"><h3>What a script would have to prove</h3>
+<p>The local CSP @@patch@@ declarations include <code>ac.accessCarPhysics()</code>, per-wheel forces, moments and contact points, <code>ac.addHubForce2()</code> and <code>ac.addTorque()</code>. The engine feedback option excludes non-driven wheels. The force multiplier fields do not document write timing. <code>ForcelessTyres</code> can remove normal tire contact as well.</p>
+<p><b>Numerical feasibility.</b> The offline Lua R20 kernel reproduced the five force and moment outputs in @@nbench@@ test states per runtime within 10⁻⁷ SI units. Four tires with optional relaxation took median batch averages of <b>@@timing@@ µs</b> in LuaJIT, JIT disabled and Lua 5.1. These timings exclude game calls and integration.</p>
+<p><b>Timing risk.</b> A free 0.02 kg·m² wheel at 667 N and 16.5 m/s gave error factors of @@stab0@@ with a fresh relaxed force and @@stab1@@ with a one-step-old force in a 3 ms explicit example. Values above one grow. This illustrates a coupling risk and says nothing about which update AC uses.</p>
+<p class="small"><a href="results/sdk.json">Installed SDK checks</a> · <a href="results/bench.json">Kernel checks</a> · <a href="results/stability.csv">Single-wheel tests</a></p></div>
+</div>
+<h3 style="margin-top:23px">The test that would change the recommendation</h3>
+<ol>
+<li><b>Measure AC’s tire behavior on a flat surface.</b> Hold pressure, compound, temperature, wear, speed and track grip fixed. Start at 300, 650 and 1,000 N. Establish axis signs, wheel-specific camber, rolling radius, low-speed regularization and the definition of slip from raw wheel speeds. Use physics-rate channels. Check both steering signs, each axle and more than one speed.</li>
+<li><b>Compare the same force samples.</b> Fit at the five calibration loads and reserve the other three. Measure lateral slope near zero, peak angle, signed braking and drive curves, aligning moment and relaxation. Include ±3°, ±6° and ±12° with ±5%, ±10% and ±15% longitudinal slip. Compare to the same MF52 data. Do not count a good skidpad acceleration as proof of tire fidelity.</li>
+<li><b>Check the vehicle.</b> Repeat the 13 turns, ±4° yaw sweeps, straight brake ramps, differential torque response and a controlled trail brake. Use the same base and extended references and score the same windows. Verify rack torque on hardware. A satisfactory practice match requires comparable steady, transient and control behavior.</li>
+<li><b>Only then decide on CSP.</b> On a test wheel, keep native normal support and apply a known tangential correction once. Confirm ΔF<sub>x</sub> changes spin torque by the appropriate −rΔF<sub>x</sub>, including on an unpowered front wheel. Verify tire moment and steering feedback separately. If update order or torque closure fails, retain native physics and document the gap.</li>
+</ol>
+<p class="call"><b>Decision for the team.</b> A native AC prototype is worth testing for driver practice. I would keep rFactor 1 as the working benchmark until the same datasets show comparable behavior. For brake-bias or differential decisions, get matched physical data before trusting either simulator.</p>
+</section>
+<section id="evidence" class="rule">
+<div class="eyebrow">06 &nbsp; / &nbsp; Evidence</div>
+<h2>Sources and reproducibility</h2>
+<ul class="ref">
+<li><a href="../../BobDyn/BobSim/2027.yml">BobSim 2027, Fv43 Rv60 medium</a>, <a href="reference/source.json">source hashes</a> and <a href="../../DIL-Toolkit/rfactor1/inputs/vehicle.json">vehicle export</a> define the target.</li>
+<li><a href="../../DIL-Toolkit/rfactor1/VALIDATION.md">rFactor runs and validation</a> and <a href="../../DIL-Toolkit/rfactor1/validation/pure_slip.csv">serialized tire fit</a> separate vehicle observations from table comparisons.</li>
+<li><a href="https://repository.tudelft.nl/file/File_d227fb52-2202-4128-9861-64f8f882f29a#page=118">TU Delft, steering force study, Appendix B</a> documents the rFactor slip curves and their controls.</li>
+<li><a href="https://store.steampowered.com/news/posts/?appids=244210&amp;enddate=1477411261&amp;feed=steam_community_announcements">Kunos, original AC v10 announcement</a> describes the rewrite from v7. The stock <code>formula_k</code> SDK example has v7 tires. It establishes chassis inputs only.</li>
+<li><a href="https://github.com/archibaldmilton/Girellu/wiki/Physics-Pipeline/686faddc31d1ae226258ba28a0cdc1be11f2e4a2">Physics Pipeline, fixed revision</a> is a community characterization of AC controls. The closed solver could behave differently.</li>
+<li><a href="https://github.com/ac-custom-shaders-patch/acc-extension-config/wiki/Cars-%E2%80%93-Tyre-Physics">CSP tire extensions</a>, <a href="https://github.com/ac-custom-shaders-patch/acc-extension-config/wiki/Cars-%E2%80%93-Physics-Scripts">physics scripts</a>, <a href="https://github.com/ac-custom-shaders-patch/acc-lua-sdk">Lua SDK</a> and <a href="https://github.com/ac-custom-shaders-patch/acc-lua-sdk/blob/main/common/ac_car_cphys_enums.lua#L29">tire switch</a>. Verify features on the installed version, especially those labeled 0.3.0.</li>
+<li><a href="https://www.monashmotorsport.com/blog/driversim">Monash Motorsport</a> documents an AC Formula Student simulator. <a href="https://static1.squarespace.com/static/5e2a78aea2dc434ac475b5a4/t/5f6c8c59c03bc2720985b2cc/1600949427381/MMS%2BFinal%2BYear%2BThesis%2BCollection%2B-%2BImplimentation%2Bof%2Ba%2BDriving%2BSimulator%2Bwithin%2Ba%2BFormula%2BStudent%2BTeam%2B%28Tom%2BBehrendt%2B-%2B2017%29.pdf#page=4">Behrendt’s 2017 study</a> tuned lateral grip against vehicle behavior and left other tire parameters unexamined. That supports the use case, with limited evidence for tire accuracy.</li>
+</ul>
+<footer><a href="METHODS.md">Methods and reproduction</a><a href="r20.lua">Offline R20 equations</a><a href="results/shape.json">Shape study</a><a href="results/verification.json">Reproduction check</a><a href="results/turns.json">Turn study</a><a href="results/baseline.json">rFactor metrics</a><a href="#top">Back to top ↑</a></footer>
+</section></main>
+
+<script>
+'use strict';
+const values=@@series@@;
+const $=id=>document.getElementById(id);
+const fmt=(v,n=0)=>{const x=Number(v.toFixed(n));return x.toLocaleString('en-US',{minimumFractionDigits:n,maximumFractionDigits:n}).replace('-','−')};
+const signed=(v,n=0)=>(v>0?'+':'')+fmt(v,n);
+const opts=(id,v,unit)=>{v.forEach(i=>$(id).add(new Option(fmt(i)+unit,String(i))))};
+opts('load',[222,300,445,650,667,890,1000,1112],' N');
+opts('angle',[-12,-6,-3,0,3,6,12],'°');
+opts('camber',[0,2,4],'°');
+const nf=(v)=>fmt(v)+' N';
+function draw(id,P,B,q){
+  const all=P.concat(B),lo=Math.min(...all,0),hi=Math.max(...all,0);
+  const step=[1,2,5,10,20,25,40,50,75,100,150,200,250,300,400,500,600,750,1000].find(u=>(hi-lo)/u<=4.6)||1000;
+  const min=Math.floor(lo/step)*step,max=Math.ceil(hi/step)*step||((lo==0)?step:0);
+  const xx=i=>55+7.98*i,yy=f=>193-178*(f-min)/(max-min);
+  let s='<title>'+$(id).getAttribute('aria-label')+'</title>';
+  function line(x,y,X,Y,kind){return '<line class="'+kind+'" x1="'+x+'" y1="'+y+'" x2="'+X+'" y2="'+Y+'"/>'}
+  function text(x,y,t,anchor='middle'){return '<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'">'+t+'</text>'}
+  for(let f=min; f<=max+.00001; f+=step) s+=line(55,yy(f),454,yy(f),f===0?'axis':'gridline')+text(47,yy(f)+4,fmt(f),'end');
+  for(let i=0;i<=50;i+=10)s+=line(xx(i),15,xx(i),193,'gridline')+text(xx(i),212,i/2+'%');
+  s+=text(255,236,'Absolute longitudinal slip');
+  s+='<line x1="'+xx(q)+'" x2="'+xx(q)+'" y1="10" y2="194" stroke="#456471" stroke-dasharray="2,3"/>';
+  function path(a,c,dash){return '<polyline fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="'+c+'" stroke-width="2.7" stroke-dasharray="'+dash+'" points="'+a.map((v,i)=>xx(i).toFixed(2)+','+yy(v).toFixed(2)).join(' ')+'"/>'}
+  function dot(a,c,r){return '<circle cx="'+xx(q)+'" cy="'+yy(a[q])+'" r="'+r+'" fill="'+c+'" stroke="white" stroke-width="1.5"/>'}
+  s+=path(P,'#006c69','none')+path(B,'#ae450f','7,5')+dot(B,'#ae450f',6)+dot(P,'#006c69',4);
+  $(id).innerHTML=s;
+}
+function box(x,y,label,b){return '<span class="drive">Drive<b>'+nf(x)+'</b></span><span class="brake">Brake<b>'+nf(y)+'</b></span><span>'+label+'<b>'+b+'</b></span>'}
+function update(){
+  const f=+$('load').value,g=+$('camber').value,a=+$('angle').value,q=+$('k').value;
+  const get=ang=>values[[f,g,ang].join('_')],long=get(0),lat=get(a);
+  const seq=(d,s,c)=>Array.from({length:51},(_,i)=>d[50+s*i][c]);
+  const xp=seq(long,1,0).map(Math.abs),xn=seq(long,-1,0).map(Math.abs),yp=seq(lat,1,1),yn=seq(lat,-1,1);
+  draw('long',xp,xn,q);draw('lat',yp,yn,q);
+  $('angleLabel').innerHTML='Selected slip angle &nbsp;·&nbsp; α = '+signed(a)+'° &nbsp;·&nbsp; F<sub>y</sub> in N';
+  $('slipout').textContent=q/2+'%';
+  $('k').setAttribute('aria-valuetext',q/2+' percent');
+  $('xn').innerHTML=box(xp[q],xn[q],'Difference',signed(xp[q]-xn[q])+' N');
+  $('yn').innerHTML=box(yp[q],yn[q],'Zero slip',nf(yp[0]));
+  $('reading').textContent='At '+fmt(f)+' N, '+signed(a)+'° slip angle and '+signed(g)+'° camber, lateral force is '+nf(yn[q])+' braking, '+nf(yp[0])+' at zero longitudinal slip and '+nf(yp[q])+' driving (|κ| = '+q/2+'%).';
+  $('mz').textContent='Self-aligning moment, brake / zero / drive  ·  '+[50-q,50,50+q].map(i=>fmt(lat[i][2],2)).join(' / ')+' N·m.  Longitudinal difference is drive magnitude minus brake magnitude.';
+}
+function reset(){ $('load').value='667';$('angle').value='6';$('camber').value='0';$('k').value='20'; update() }
+['load','angle','camber','k'].forEach(id=>$(id).addEventListener('input',update));
+$('reset').addEventListener('click',reset); reset();
+</script></body></html>

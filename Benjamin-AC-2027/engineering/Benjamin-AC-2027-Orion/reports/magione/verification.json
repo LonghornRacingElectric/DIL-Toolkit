@@ -1,0 +1,246 @@
+{
+  "alignment": {
+    "angles": {
+      "all_rows": {
+        "max_at_s": 10.55,
+        "max_m": 0.02938,
+        "p95_m": 0.00894,
+        "samples_over_3cm": 0
+      },
+      "end_s": 50.3167,
+      "matching_clocks_only": {
+        "max_at_s": 50.2667,
+        "max_m": 0.01182,
+        "p95_m": 0.00894,
+        "samples_over_3cm": 0
+      },
+      "samples": 3020
+    },
+    "chase": {
+      "all_rows": {
+        "max_at_s": 10.55,
+        "max_m": 0.17598,
+        "p95_m": 0.00908,
+        "samples_over_3cm": 1
+      },
+      "end_s": 99.75,
+      "matching_clocks_only": {
+        "max_at_s": 98.45,
+        "max_m": 0.01144,
+        "p95_m": 0.00903,
+        "samples_over_3cm": 0
+      },
+      "samples": 5986
+    }
+  },
+  "files": {
+    "Magione": {
+      "audio": {
+        "lufs": -16.2,
+        "peak": -3.9
+      },
+      "fps": 60,
+      "frame_count": 3062,
+      "height": 1080,
+      "max_near_static_frames_after_2s": 0,
+      "min_mean_luma": 107.307,
+      "peak_mean_luma": 173.348,
+      "seconds": 51.0333,
+      "sha256": "ace54fe599fa4e6d423ac4196facf87e5584208e3d4b5aaa2b952dff975a3ee2",
+      "size_bytes": 156901952,
+      "video_minus_audio_ms": 0.333,
+      "width": 1920
+    },
+    "both": {
+      "audio": {
+        "lufs": -16.5,
+        "peak": -3.7
+      },
+      "fps": 60,
+      "frame_count": 6031,
+      "height": 1080,
+      "max_near_static_frames_after_2s": 0,
+      "min_mean_luma": 105.422,
+      "peak_mean_luma": 154.396,
+      "seconds": 100.5167,
+      "sha256": "af748cf126b88bd19d9d5595e3d989f34041e5569e1acdc24488e3d74059da98",
+      "size_bytes": 167225117,
+      "video_minus_audio_ms": 0.667,
+      "width": 1920
+    },
+    "chase": {
+      "audio": {
+        "lufs": -16.5,
+        "peak": -4.4
+      },
+      "fps": 60,
+      "frame_count": 6031,
+      "height": 1440,
+      "max_near_static_frames_after_2s": 0,
+      "min_mean_luma": 105.803,
+      "peak_mean_luma": 169.515,
+      "seconds": 100.5167,
+      "sha256": "51794c91949789f82aa1330905fbc774c5928a40d7bce53d722714bcb4f5d9f4",
+      "size_bytes": 584362873,
+      "video_minus_audio_ms": 0.667,
+      "width": 2560
+    },
+    "cockpit": {
+      "audio": {
+        "lufs": -16.5,
+        "peak": -3.7
+      },
+      "fps": 60,
+      "frame_count": 6031,
+      "height": 1440,
+      "max_near_static_frames_after_2s": 0,
+      "min_mean_luma": 108.422,
+      "peak_mean_luma": 157.974,
+      "seconds": 100.5167,
+      "sha256": "ae3fb4dcebf697bafc3c727a84035ff6eb338ae3079f29337b8b3ac46fd0244b",
+      "size_bytes": 583245306,
+      "video_minus_audio_ms": 0.667,
+      "width": 2560
+    },
+    "exterior": {
+      "audio": {
+        "lufs": -16.5,
+        "peak": -4.0
+      },
+      "fps": 60,
+      "frame_count": 3240,
+      "height": 1440,
+      "max_near_static_frames_after_2s": 0,
+      "min_mean_luma": 91.412,
+      "peak_mean_luma": 197.693,
+      "seconds": 54.0,
+      "sha256": "ed815a27d8dd50eeb628112a15a8f5d2958eadc7bc74381e9fbd48ca97fc73c9",
+      "size_bytes": 316301737,
+      "video_minus_audio_ms": 0.0,
+      "width": 2560
+    },
+    "preview": {
+      "audio": {
+        "lufs": -16.2,
+        "peak": -3.9
+      },
+      "fps": 30,
+      "frame_count": 1531,
+      "height": 720,
+      "max_near_static_frames_after_2s": 0,
+      "min_mean_luma": 107.054,
+      "peak_mean_luma": 173.45,
+      "seconds": 51.0333,
+      "sha256": "f1b5239f82ce8e32ec24777eaa9e3f320827ce6b4fc591197babfb76893c468e",
+      "size_bytes": 23363860,
+      "video_minus_audio_ms": 0.333,
+      "width": 1280
+    }
+  },
+  "images": {
+    "Benjamin-chase.jpg": "01eef19be187db28bce03335b38328de9d9782e1792eddd7a351033dbc6217e1",
+    "Benjamin-cockpit.jpg": "b84958139a2a6f84be56b07dede624f613307a3ea88bd389305fb5fd80d72ce2",
+    "Benjamin-detail.jpg": "37e4c4bed9a3fc36d6c624967c3b80bc8c1fd272fa53375fa221e9507c1d99eb",
+    "Benjamin-front.jpg": "3e03777ed6d5e3ab2c7a2c6480f70033b942bcad4ef029448b60be1705e4a9f3",
+    "Benjamin-overhead.jpg": "c4d851f4bc866cdbff0d1844b65d8f518e4eb8f20a74a1fbb858b4bce748d633",
+    "Benjamin-turn.jpg": "a8ce931e315b7a079454952115f8e4e577db8f604e4ade8445a2ce1797ff29b4"
+  },
+  "method": "Separate AC practices, matching control times sampled at 60 Hz. Raw and clock-matched XZ positions are both reported. A matched row requires the vehicle timestamp and control clock to agree within 0.05 ms of their median difference. Frame selection and audio do not use these exclusions. Image checks decode every frame, with 160 by 90 luma comparison after two seconds.",
+  "model": "lhre_benjamin27_r20",
+  "sources": {
+    "angles": {
+      "clock_mismatches": [
+        {
+          "control_time_s": 10.546902,
+          "stamp_offset_ms": 11.1113
+        },
+        {
+          "control_time_s": 50.036187,
+          "stamp_offset_ms": 5.5566
+        }
+      ],
+      "csp": "v0.2.11 b3465",
+      "largest_gap_between_matched_rows_ms": 16.667,
+      "max_wheels_out": 0,
+      "noncontiguous_capture_ticks": 0,
+      "peak_kmh": 140.4453,
+      "recording": "angles01",
+      "rows": 9603,
+      "setup_verified": {
+        "car_and_audio_verified": true,
+        "profile_restored": true,
+        "rig_removed": true
+      },
+      "source_hashes": {
+        "audio.csv": "db38d2336ffd30882ff57e327b87b0e08258b168658af709e2dde3a19a813742",
+        "drive.csv": "80ac60b1c60d69872432562813611d520dfb9069564076f61a76975708fd069f",
+        "options.json": "c7fda43faca3e979f35efb88605ce095918442d45b8aa33d5f10c32b21a85176",
+        "pictures.csv": "5e4ce69c768ddd2bdbd4a83edf917bf8955a1207ff9551dde22558cd52604e07"
+      },
+      "start_finish_s": [
+        1.74066210938
+      ]
+    },
+    "chase": {
+      "clock_mismatches": [
+        {
+          "control_time_s": 7.688679,
+          "stamp_offset_ms": 11.1128
+        }
+      ],
+      "csp": "v0.2.11 b3465",
+      "largest_gap_between_matched_rows_ms": 16.667,
+      "max_wheels_out": 0,
+      "noncontiguous_capture_ticks": 0,
+      "peak_kmh": 140.4408,
+      "recording": "chase02",
+      "rows": 18109,
+      "setup_verified": {
+        "car_and_audio_verified": true,
+        "profile_restored": true,
+        "rig_removed": true
+      },
+      "source_hashes": {
+        "audio.csv": "ec107a924658a270846fa49488f134788ac660084dc5fd559024e9e4b14c5132",
+        "drive.csv": "18dc3693a8382b64bf09b7f73fef607d29d81d8ecaf7e387a6ac6c83885d8e04",
+        "options.json": "635fae509b35b2a59bbf5e012a8750e1afac16d9377d220dea818a8b9cfd05f7",
+        "pictures.csv": "e7a2651b9b3f27b6454f2cff78763b197e788ee7943acb6387127db95cf0c9a6"
+      },
+      "start_finish_s": [
+        1.74216748047,
+        98.897734375
+      ]
+    },
+    "cockpit": {
+      "clock_mismatches": [
+        {
+          "control_time_s": 10.548613,
+          "stamp_offset_ms": 11.2148
+        }
+      ],
+      "csp": "v0.2.11 b3465",
+      "largest_gap_between_matched_rows_ms": 16.77,
+      "max_wheels_out": 0,
+      "noncontiguous_capture_ticks": 0,
+      "peak_kmh": 140.4427,
+      "recording": "cockpit01",
+      "rows": 18099,
+      "setup_verified": {
+        "car_and_audio_verified": true,
+        "profile_restored": true,
+        "rig_removed": true
+      },
+      "source_hashes": {
+        "audio.csv": "2ab1756cfcbbe6c158b9e83e881e492e41f4e4ef6a9285e23991420d7ee8270e",
+        "drive.csv": "c3aae1fd6d2aad0a6d7b5e5f480394e7866720dfb61ee4ebd5fbfad37d0dd736",
+        "options.json": "3933a7e8d49baecb1c8ca1bef7aae7c85047a0c7fbb2f282e7d7d62ad479c5e5",
+        "pictures.csv": "4ae412722f780c1882865a50d678a12dbde9650682f0dd578defb858bcda8689"
+      },
+      "start_finish_s": [
+        1.74323925781,
+        98.89471875
+      ]
+    }
+  },
+  "track": "magione"
+}

@@ -1,0 +1,18 @@
+{
+  "audio_samples": 7,
+  "car": "lhre_benjamin27_r20",
+  "cockpit_sha256": "c25feb31bc3d38fe81bb890e7c7ca5b6bc52c99ddf6020d143d0e19df319113d",
+  "drive_sha256": "8e9fff8d70a070ac4b0459649c2a6bc4c71877af7f9b8eefec7c37d5bb5f6732",
+  "final_speed_kmh": 0.093,
+  "max_speed_kmh": 37.709,
+  "mode": "ON",
+  "mode_constant": true,
+  "observations": 280,
+  "peak_frame_N": 32.1183,
+  "peak_steer_deg": 19.222,
+  "peak_tensor_Nm": 61.4262,
+  "player_files_verified": 119,
+  "restored_profile_entries": 29,
+  "rig_removed": true,
+  "tire": "R20 Hybrid 12 psi"
+}

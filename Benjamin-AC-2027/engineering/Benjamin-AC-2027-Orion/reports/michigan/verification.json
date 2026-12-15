@@ -1,0 +1,742 @@
+{
+  "track": "fsae_michigan18.kn5",
+  "track_sha256": "2cf0d2156b245a9d8d238fb4802f8cde68a1582c10e7be9c85cf9e147f366530",
+  "checks": "Decodes all frames, checks real-time sections for freezes after 2 s, checks packet times, audio and source hashes. Comparison pauses are intentional.",
+  "runs": {
+    "cab07": {
+      "restored": {
+        "added_by_game": [],
+        "car_and_audio_verified": true,
+        "installed_track_bytes_verified": true,
+        "profile_restored": true,
+        "rig_removed": true
+      },
+      "session": "complete",
+      "csp": "v0.2.11 b3465",
+      "track": "fsae_michigan18",
+      "r20_psi": 12,
+      "assists": {
+        "ABS": "0",
+        "AUTO_BLIP": "0",
+        "AUTO_CLUTCH": "0",
+        "AUTO_SHIFTER": "0",
+        "DAMAGE": "0",
+        "FUEL_RATE": "0",
+        "IDEAL_LINE": "0",
+        "SLIPSTREAM": "0",
+        "STABILITY_CONTROL": "0",
+        "TRACTION_CONTROL": "0",
+        "TYRE_BLANKETS": "0",
+        "TYRE_WEAR": "0",
+        "VISUALDAMAGE": "0"
+      },
+      "car": "lhre_benjamin27_r20",
+      "controls": 14157,
+      "ticks": 4825,
+      "all_saved_ticks_contiguous": true,
+      "first_saved_picture_id": 1,
+      "max_wheels_out": 0,
+      "max_collision": 0.0,
+      "max_sample_gap_ms": 18.8984,
+      "clock_drift_ms": 0.0117,
+      "hashes": {
+        "options.json": "fbb5156d102ee241d2f847018cba5e9738e3e22d77988311770462cbd621dcc3",
+        "drive.csv": "429b8c6234d64372d089daaab98d4041132cdc480b09f4b3db9d884a7083f185",
+        "audio.csv": "859e048e17bd2b30a7c3addbbf995935fd5f1097284f0cab1836eae96c03780b",
+        "pictures.csv": "7aefb1edf626b54996833628d14a477f683023d31c52e2be14386fa330ad33a7"
+      }
+    },
+    "tail07b": {
+      "restored": {
+        "added_by_game": [],
+        "car_and_audio_verified": true,
+        "installed_track_bytes_verified": true,
+        "profile_restored": true,
+        "rig_removed": true
+      },
+      "session": "complete",
+      "csp": "v0.2.11 b3465",
+      "track": "fsae_michigan18",
+      "r20_psi": 12,
+      "assists": {
+        "ABS": "0",
+        "AUTO_BLIP": "0",
+        "AUTO_CLUTCH": "0",
+        "AUTO_SHIFTER": "0",
+        "DAMAGE": "0",
+        "FUEL_RATE": "0",
+        "IDEAL_LINE": "0",
+        "SLIPSTREAM": "0",
+        "STABILITY_CONTROL": "0",
+        "TRACTION_CONTROL": "0",
+        "TYRE_BLANKETS": "0",
+        "TYRE_WEAR": "0",
+        "VISUALDAMAGE": "0"
+      },
+      "car": "lhre_benjamin27_r20",
+      "controls": 14137,
+      "ticks": 4824,
+      "all_saved_ticks_contiguous": true,
+      "first_saved_picture_id": 1,
+      "max_wheels_out": 0,
+      "max_collision": 0.0,
+      "max_sample_gap_ms": 20.25,
+      "clock_drift_ms": 0.0117,
+      "hashes": {
+        "options.json": "3221e3a22066ce1ffd08e3c9595f58d3f2c8c21ca457049d2e726a459491c6b2",
+        "drive.csv": "82bbf08c187f298d784858d6c580aa7fcb8e255da932140dfb90146f45f38fb3",
+        "audio.csv": "1b0e028cfd799671eb5aea8bc2cb9cf3fa68dbe9b5b9b8ab88178f796933f0e9",
+        "pictures.csv": "d5364cb6dfc5a0b3eb8650333aba983abb45df948c0621eb64a7b299961178b0"
+      }
+    },
+    "beauty07": {
+      "restored": {
+        "added_by_game": [],
+        "car_and_audio_verified": true,
+        "installed_track_bytes_verified": true,
+        "profile_restored": true,
+        "rig_removed": true
+      },
+      "session": "complete",
+      "csp": "v0.2.11 b3465",
+      "track": "fsae_michigan18",
+      "r20_psi": 12,
+      "assists": {
+        "ABS": "0",
+        "AUTO_BLIP": "0",
+        "AUTO_CLUTCH": "0",
+        "AUTO_SHIFTER": "0",
+        "DAMAGE": "0",
+        "FUEL_RATE": "0",
+        "IDEAL_LINE": "0",
+        "SLIPSTREAM": "0",
+        "STABILITY_CONTROL": "0",
+        "TRACTION_CONTROL": "0",
+        "TYRE_BLANKETS": "0",
+        "TYRE_WEAR": "0",
+        "VISUALDAMAGE": "0"
+      },
+      "car": "lhre_benjamin27_r20",
+      "controls": 14143,
+      "ticks": 4825,
+      "all_saved_ticks_contiguous": true,
+      "first_saved_picture_id": 1,
+      "max_wheels_out": 0,
+      "max_collision": 0.0,
+      "max_sample_gap_ms": 18.1523,
+      "clock_drift_ms": 0.0078,
+      "hashes": {
+        "options.json": "664981b21a3ae991891683e2796c23f11a1f57385a7ea07ac802a4eba18439a8",
+        "drive.csv": "8b5ff4010cabe07c7947a0d43c8c21cdb88a23bf837d060d0175a91d9f7c8bce",
+        "audio.csv": "bd1e7c1dc9f2b2c6f8e9c04d50e7bb630f4db1e31dfc4355b4f6ba41a0cf170c",
+        "pictures.csv": "58b7eb4bf442065d9cbf6ef2ae6a0859e072d92b847cf6eb8fc435d413be9761"
+      }
+    },
+    "break01": {
+      "restored": {
+        "added_by_game": [],
+        "car_and_audio_verified": true,
+        "installed_track_bytes_verified": true,
+        "profile_restored": true,
+        "rig_removed": true
+      },
+      "session": "excess deviation",
+      "csp": "v0.2.11 b3465",
+      "track": "fsae_michigan18",
+      "r20_psi": 12,
+      "assists": {
+        "ABS": "0",
+        "AUTO_BLIP": "0",
+        "AUTO_CLUTCH": "0",
+        "AUTO_SHIFTER": "0",
+        "DAMAGE": "0",
+        "FUEL_RATE": "0",
+        "IDEAL_LINE": "0",
+        "SLIPSTREAM": "0",
+        "STABILITY_CONTROL": "0",
+        "TRACTION_CONTROL": "0",
+        "TYRE_BLANKETS": "0",
+        "TYRE_WEAR": "0",
+        "VISUALDAMAGE": "0"
+      },
+      "car": "lhre_benjamin27_r20",
+      "controls": 1179,
+      "ticks": 491,
+      "all_saved_ticks_contiguous": true,
+      "first_saved_picture_id": 5,
+      "max_wheels_out": 0,
+      "max_collision": 0.0,
+      "max_sample_gap_ms": 15.5967,
+      "clock_drift_ms": 0.0015,
+      "hashes": {
+        "options.json": "33bc2b11de87217ee340d9a28886a9112eef74046e8d5eb27b6f5c35ae5a381a",
+        "drive.csv": "5a4889eb5ef94b43d1e4849638d4972403738eabe0c6f51802564c7d120925d2",
+        "audio.csv": "946d752c1841e15e02de8fbf25f324a18d277c12d917b6eee01f64ff58486fab",
+        "pictures.csv": "96eceb56d29aca8b225374b5e6ce66a538da67184c25d3a9fc2a47a8a16a4ad5"
+      }
+    },
+    "lowSky01": {
+      "restored": {
+        "added_by_game": [],
+        "car_and_audio_verified": true,
+        "installed_track_bytes_verified": true,
+        "profile_restored": true,
+        "rig_removed": true
+      },
+      "session": "timeout",
+      "csp": "v0.2.11 b3465",
+      "track": "fsae_michigan18",
+      "r20_psi": 12,
+      "assists": {
+        "ABS": "0",
+        "AUTO_BLIP": "0",
+        "AUTO_CLUTCH": "0",
+        "AUTO_SHIFTER": "0",
+        "DAMAGE": "0",
+        "FUEL_RATE": "0",
+        "IDEAL_LINE": "0",
+        "SLIPSTREAM": "0",
+        "STABILITY_CONTROL": "0",
+        "TRACTION_CONTROL": "0",
+        "TYRE_BLANKETS": "0",
+        "TYRE_WEAR": "0",
+        "VISUALDAMAGE": "0"
+      },
+      "car": "lhre_benjamin27_r20",
+      "controls": 1140,
+      "ticks": 478,
+      "all_saved_ticks_contiguous": true,
+      "first_saved_picture_id": 1,
+      "max_wheels_out": 0,
+      "max_collision": 0.0,
+      "max_sample_gap_ms": 13.3818,
+      "clock_drift_ms": 0.001,
+      "hashes": {
+        "options.json": "3ba86ce1061c8899877fc118d0c300904ca673fdbae181dd4063e0e35e8cfe9e",
+        "drive.csv": "15c4ba883518078e646d7e4668b554c8bca5e62a5785d754eb276f82bf9dad9c",
+        "audio.csv": "390ffcfb61922dd66acda7ae137d328a66943051aa6a35dee08fb75b68bfd0b5",
+        "pictures.csv": "36174e9d143ec513fffaace79a6916ddd743b822999604e64f4e2f13bb34b315"
+      }
+    },
+    "step30": {
+      "restored": {
+        "added_by_game": [],
+        "car_and_audio_verified": true,
+        "installed_track_bytes_verified": true,
+        "profile_restored": true,
+        "rig_removed": true
+      },
+      "session": "timeout",
+      "csp": "v0.2.11 b3465",
+      "track": "fsae_michigan18",
+      "r20_psi": 12,
+      "assists": {
+        "ABS": "0",
+        "AUTO_BLIP": "0",
+        "AUTO_CLUTCH": "0",
+        "AUTO_SHIFTER": "0",
+        "DAMAGE": "0",
+        "FUEL_RATE": "0",
+        "IDEAL_LINE": "0",
+        "SLIPSTREAM": "0",
+        "STABILITY_CONTROL": "0",
+        "TRACTION_CONTROL": "0",
+        "TYRE_BLANKETS": "0",
+        "TYRE_WEAR": "0",
+        "VISUALDAMAGE": "0"
+      },
+      "car": "lhre_benjamin27_r20",
+      "controls": 1139,
+      "ticks": 478,
+      "all_saved_ticks_contiguous": true,
+      "first_saved_picture_id": 4,
+      "max_wheels_out": 0,
+      "max_collision": 0.0,
+      "max_sample_gap_ms": 9.9912,
+      "clock_drift_ms": 0.002,
+      "hashes": {
+        "options.json": "43339079ce22e68ca5832a54dbc08da782294acc9753bf2c578aa718617b1d66",
+        "drive.csv": "706ba5d0546af7196cb53c0209494d0e4ec658a861472cda16b33360ab92ee9d",
+        "audio.csv": "1a94d432982da112602fd8e5f37df00c15eae326b5aa25b58220694579660d6a",
+        "pictures.csv": "70028abad7e883a89301ee8ca77cd9a5aae9ccecaeaeb13c49e5a6c6058432cf"
+      }
+    },
+    "step36": {
+      "restored": {
+        "added_by_game": [],
+        "car_and_audio_verified": true,
+        "installed_track_bytes_verified": true,
+        "profile_restored": true,
+        "rig_removed": true
+      },
+      "session": "timeout",
+      "csp": "v0.2.11 b3465",
+      "track": "fsae_michigan18",
+      "r20_psi": 12,
+      "assists": {
+        "ABS": "0",
+        "AUTO_BLIP": "0",
+        "AUTO_CLUTCH": "0",
+        "AUTO_SHIFTER": "0",
+        "DAMAGE": "0",
+        "FUEL_RATE": "0",
+        "IDEAL_LINE": "0",
+        "SLIPSTREAM": "0",
+        "STABILITY_CONTROL": "0",
+        "TRACTION_CONTROL": "0",
+        "TYRE_BLANKETS": "0",
+        "TYRE_WEAR": "0",
+        "VISUALDAMAGE": "0"
+      },
+      "car": "lhre_benjamin27_r20",
+      "controls": 1141,
+      "ticks": 478,
+      "all_saved_ticks_contiguous": true,
+      "first_saved_picture_id": 1,
+      "max_wheels_out": 0,
+      "max_collision": 0.0,
+      "max_sample_gap_ms": 7.8945,
+      "clock_drift_ms": 0.0015,
+      "hashes": {
+        "options.json": "2db3a39fa22db3487fbc43c2881a24ccdbe3e3152119e049fe2e2f166cd485fd",
+        "drive.csv": "9dfb51326170cc0aa18bebfac90785b7af4814452cb56831d6e452de7f8abdab",
+        "audio.csv": "24628541c9cea2fc32bcfa293dced74a8fa0d99e6b78d6c11dc8fee027fc97a7",
+        "pictures.csv": "2ec156f6d98aa4dd21da716026b9f9184657b93e19ae98f597d7a95fcc42fe80"
+      }
+    },
+    "step42": {
+      "restored": {
+        "added_by_game": [],
+        "car_and_audio_verified": true,
+        "installed_track_bytes_verified": true,
+        "profile_restored": true,
+        "rig_removed": true
+      },
+      "session": "timeout",
+      "csp": "v0.2.11 b3465",
+      "track": "fsae_michigan18",
+      "r20_psi": 12,
+      "assists": {
+        "ABS": "0",
+        "AUTO_BLIP": "0",
+        "AUTO_CLUTCH": "0",
+        "AUTO_SHIFTER": "0",
+        "DAMAGE": "0",
+        "FUEL_RATE": "0",
+        "IDEAL_LINE": "0",
+        "SLIPSTREAM": "0",
+        "STABILITY_CONTROL": "0",
+        "TRACTION_CONTROL": "0",
+        "TYRE_BLANKETS": "0",
+        "TYRE_WEAR": "0",
+        "VISUALDAMAGE": "0"
+      },
+      "car": "lhre_benjamin27_r20",
+      "controls": 1140,
+      "ticks": 478,
+      "all_saved_ticks_contiguous": true,
+      "first_saved_picture_id": 1,
+      "max_wheels_out": 0,
+      "max_collision": 0.0,
+      "max_sample_gap_ms": 9.8555,
+      "clock_drift_ms": 0.001,
+      "hashes": {
+        "options.json": "b0d3e8514c9ad30c6cc77cb8b8218dcb853c631b72d9ec0a73df108947ebd02d",
+        "drive.csv": "78d870a649ab7c18d6c0699608ed4cd3bc9faac6dcf933b25e527afddde8a8d7",
+        "audio.csv": "e57d4ab5701a3701bc91e331f775f1d488f465f979065c45c48a69a99e5292a2",
+        "pictures.csv": "3749ae032b1b9447f844d9dd4d09387adb7a85c8232b256a9a7731106f6b3311"
+      }
+    },
+    "step48": {
+      "restored": {
+        "added_by_game": [],
+        "car_and_audio_verified": true,
+        "installed_track_bytes_verified": true,
+        "profile_restored": true,
+        "rig_removed": true
+      },
+      "session": "timeout",
+      "csp": "v0.2.11 b3465",
+      "track": "fsae_michigan18",
+      "r20_psi": 12,
+      "assists": {
+        "ABS": "0",
+        "AUTO_BLIP": "0",
+        "AUTO_CLUTCH": "0",
+        "AUTO_SHIFTER": "0",
+        "DAMAGE": "0",
+        "FUEL_RATE": "0",
+        "IDEAL_LINE": "0",
+        "SLIPSTREAM": "0",
+        "STABILITY_CONTROL": "0",
+        "TRACTION_CONTROL": "0",
+        "TYRE_BLANKETS": "0",
+        "TYRE_WEAR": "0",
+        "VISUALDAMAGE": "0"
+      },
+      "car": "lhre_benjamin27_r20",
+      "controls": 1141,
+      "ticks": 478,
+      "all_saved_ticks_contiguous": true,
+      "first_saved_picture_id": 1,
+      "max_wheels_out": 0,
+      "max_collision": 0.0,
+      "max_sample_gap_ms": 6.2471,
+      "clock_drift_ms": 0.001,
+      "hashes": {
+        "options.json": "ce5e1ec190794daa5eeb7d9a200caa89ba09b33bbc411a3b4c0fbc60b8e4013f",
+        "drive.csv": "c57305b2c8cd93471bb932cd16ce0d03ef4520642d8bb500338fe79162f5d178",
+        "audio.csv": "8d432d3148c9affa096982c93dabc7a90a72363b3f6fc8a25ea7d706591ffcd9",
+        "pictures.csv": "266be877137bc0a2eec08c8e88894466169029c37b559796963b1f96e041e82c"
+      }
+    },
+    "highSky01": {
+      "restored": {
+        "added_by_game": [],
+        "car_and_audio_verified": true,
+        "installed_track_bytes_verified": true,
+        "profile_restored": true,
+        "rig_removed": true
+      },
+      "session": "timeout",
+      "csp": "v0.2.11 b3465",
+      "track": "fsae_michigan18",
+      "r20_psi": 12,
+      "assists": {
+        "ABS": "0",
+        "AUTO_BLIP": "0",
+        "AUTO_CLUTCH": "0",
+        "AUTO_SHIFTER": "0",
+        "DAMAGE": "0",
+        "FUEL_RATE": "0",
+        "IDEAL_LINE": "0",
+        "SLIPSTREAM": "0",
+        "STABILITY_CONTROL": "0",
+        "TRACTION_CONTROL": "0",
+        "TYRE_BLANKETS": "0",
+        "TYRE_WEAR": "0",
+        "VISUALDAMAGE": "0"
+      },
+      "car": "lhre_benjamin27_r20",
+      "controls": 1140,
+      "ticks": 478,
+      "all_saved_ticks_contiguous": true,
+      "first_saved_picture_id": 1,
+      "max_wheels_out": 0,
+      "max_collision": 0.0,
+      "max_sample_gap_ms": 15.0752,
+      "clock_drift_ms": 0.001,
+      "hashes": {
+        "options.json": "eea668deef97533a32b9c78e83f883be2e86cbbda269197cccaca5c684d429d5",
+        "drive.csv": "a02d2f6c4a0ff9c6d04bd135d996a459fe08c80b9bb6b47a4942d554ee376ec7",
+        "audio.csv": "828656c02b96c328405cadc3ced871c3a2db0e8565470f80705a0d84bf5eb1fd",
+        "pictures.csv": "3a84b6a495443a7667810c7a03f4f82fff20cce7b92b91dc57ce1ca0adf8f609"
+      }
+    }
+  },
+  "alignment": {
+    "cockpit": {
+      "p95_position_m": 0.0,
+      "max_position_m": 0.0,
+      "speed_max_kmh": 0.0,
+      "yaw_rate_max_dps": 0.0,
+      "steering_max_deg": 0.0,
+      "time_gap_s": 0.0
+    },
+    "chase": {
+      "p95_position_m": 0.0268,
+      "max_position_m": 0.0354,
+      "speed_max_kmh": 0.1378,
+      "yaw_rate_max_dps": 1.0853,
+      "steering_max_deg": 1.5917,
+      "time_gap_s": -0.0009
+    },
+    "exterior": {
+      "p95_position_m": 0.0182,
+      "max_position_m": 0.0314,
+      "speed_max_kmh": 0.0898,
+      "yaw_rate_max_dps": 1.0062,
+      "steering_max_deg": 1.4678,
+      "time_gap_s": 0.0006
+    }
+  },
+  "media": {
+    "cockpit": {
+      "width": 2560,
+      "height": 1440,
+      "frames": 4766,
+      "rate": 60,
+      "duration_s": 79.4333,
+      "bytes": 251278103,
+      "sha256": "672a5f4bf7ade758ccf0ec710e1598ffbd11e985ae8afcbc5d99c5bc8c867c02",
+      "audio": {
+        "lufs": -16.2,
+        "peak": -3.7
+      },
+      "min_mean_luma": 140.1349,
+      "max_mean_luma": 151.6915,
+      "av_delta_ms": 0.3333,
+      "max_static_frames_real_time_after_2s": 0
+    },
+    "chase": {
+      "width": 2560,
+      "height": 1440,
+      "frames": 4766,
+      "rate": 60,
+      "duration_s": 79.4333,
+      "bytes": 251061602,
+      "sha256": "2b8cdd884b4ec24e81fca4157a676684361f08778ee5e7fb7cdd36b60a58da6e",
+      "audio": {
+        "lufs": -16.3,
+        "peak": -3.3
+      },
+      "min_mean_luma": 152.586,
+      "max_mean_luma": 163.906,
+      "av_delta_ms": 0.3333,
+      "max_static_frames_real_time_after_2s": 0
+    },
+    "exterior": {
+      "width": 2560,
+      "height": 1440,
+      "frames": 4766,
+      "rate": 60,
+      "duration_s": 79.4333,
+      "bytes": 249719427,
+      "sha256": "1ef49f948cef67d43a8d70451e9cb69192bf97bba527e6aef2efc186f5ff3f39",
+      "audio": {
+        "lufs": -16.2,
+        "peak": -3.1
+      },
+      "min_mean_luma": 139.5709,
+      "max_mean_luma": 199.2056,
+      "av_delta_ms": 0.3333,
+      "max_static_frames_real_time_after_2s": 0
+    },
+    "both": {
+      "width": 1920,
+      "height": 1080,
+      "frames": 4766,
+      "rate": 60,
+      "duration_s": 79.4333,
+      "bytes": 162980833,
+      "sha256": "b27be6b06646bd6b9039d4e8d5468bff38e83f71a1a041af3f9051af94d8cf6c",
+      "audio": {
+        "lufs": -16.2,
+        "peak": -3.7
+      },
+      "min_mean_luma": 127.6287,
+      "max_mean_luma": 135.2297,
+      "av_delta_ms": 0.3333,
+      "max_static_frames_real_time_after_2s": 0
+    },
+    "exit": {
+      "width": 1920,
+      "height": 1080,
+      "frames": 1527,
+      "rate": 60,
+      "duration_s": 25.45,
+      "bytes": 35172874,
+      "sha256": "a53eb26d34b3b4e901c3ffa0c01ea90f908b8d7a314b110fedf751405befbfce",
+      "audio": {
+        "lufs": -16.7,
+        "peak": -5.8
+      },
+      "min_mean_luma": 93.9548,
+      "max_mean_luma": 125.29,
+      "av_delta_ms": 0.0,
+      "max_static_frames_real_time_after_2s": 0
+    },
+    "sweep": {
+      "width": 1920,
+      "height": 1080,
+      "frames": 1108,
+      "rate": 60,
+      "duration_s": 18.4667,
+      "bytes": 17827463,
+      "sha256": "9d37e71d75a832f03795bd8a5e6f13583d8b5fed4377ad6328aff9017b9737e0",
+      "audio": {
+        "lufs": -16.8,
+        "peak": -7.1
+      },
+      "min_mean_luma": 98.1268,
+      "max_mean_luma": 99.1276,
+      "av_delta_ms": 0.6667,
+      "max_static_frames_real_time_after_2s": 0
+    },
+    "limit": {
+      "width": 1920,
+      "height": 1080,
+      "frames": 2360,
+      "rate": 60,
+      "duration_s": 39.3333,
+      "bytes": 70970553,
+      "sha256": "879a97441b6a0c80ef20d36e3d20188af01eadf97ff038904bcfcc148124acab",
+      "audio": {
+        "lufs": -16.1,
+        "peak": -3.7
+      },
+      "min_mean_luma": 106.1835,
+      "max_mean_luma": 120.3088,
+      "av_delta_ms": 0.3333,
+      "max_static_frames_real_time_after_2s": 0
+    },
+    "lap-preview": {
+      "width": 1280,
+      "height": 720,
+      "frames": 2383,
+      "rate": 30,
+      "duration_s": 79.4333,
+      "bytes": 33758511,
+      "sha256": "b49517ec53df30fbbb0c664a974dc0a5ee60f9d76ce2ddf46d97f05b2e04b104",
+      "audio": {
+        "lufs": -16.2,
+        "peak": -3.7
+      },
+      "min_mean_luma": 127.7848,
+      "max_mean_luma": 135.1991,
+      "av_delta_ms": 0.3333,
+      "max_static_frames_real_time_after_2s": 0
+    },
+    "exit-preview": {
+      "width": 1280,
+      "height": 720,
+      "frames": 764,
+      "rate": 30,
+      "duration_s": 25.4667,
+      "bytes": 12900673,
+      "sha256": "8354b2a98828a71df5765cc488d3a7c26df0798e1a2eb917c48eff3faab0d95e",
+      "audio": {
+        "lufs": -16.7,
+        "peak": -5.8
+      },
+      "min_mean_luma": 94.0499,
+      "max_mean_luma": 125.2796,
+      "av_delta_ms": 16.6667,
+      "max_static_frames_real_time_after_2s": 0
+    },
+    "limit-preview": {
+      "width": 1280,
+      "height": 720,
+      "frames": 1180,
+      "rate": 30,
+      "duration_s": 39.3333,
+      "bytes": 19725668,
+      "sha256": "f128421274c5357dc338d06eb668735c33991f132cfbe251f28c1b6031e569e1",
+      "audio": {
+        "lufs": -16.1,
+        "peak": -3.7
+      },
+      "min_mean_luma": 106.1024,
+      "max_mean_luma": 120.344,
+      "av_delta_ms": 0.3333,
+      "max_static_frames_real_time_after_2s": 0
+    }
+  },
+  "jpg": {
+    "Benjamin-after-lift.jpg": {
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "ea65458847cc9301f06ffb1b6bc0e90438eef3df6fc78c4727848dde1287c20f"
+    },
+    "Benjamin-apex.jpg": {
+      "size": [
+        2560,
+        1440
+      ],
+      "sha256": "1fa2dc1744b275a3cd3eb7f44c045d0979fe1976f2417f2f633759829dee631c"
+    },
+    "Benjamin-break.jpg": {
+      "size": [
+        2560,
+        1440
+      ],
+      "sha256": "b091ed29c93dfcb344fc84ee270e139cc7f908a80776df916c5b705c0e3faf5e"
+    },
+    "Benjamin-chase.jpg": {
+      "size": [
+        2560,
+        1440
+      ],
+      "sha256": "719dc76976385475db4cc408292eee22ab4b55c304cc700dd634e1aed3ee68b9"
+    },
+    "Benjamin-cockpit.jpg": {
+      "size": [
+        2560,
+        1440
+      ],
+      "sha256": "860826553a92ada1ed6121d74d08062a53a948b6cbff9879f82d91694ac63b0c"
+    },
+    "Benjamin-comparison.jpg": {
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "0030d12a245238d4d29765af4fa05c51a879083a7cbd96143d196f47071a5edd"
+    },
+    "Benjamin-front.jpg": {
+      "size": [
+        2560,
+        1440
+      ],
+      "sha256": "75047c71c7ee0955e2875f271622298552d5dd375d54d0645c5c9f637de3d95b"
+    },
+    "Benjamin-limit.jpg": {
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "9cedcb4af96bab16f4f8a6dea5d81f25b5b3c975c76bf1c8ea145dffaeef1e35"
+    },
+    "Benjamin-measured.jpg": {
+      "size": [
+        2560,
+        1440
+      ],
+      "sha256": "364bdf4d48c65899ceb2b0b488901be4ed7a1fd6b7a1d1d637f4001f76043ab2"
+    },
+    "Benjamin-overhead.jpg": {
+      "size": [
+        2560,
+        1440
+      ],
+      "sha256": "62a15d8048970735c7a4a5c48860507d1aa2c49a1ff526f6fc322105efda7e4e"
+    },
+    "Benjamin-pickup.jpg": {
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "38176af37c63b592714342b9e910812e7567120f6162cc9d998764dc82b875a0"
+    },
+    "Benjamin-rear.jpg": {
+      "size": [
+        2560,
+        1440
+      ],
+      "sha256": "f190663a9f0f906278ac75514bc934c459122bd64f136742cdca0234d56ae84a"
+    },
+    "Benjamin-rotation.jpg": {
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "86159fcc7c40ead63797690ab9aa848081ab06b4e850fd82b6bd847a90f91fd4"
+    },
+    "Benjamin-slide.jpg": {
+      "size": [
+        2560,
+        1440
+      ],
+      "sha256": "80d12439e30127d3322884e7fc64faf91737214055b00b6a0b22a12252dd57ce"
+    },
+    "Benjamin-spin.jpg": {
+      "size": [
+        2560,
+        1440
+      ],
+      "sha256": "93226a89ad2ecbcf40adb5cdc8f637300bfe5cf02b19467481a522d68cb3dfdc"
+    }
+  }
+}
