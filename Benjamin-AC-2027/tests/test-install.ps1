@@ -58,7 +58,18 @@ try {
     # Only PE version resources are read. This fixture is never loaded as a DLL.
     $mock = '[assembly: System.Reflection.AssemblyProduct("AC Custom Shaders Patch")]' +
         '[assembly: System.Reflection.AssemblyFileVersion("0.2.11.0")] public class BenjaminCspFixture {}'
-    Add-Type -TypeDefinition $mock -OutputAssembly (Join-Path $game 'dwrite.dll') -OutputType Library
+    # Windows PowerShell emits native version resources. Add-Type on Core can omit them.
+    # Both test hosts still run the installer under their own engine.
+    $fixtureScript = Join-Path $temp 'fixture.ps1'
+    @(
+        'param([string]$Game)'
+        ('$source = ''' + $mock + '''')
+        'Add-Type -TypeDefinition $source -OutputAssembly (Join-Path $Game "dwrite.dll") -OutputType Library'
+    ) | Set-Content -LiteralPath $fixtureScript -Encoding ASCII
+    & powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File $fixtureScript -Game $game
+    Assert-True ($LASTEXITCODE -eq 0) 'Could not create test version resources.'
+    $product = (Get-Item -LiteralPath (Join-Path $game 'dwrite.dll')).VersionInfo.ProductName
+    Assert-True ($product -eq 'AC Custom Shaders Patch') 'CSP fixture has no version resources.'
     Invoke-TestInstall @{CheckOnly=$true} | Out-Null
     Invoke-TestInstall @{VerifyOnly=$true} 'Installed files differ'
     Assert-True (!(Test-Path -LiteralPath (Join-Path $game '.lhre-benjamin27'))) 'Preflight wrote to game.'
