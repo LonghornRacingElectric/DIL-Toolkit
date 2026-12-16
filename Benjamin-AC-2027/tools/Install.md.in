@@ -67,7 +67,7 @@ Invoke-BenjaminInstall
 Invoke-BenjaminInstall -VerifyOnly
 ```
 
-If this PC has v1.0.1, v1.0.0 or another known previous 2027 install, use `Invoke-BenjaminInstall -BackupAndReplace` in place of the first command, then run `Invoke-BenjaminInstall -VerifyOnly`. Review unexpected custom skins or data with the owner. The upgrade saves the complete previous folders, including extra files. It replaces each folder as a unit. It never merges old physics or rewrites the controls profile.
+If this PC has v1.0.2, v1.0.1, v1.0.0 or another known previous 2027 install, use `Invoke-BenjaminInstall -BackupAndReplace` in place of the first command, then run `Invoke-BenjaminInstall -VerifyOnly`. Review unexpected custom skins or data with the owner. The upgrade saves the complete previous folders, including extra files. It replaces each folder as a unit. It never merges old physics or rewrites the controls profile.
 
 Expect **@COUNT@ verified files** across four folders. Record the printed backup path.
 
@@ -80,14 +80,30 @@ Expect **@COUNT@ verified files** across four folders. Record the printed backup
 
 ## 4. Test the two entries
 
-1. Reopen Content Manager. In **Drive → Practice** search for **2027** under LHRe. Use the No. 27 carbon and burnt-orange skin. Select **LHRe | 2027 Dynamics Pad**, dry weather and no opponents. Start with the car marked **Correlation ON**.
-2. Select the cockpit view with the steering wheel visible. In **Setup → DRIVER**, use **Pedals 0** and **Mirror right R20 0** for both cars. Load defaults separately for each car. The car selection fixes correlation. The dashboard reads **CORR ON** or **CORR OFF** from the live physics. A persistent **CHECK CSP** or blank dash needs investigation.
-3. Both cars take live steering, brake and accelerator inputs. From neutral, shift up once into **D**. There is one forward gear. With the rig operator ready, check a small steering input, gentle acceleration and braking. The test driver from the videos is absent. Do not move an unattended wheel or change the rig's force-feedback settings. **Pedals 1** reduces accelerator and brake authority for practice. It needs more stopping distance and displays **PRAC ON** or **PRAC OFF**.
+1. Reopen Content Manager. In **Drive → Practice** search for **2027** under LHRe. Use the No. 27 carbon and burnt-orange skin. Select **LHRe | 2027 Dynamics Pad**, dry weather and no opponents. Start with **Correlation OFF** for the native AC chassis response.
+2. Select the cockpit view with the steering wheel visible. In **Setup → DRIVER**, use **Pedals 0** and **Mirror right R20 1** for both cars. These are the defaults. The dash shows **PAIR**. An older saved setup can override them. If needed, load defaults separately on each car. Preserve any personal setups when you do this. The car selection fixes correlation. The dashboard reads **CORR ON** or **CORR OFF** from the live physics. A persistent **CHECK CSP** or blank dash needs investigation.
+3. Both cars take live steering, brake and accelerator inputs. From neutral, shift up once into **D**. There is one forward gear. With the rig operator ready, check a small steering input, gentle acceleration and braking. The test driver from the videos is absent. Do not move an unattended wheel or change the rig's force-feedback settings. **Pedals 0** gives progressive throttle and 45% of the old peak braking torque. **Pedals 1** retains the practice ramp, 65% throttle cap and practice brakes. **Pedals 2** gives linear throttle and the same brakes as 0. The dash shows **PRAC** for 1 and **LIN** for 2. All modes taper drive torque near 75 mph (121 km/h).
 4. Check the dash and motor sound. Keep **Car Components** and **Engine** audible. Enable **2027 Audio** if the launcher has disabled it. Restart the session after changes to the saved audio levels. There is no native engine bank. The app uses seven Orion samples and only runs for these two cars.
-5. Exit practice, select the other car and repeat. For comparisons, use 100% grip, 20 °C air and road, zero wind and identical assists. Turn off ABS, traction control, stability control, tire wear, fuel use and damage. Keep the same hardware profile. These are dry 12 psi R20 models with zero aero.
+5. Exit practice, select the other car and repeat. For comparisons, use 100% grip, 20 °C air and road, zero wind and identical assists. Turn off ABS, traction control, stability control, tire wear, fuel use and damage. Keep the same hardware profile. Both cars use dry 12 psi R20 tires, rolling resistance and wingless body drag with zero downforce. The mesh still shows wings.
 6. Check `Documents\Assetto Corsa\logs\custom_shaders_patch.log` after each session. Look for `Benjamin27 physics` with the selected ID and mode, `R20 Hybrid 12 psi` and seven `Benjamin27 Orion sample` lines with `valid=true`. Above 1,200 rpm the app reports the sample count running. Inspect Lua errors. Run `Invoke-BenjaminInstall -VerifyOnly` again after closing AC. Report file verification separately from driving, wheel and VR checks.
 
-## 5. If the car revs in D or OFF crashes
+## 5. Check the wheel
+
+The car sends the front R20 aligning moments through AC's steering system. It keeps your wheel profile, global gain, effects, filtering and per-car gains. The installer does not change any of them. Use your rig's normal low-force commissioning procedure. Check the direction at low speed with the operator at the rig. Stop if the wheel pulls away from center or oscillates. A parked car produces little steering effort. Test a gentle turn while moving.
+
+The following optional script only reads the saved controls, car gains and latest session log. It does not send force commands. Use it from the extracted package after driving one of these cars.
+
+~~~powershell
+$check = Join-Path $PWD.Path 'Check-2027Wheel.ps1'
+if ((Get-FileHash -LiteralPath $check -Algorithm SHA256).Hash -ne '@WHEEL@') {
+    throw 'Wheel check digest mismatch.'
+}
+powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File $check
+~~~
+
+If feedback is missing, compare with a standard AC car on the same wheel profile. Check that the selected steering device is the wheelbase. Check the saved gain for each car. A zero gain mutes the signal. A successful DirectInput effect in the log does not establish that the wheel moved. Keep gain changes under the rig operator's control.
+
+## 6. If the car revs in D or OFF crashes
 
 1. Check the brake input in Content Manager with both feet off the pedals. It must read zero. Check each axis separately. If the brake reads full at rest and zero when pressed, correct its inversion. Save the original profile first. Never disable the brake.
 2. In solo practice, select D and apply 25% throttle. The orange bar shows brake input. Below 3 km/h, **BRAKE** shows overlap above 5% on both pedals. The CSP log records sustained overlap as `2027 pedal overlap`. Check the brake axis again if this appears with your foot off the brake. If the brake reads zero, record the dash, track, assists and CSP build.

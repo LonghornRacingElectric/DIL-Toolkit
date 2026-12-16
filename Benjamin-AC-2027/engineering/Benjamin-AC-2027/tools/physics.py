@@ -29,7 +29,7 @@ def car():
     write(
         "car",
         HEADER=dict(VERSION="extended-2"),
-        INFO=dict(SCREEN_NAME="LHRe Benjamin 2027 R20", SHORT_NAME="B27"),
+        INFO=dict(SCREEN_NAME="LHRe 2027 R20", SHORT_NAME="2027"),
         BASIC=dict(
             GRAPHICS_OFFSET=[0, -H, 0],
             GRAPHICS_PITCH_ROTATION=0,
@@ -37,12 +37,12 @@ def car():
             INERTIA=dims,
         ),
         GRAPHICS=dict(
-            DRIVEREYES=[0, 0.765, -0.235],
+            DRIVEREYES=[0, 0.805, 0.028104736],
             ONBOARD_EXPOSURE=28,
             OUTBOARD_EXPOSURE=31,
             ON_BOARD_PITCH_ANGLE=-6,
             BUMPER_CAMERA_POS=[0, 0.34, 1.25],
-            BONNET_CAMERA_POS=[0, 0.764, 0.225],
+            BONNET_CAMERA_POS=[0, 0.745, 0.65],
             MIRROR_POSITION=[0, 1, 0],
             VIRTUAL_MIRROR_ENABLED=1,
             SHAKE_MUL=0.45,
@@ -285,6 +285,7 @@ def motor():
         ),
     )
     table(D / "zero.lut", [(-180, 0), (0, 0), (180, 0)])
+    table(D / "body_cd.lut", [(-180, 1), (0, 1), (180, 1)])
     write(
         "aero",
         HEADER=dict(VERSION=3),
@@ -296,9 +297,9 @@ def motor():
             LUT_AOA_CL="zero.lut",
             LUT_GH_CL="",
             CL_GAIN=0,
-            LUT_AOA_CD="zero.lut",
+            LUT_AOA_CD="body_cd.lut",
             LUT_GH_CD="",
-            CD_GAIN=0,
+            CD_GAIN=cf["body_cda_m2"],
             ANGLE=0,
             ZONE_FRONT_CL=0,
             ZONE_FRONT_CD=0,

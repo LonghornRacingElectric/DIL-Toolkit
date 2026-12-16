@@ -22,16 +22,20 @@ def make():
         k: CFG[k]
         for k in (
             "drag_comp",
+            "crr",
             "slow_speed",
             "spins",
             "motor_J",
             "gear_J",
             "brake_max",
+            "practice_brake_max",
+            "speed_limit_mps",
+            "speed_taper_Nm_per_mps",
+            "progressive_linear_share",
             "substeps",
             "skid_fade",
             "lead_s",
             "lead_tau",
-            "yaw_fraction",
         )
     }
     fields["beta"] = V["brakes"]["front_bias"]
@@ -42,17 +46,8 @@ def make():
     fields["power"] = V["limits"]["peak_power_w"]
     J = np.array(V["reduced_I"])
     fields["products"] = [float(J[0, 1]), float(J[0, 2]), float(J[1, 2])]
-    fields["yaw_hubs"] = sum(
-        2 * V[a]["unsprung"]["mass_kg"] * ((V[a]["track"] / 2) ** 2 + (V["cg"][0] + offset) ** 2)
-        for a, offset in [("front", 0), ("rear", V["wb"])]
-    )
-    fields["wheelbase"] = V["wb"]
-    fields["mass"] = V["mass"]
-    fields["sprung"] = V["sprung"]
-    fields["cg_shift"] = V["cg"][0] - V["sprung_cg"][0]
-    fields["cg_z"] = V["cg"][2] - V["sprung_cg"][2]
     parts = [
-        "-- Generated for Benjamin. Source and audit in Benjamin-AC-2027.",
+        "-- Generated for 2027. Source and audit in Benjamin-AC-2027.",
         "local config=" + lua(fields),
         "local road=" + lua(P),
         "local r20=(function()\n" + (SRC / "r20.lua").read_text() + "\nend)()(road)",

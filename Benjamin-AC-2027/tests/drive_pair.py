@@ -74,7 +74,7 @@ def run(s, folder, manifest, mode, swapped=False, overlap=False):
             require(time.monotonic() < limit and s.read()["pid"] in s.sessions(), "Startup failed")
             time.sleep(.08)
         require(p[63] == 27 and p[52] == int(mode == "ON"), "Incorrect mode or missing physics")
-        require(p[50] == 0 and p[62] == 0, "Check saved pedal and mounting settings")
+        require(p[50] == 0 and p[62] == 1, "Check saved pedal and mounting settings")
         p[11] = 0
         p[10] = 3
         time.sleep(.65)
@@ -100,9 +100,9 @@ def run(s, folder, manifest, mode, swapped=False, overlap=False):
                 p[32] = 1.0 if t < 2.7 else max(0, min(.22, (t-3.2) * .57))
                 p[31] = 1.0 if t < 1.25 else 0
             else:
-                p[31] = max(0, min(.47, t * .65, (2.35-t) * 1.2))
+                p[31] = max(0, min(.6, t * .82, (2.45-t) * 1.2))
                 p[33] = .16 * math.sin(math.pi * (t-1.15)) if 1.15 < t < 3.15 else 0
-                p[32] = max(0, min(.22, (t-3.2) * .57))
+                p[32] = max(0, min(.40, (t-3.2) * .75))
             if not samples or p[5] != samples[-1][0]:
                 samples.append(p[[5, 40, 41, 42, 43, 44, 45, 49, 50, 51, 52, 62, 63, 38, 39]].astype(float))
             if (t > 4 and p[40] < .3) or t > 8:
@@ -142,7 +142,7 @@ def run(s, folder, manifest, mode, swapped=False, overlap=False):
     require("R20 Hybrid 12 psi" in log and "Benjamin27 Orion running 7" in log, "R20/audio not loaded")
     require(f"Benjamin27 physics {car_id} correlation {mode}" in log, "Wrong live mode")
     require(np.all(data[:, 10] == int(mode == "ON")) and np.all(data[:, 12] == 27), "Mode changed")
-    require(np.all(data[:, 8] == 0) and np.all(data[:, 11] == 0), "Unexpected driver options")
+    require(np.all(data[:, 8] == 0) and np.all(data[:, 11] == 1), "Unexpected driver options")
     if overlap:
         require("2027 pedal overlap" in log and np.any((data[:, 4] > .95) & (data[:, 5] > .95)),
                 "Missing pedal overlap warning")
@@ -154,7 +154,7 @@ def run(s, folder, manifest, mode, swapped=False, overlap=False):
         require("2027 pedal overlap" not in log, "False overlap warning")
         require(data[:, 1].max() > 30 and data[:, 4].max() > .45 and data[:, 5].max() > .2 and
                 abs(data[:, 6]).max() > 10 and data[-1, 1] < .4, "Driver test failed")
-        require(bool(data[:, 13].max() > 0) == (mode == "ON") and bool(data[:, 14].max() > 0) == (mode == "ON"),
+        require(np.all(data[:, 13] == 0) and bool(data[:, 14].max() > 0) == (mode == "ON"),
                 "Correction signals disagree with requested mode")
     require(not s.APP.exists(), "Temporary rig remains installed")
     result = dict(car=car_id, mode=mode, tire="R20 Hybrid 12 psi", audio_samples=7,
@@ -186,7 +186,7 @@ def main():
     sys.path.insert(0, str(args.source / "checks"))
     import session as s
     manifest = json.loads(args.manifest.read_text())["files"]
-    require(len(manifest) == 119 and not s.SESSION.exists(), "Check the release manifest and scratch directory")
+    require(len(manifest) == 121 and not s.SESSION.exists(), "Check the release manifest and scratch directory")
     if args.swapped:
         for suffix in ("data/script.lua", "data/car.ini", "ui/ui_car.json"):
             a, b = ["content/cars/lhre_benjamin27_r20" + slot + "/" + suffix for slot in ("", "_off")]

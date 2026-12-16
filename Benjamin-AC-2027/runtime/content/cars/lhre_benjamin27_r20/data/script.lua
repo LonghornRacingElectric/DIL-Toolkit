@@ -1,16 +1,20 @@
--- Generated for Benjamin. Source and audit in Benjamin-AC-2027.
+-- Generated for 2027. Source and audit in Benjamin-AC-2027.
 local config={
   drag_comp=0.00997327,
+  crr=0.0245,
   slow_speed=1,
   spins={0.02,0.04},
   motor_J=0.02521,
   gear_J=0.04,
-  brake_max=750,
+  brake_max=337.5,
+  practice_brake_max=255,
+  speed_limit_mps=33.528,
+  speed_taper_Nm_per_mps=275,
+  progressive_linear_share=0.3,
   substeps=24,
   skid_fade=1,
   lead_s=0.0095,
   lead_tau=0.012,
-  yaw_fraction=0.6,
   beta=0.84,
   drive={
   diffInputRotorJ=0.04,
@@ -62,13 +66,7 @@ local config={
   torque_time_s=0.002
 },
   power=80000.0,
-  products={0.29277861789244763,-5.299025818733165,-0.04888080416570703},
-  yaw_hubs=30.579627807063467,
-  wheelbase=1.5493999999999999,
-  mass=257.64046616000013,
-  sprung=226.79618500000004,
-  cg_shift=0.008428736000000159,
-  cg_z=-0.011913599999999969
+  products={0.29277861789244763,-5.299025818733165,-0.04888080416570703}
 }
 local road={
   ALPMAX=0.2138028333693,
@@ -324,9 +322,30 @@ local g=d.finalDriveRatio
 local Jdrive=(config.motor_J+config.gear_J)*g*g
 local total=Jdrive+2*Jr
 local torqueVector=vec3(0,0,0)
+local couplePoint,coupleForce=vec3(),vec3()
+-- ac.addTorque changes hub dynamics but does not report that moment to the rack.
+-- Two equal, opposite forces at +/- arm produce only the missing aligning
+-- moment. Report it through AC's steering path, without an engine reaction.
+local function frontMoment(i,w,n,m)
+  local a=w.side
+  local x,y,z=n.y*a.z-n.z*a.y,n.z*a.x-n.x*a.z,n.x*a.y-n.y*a.x
+  local l=x*x+y*y+z*z
+  if l<.001 then return end
+  local arm=.18
+  local k=arm/sqrt(l)
+  x,y,z=x*k,y*k,z*k
+  local s=m/(2*arm*arm)
+  local cp,cf,c=couplePoint,coupleForce,w.position
+  cf.x,cf.y,cf.z=(n.y*z-n.z*y)*s,(n.z*x-n.x*z)*s,(n.x*y-n.y*x)*s
+  cp.x,cp.y,cp.z=c.x+x,c.y+y,c.z+z
+  ac.addHubForce2(i,cp,cf,false,1)
+  cp.x,cp.y,cp.z=c.x-x,c.y-y,c.z-z
+  cf.x,cf.y,cf.z=-cf.x,-cf.y,-cf.z
+  ac.addHubForce2(i,cp,cf,false,1)
+end
 local wheels={}
 for i=0,3 do wheels[i]={u=0,v=0,right=(i%2==1)} end
-local paired=false
+local paired=true
 local function clip(x,lim) return min(lim,max(-lim,x)) end
 local function sign(v) return v>0 and 1 or v<0 and -1 or 0 end
 local function prepare(i,dt,h)
@@ -337,6 +356,10 @@ local function prepare(i,dt,h)
   e.fx=0; e.fy=0; e.mz=0; e.k=0; e.alpha=0; e.blend=0
   e.rl=R-min(.025,f/road.VERTICAL_STIFFNESS)
   e.r=R
+  -- Effective rolling loss in N, then N m at each solver's spin radius.
+  -- Fade below 0.35 m/s of tread speed. No standstill or airborne preload.
+  e.rrN=f>=.1 and config.crr*f*min(1,abs(e.w)*e.r/.35) or 0
+  e.rr=e.rrN*(i<2 and e.rl or e.r)
   if f<.1 or dt<=0 then
     e.u=0; e.v=0; e.load=0
     return
@@ -403,7 +426,7 @@ local function brake(x,amount)
 end
 local function front(e,h,b)
   local fx=patch(e)
-  e.w=brake(e.w-h*fx*(b>0 and e.r or e.rl)/Jf,h*b/Jf)
+  e.w=brake(e.w-h*fx*(b>0 and e.r or e.rl)/Jf,h*(b+e.rr)/Jf)
 end
 local function lock(dw,t,h)
   local ramp=t*d.diff_driveSideTorqueSign>=0 and d.diff_lockFractionAccel or d.diff_lockFractionDecel
@@ -415,7 +438,10 @@ local function lock(dw,t,h)
 end
 local function rear(l,r,h,t,b)
   local fl=patch(l); local fr=patch(r)
-  local tl=-fl*l.r; local tr=-fr*r.r
+  -- The native rear axle tracks the target spin increments below. Charge
+  -- rolling loss here once, before the coupled inertia and differential.
+  local tl=-fl*l.r-l.rr*sign(l.w)
+  local tr=-fr*r.r-r.rr*sign(r.w)
   local mean=(t+tl+tr)/total
   local dw=l.w-r.w
   local ls=lock(dw,t-mean*Jdrive,h)
@@ -454,7 +480,7 @@ local mode=ac.getScriptSetupValue('B27_MATCH')
 local pair=ac.getScriptSetupValue('B27_PAIRING')
 local matching=true
 local actuator=0
-local practice=0
+local pedalMode=0
 local accelerator=0
 local function motor(dt)
   ac.setEngineStalling(false)
@@ -466,7 +492,11 @@ local function motor(dt)
   ac.setEngineRPM(max(1,rpm))
   ac.setExtraTorque(max(1,rpm)*config.drag_comp)
   local pedal=max(0,min(ph.gas,1))
-  if practice==1 then
+  if pedalMode==0 then
+    -- More travel for small exit requests. Full pedal still requests full torque.
+    local a=config.progressive_linear_share
+    pedal=pedal*(a+(1-a)*pedal)
+  elseif pedalMode==1 then
     pedal=min(.65*pedal,accelerator+1.55*dt)
   end
   accelerator=pedal
@@ -477,7 +507,10 @@ local function motor(dt)
   local req=min(config.vcu.tau_max*pedal*max(config.vcu.w_eps,om),config.power)
   local mech=max(0,min(m.P_mech_peak,req*m.eta_mot-freeLoss(rpm)))
   local t=min(m.T_peak,m.Kt_Nm_per_A*m.I_peak_2min,mech/sqrt(om*om+m.w_eps*m.w_eps))
-  local requested=t*gear
+  -- Limit propulsion by actual road speed, independently of wheel slip.
+  -- The 6500 rpm shaft guard remains. No velocity clamp, braking or regen.
+  local room=config.speed_limit_mps-ph.speedKmh/3.6
+  local requested=min(t,max(0,room*config.speed_taper_Nm_per_mps))*gear
   local tau=config.defaults.torque_time_s
   local delta=(requested-actuator)*(1-exp(-dt/tau))
   local delivered=requested-delta*tau/dt
@@ -487,61 +520,12 @@ local function motor(dt)
   ph.controllerInputs[17]=delivered
   return delivered*g
 end
-local origin=vec3(0,config.cg_z,config.cg_shift)
-local align=vec3(0,0,0)
-local function frameCorrection()
-  -- In BobSim's reduced equations the contact forces are resolved in the body
-  -- frame. AC resolves the same forces in a road frame. Match the tangential
-  -- difference at the CG, without changing either the tyre or motor curves.
-  local nx,ny,nz=0,0,0
-  local contacts=0
-  for i=0,3 do
-    local w=ph.wheels[i]
-    if w.load>5 then
-      local n=w.contactNormal
-      local load=min(w.load,1400)
-      nx=nx+n.x*load;ny=ny+n.y*load;nz=nz+n.z*load
-      contacts=contacts+1
-    end
-  end
-  local len=sqrt(nx*nx+ny*ny+nz*nz)
-  if len<100 or contacts<3 then return end
-  nx=nx/len;ny=ny/len;nz=nz/len
-  local u=ph.up
-  local c=nx*u.x+ny*u.y+nz*u.z
-  if c<.99 then return end
-  local fade=min(1,ph.speedKmh/6)*min(1,len/(.85*config.mass*9.80665))
-  local x,y,z=u.x-c*nx,u.y-c*ny,u.z-c*nz
-  local scale=config.mass*9.80665*fade*min(1,.04/max(1e-8,sqrt(x*x+y*y+z*z)))
-  align.x=scale*x;align.y=scale*y;align.z=scale*z
-  ac.addForce(origin,true,align,false)
-  -- Resolve the sprung share of the longitudinal reaction along the
-  -- contact normal, at each hub. Omit the lateral normal term because
-  -- it distorted the cornering response. No speed-squared forces.
-  ph.controllerInputs[29]=scale*sqrt(x*x+y*y+z*z)
-  local fraction=fade*config.sprung/config.mass
-  for i=0,3 do
-    local w=ph.wheels[i]
-    if w.load>5 then
-      local a=w.side
-      local d=a.x*nx+a.y*ny+a.z*nz
-      local inv=1/sqrt(max(.02,1-d*d))
-      local f=((a.y*nz-a.z*ny)*u.x+(a.z*nx-a.x*nz)*u.y+(a.x*ny-a.y*nx)*u.z)*inv
-      local reaction=fraction*clip(w.fx*f,45)
-      ph.controllerInputs[30]=ph.controllerInputs[30]+reaction
-      align.x=reaction*nx;align.y=reaction*ny;align.z=reaction*nz
-      ac.addForce(w.position,false,align,false)
-    end
-  end
-end
 -- AC's box supplies the three diagonal moments. Complete the sprung
 -- inertia tensor with the products from the same BobSim mass model.
 -- M_delta = -(delta_I * domega/dt + omega x delta_I * omega).
--- BobSim's reduced yaw equation excludes the planar hub terms. In the
--- correlation setting, cancel only the tested fraction of this difference.
+-- Keep the full hub yaw inertia and AC's own tire normal loads in both modes.
 -- Angular acceleration is the last 3 ms difference. Cap the result on impact.
 local xy,xz,yz=config.products[1],config.products[2],config.products[3]
-local jh=config.yaw_hubs*config.yaw_fraction
 local px,py,pz=nil,nil,nil
 local correction=vec3()
 local function tensor(dt)
@@ -550,10 +534,10 @@ local function tensor(dt)
   local ax,ay,az=(x-(px or x))/dt,(y-(py or y))/dt,(z-(pz or z))/dt
   px,py,pz=x,y,z
   if not matching or ph.areControlsLocked or ph.speedKmh<1 then return end
-  local hx,hy,hz=xy*y+xz*z,xy*x+yz*z,xz*x+yz*y-jh*z
+  local hx,hy,hz=xy*y+xz*z,xy*x+yz*z,xz*x+yz*y
   local tx=-(xy*ay+xz*az+y*hz-z*hy)
   local ty=-(xy*ax+yz*az+z*hx-x*hz)
-  local tz=-(xz*ax+yz*ay-jh*az+x*hy-y*hx)
+  local tz=-(xz*ax+yz*ay+x*hy-y*hx)
   local scale=min(1,120/max(1e-6,sqrt(tx*tx+ty*ty+tz*tz)))
   correction.x=ty*scale; correction.y=tz*scale; correction.z=tx*scale
   ph.controllerInputs[31]=scale*sqrt(tx*tx+ty*ty+tz*tz)
@@ -587,22 +571,30 @@ function script.update(dt)
   matching=not mode or mode()>=.5
   ph.controllerInputs[20]=matching and 1 or 0
   if not pair then pair=ac.getScriptSetupValue('B27_PAIRING') end
-  paired=pair and pair()>=.5 or false
+  paired=not pair or pair()>=.5
   ph.controllerInputs[21]=paired and 1 or 0
+  -- Preserve two retired telemetry slots as zero for older readers.
   ph.controllerInputs[29]=0;ph.controllerInputs[30]=0;ph.controllerInputs[31]=0
   steer(dt)
   tensor(dt)
-  if matching then frameCorrection() end
   local n=config.substeps
   local h=dt/n
   if not map then map=ac.getScriptSetupValue('B27_PEDAL_MODE') end
-  practice=map and map()>=.5 and 1 or 0
-  ph.controllerInputs[18]=practice
-  local b=max(0,min(1,ph.brake))*config.brake_max*(practice==1 and .34 or 1)
+  pedalMode=map and math.floor(map()+.5) or 0
+  ph.controllerInputs[18]=pedalMode
+  local maxBrake=pedalMode==1 and config.practice_brake_max or config.brake_max
+  local b=max(0,min(1,ph.brake))*maxBrake
   local bf=b*config.beta
   local br=b-bf
   for i=0,3 do prepare(i,dt,h) end
+  ph.controllerInputs[27]=wheels[0].rrN+wheels[1].rrN+wheels[2].rrN+wheels[3].rrN
+  ph.controllerInputs[28]=ph.wheels[0].mz+ph.wheels[1].mz
   local t=motor(dt)
+  -- AC can keep the car asleep with the native clutch disconnected. Wake
+  -- it only for a driver-requested launch in D or R. Keep brake authority.
+  if abs(t)>.1 and ph.speedKmh<5 and ph.gas>.001 and not ph.areControlsLocked then
+    ac.awakeCarPhysics()
+  end
   for j=1,n do
     front(wheels[0],h,bf);front(wheels[1],h,bf)
     rear(wheels[2],wheels[3],h,t,br)
@@ -612,14 +604,20 @@ function script.update(dt)
     w.finalForceMult.x=0;w.finalForceMult.y=0
     w.finalForceOffset.x=-e.fx/n;w.finalForceOffset.y=e.fy/n*e.blend
     local trim=bf>0 and e.fx/n*(e.r-e.rl)*sign(w.angularSpeed) or 0
-    ac.overrideBrakesTorque(i,i<2 and max(0,bf+trim) or 0,0)
+    -- The free front wheels need the same resisting moment in AC and the
+    -- substep predictor. Neither pedal position nor motor torque is edited.
+    ac.overrideBrakesTorque(i,i<2 and max(0,bf+trim+e.rr) or 0,0)
     local mz=e.mz/n*e.blend
     -- Native aligning torque remains active after the planar force override.
     -- Subtract its previous sample and apply R20 once at this hub.
     local nrm=w.contactNormal
     local moment=mz-w.mz
-    torqueVector.x=nrm.x*moment;torqueVector.y=nrm.y*moment;torqueVector.z=nrm.z*moment
-    ac.addTorque(torqueVector,false,i)
+    if i<2 then
+      frontMoment(i,w,nrm,moment)
+    else
+      torqueVector.x=nrm.x*moment;torqueVector.y=nrm.y*moment;torqueVector.z=nrm.z*moment
+      ac.addTorque(torqueVector,false,i)
+    end
     ph.controllerInputs[3*i]=e.alpha
     ph.controllerInputs[3*i+1]=e.k/n
     ph.controllerInputs[3*i+2]=mz

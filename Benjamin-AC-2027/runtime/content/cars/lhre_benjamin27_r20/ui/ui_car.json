@@ -3,8 +3,8 @@
   "brand": "LHRe",
   "class": "race",
   "country": "USA",
-  "description": "Longhorn Racing Electric \u2022 2027 BobSim Fv43 / Rv60 medium, no aero. Dry R20 hybrid, 12 psi. 80 kW electrical limit. Single speed, rear wheel drive. CSP 0.2.11 required. Select first gear to drive. The lightweight Orion shell and wings are visual only. 2027 Audio uses Orion onboard samples and follows motor speed and load. Install both the apps and content folders. Use for solo practice.",
-  "name": "2027 | R20 No Aero",
+  "description": "Longhorn Racing Electric \u2022 2027 BobSim Fv43 / Rv60 medium. Wingless body drag, zero downforce and load-dependent rolling resistance. R20 aligning moment feeds the steering rack. Mirrored right tires, progressive throttle and 45% brake torque by default. Drive limited to 75 mph. Dry R20 hybrid, 12 psi. 80 kW electrical limit. Single speed, rear wheel drive. CSP 0.2.11 required. Select first gear to drive. The lightweight Orion shell and wings are visual only. 2027 Audio uses Orion onboard samples and follows motor speed and load. Install both the apps and content folders. Use for solo practice.",
+  "name": "2027 | R20",
   "powerCurve": [
     [
       0,
@@ -288,7 +288,7 @@
     "bhp": "101 bhp",
     "pwratio": "2.55 kg/hp",
     "range": "",
-    "topspeed": "148 km/h",
+    "topspeed": "121 km/h",
     "torque": "219.6 Nm",
     "weight": "258 kg"
   },

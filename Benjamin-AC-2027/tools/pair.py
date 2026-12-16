@@ -1,4 +1,5 @@
 """Derive the two player cars from a single tested 2027 payload."""
+import configparser
 import json
 import re
 
@@ -29,7 +30,7 @@ def variant(files, enabled, version):
     lua = once(lua, "local matching=true", "local matching=" + str(enabled).lower())
     lua = once(lua, "  if not mode then mode=ac.getScriptSetupValue('B27_MATCH') end\n"
                     "  matching=not mode or mode()>=.5\n",
-               "  ph.controllerInputs[26]=27  -- Live Benjamin physics, used only for status.\n")
+               "  ph.controllerInputs[26]=27  -- Live 2027 physics, used only for status.\n")
     car["data/script.lua"] = lua.encode()
     setup = read("data/setup.ini")
     prefix, rest = setup.split("[CUSTOM_SCRIPT_ITEM_1]")
@@ -48,8 +49,8 @@ def variant(files, enabled, version):
     ui["version"] = version
     ui["description"] = (
         "BobSim correlation " + mode + ". " +
-        ("Steering lead, frame forces and inertia corrections active. " if enabled else
-         "Steering lead, frame forces and inertia corrections disabled. ") +
+        ("Steering lead and inertia cross terms active. " if enabled else
+         "Native rack timing and diagonal body inertia. ") +
         "Live driver controls. Both cars use the same custom R20, electric drive and "
         "limited-slip differential. " + ui["description"])
     ui["tags"] = list(dict.fromkeys([*ui.get("tags", []), "2027", label, "R20"]))
@@ -62,7 +63,8 @@ def variant(files, enabled, version):
     dash = before + """  local driverMode='CHECK CSP'
   if telemetry and telemetry.scriptControllerInputs[26]==27 then
     local mode=telemetry.scriptControllerInputs[20]>.5 and 'ON' or 'OFF'
-    driverMode=(telemetry.scriptControllerInputs[18]>.5 and 'PRAC ' or 'CORR ')..mode
+    local pedals=telemetry.scriptControllerInputs[18]
+    driverMode=(pedals==1 and 'PRAC ' or pedals==2 and 'LIN ' or 'CORR ')..mode
     -- Four slip lamps""" + after
     dash = once(dash, "    if telemetry.scriptControllerInputs[18]>.5 and telemetry.scriptControllerInputs[20]<.5 then\n"
                       "      driverMode='PRACT. RAW'\n    end\n", "")
@@ -130,8 +132,13 @@ def validate_pair(payload):
         for name in re.findall(r"(?m)^FILE=(.+)$", car["data/lods.ini"].decode()):
             if not payload[folder + name].startswith(b"sc6969"):
                 raise ValueError("Missing model " + name)
-        if car["data/setup.ini"].count(b"DEFAULT=0") != 2:
-            raise ValueError("Both cars require direct pedals and signed R20 defaults")
+        setup = configparser.ConfigParser(interpolation=None)
+        setup.read_string(car["data/setup.ini"].decode())
+        expected = [("B27_PEDAL_MODE", 0, 2), ("B27_PAIRING", 1, 1)]
+        for j, (key, default, maximum) in enumerate(expected):
+            section = setup[f"CUSTOM_SCRIPT_ITEM_{j}"]
+            if (section["ID"], section.getint("DEFAULT"), section.getint("MAX")) != (key, default, maximum):
+                raise ValueError("Both cars require progressive pedals and mirrored R20 defaults")
     for name in ("data/car.ini", "data/lods.ini"):
         if off[name].replace(OFF_ID.encode(), ON_ID.encode()).replace(b" OFF", b" ON") != on[name]:
             raise ValueError("Unintended chassis or LOD difference")

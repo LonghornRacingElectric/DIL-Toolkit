@@ -47,7 +47,7 @@ try {
     $manifest = Join-Path $dir 'manifest.json'
     $meta = Get-Content -LiteralPath $manifest -Raw | ConvertFrom-Json
     $count = @($meta.files.PSObject.Properties).Count
-    Assert-True ($count -eq 119) 'Unexpected payload size.'
+    Assert-True ($count -eq 121) 'Unexpected payload size.'
     Set-Fixture $unrelated 'preserve'
     Set-Fixture 'content\tracks\base\keep.txt' 'keep'
     Invoke-TestInstall @{} 'acs.exe'
@@ -84,7 +84,7 @@ try {
     Assert-True ((Invoke-TestInstall @{}) -match 'Already installed') 'Repeat install changed files.'
     Invoke-TestInstall @{VerifyOnly=$true} | Out-Null
     Test-Unrelated
-    Write-Output 'PASS prerequisites, dry run, clean install, 119 independent hashes, repeat and verify'
+    Write-Output 'PASS prerequisites, dry run, clean install, 121 independent hashes, repeat and verify'
     $standard = Get-Backup (Invoke-TestInstall @{SwapCarSlots=$true;BackupAndReplace=$true})
     Invoke-TestInstall @{SwapCarSlots=$true;VerifyOnly=$true} | Out-Null
     Invoke-TestInstall @{VerifyOnly=$true} 'Installed files differ'

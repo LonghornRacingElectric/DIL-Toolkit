@@ -53,12 +53,18 @@
   "combined_factor": 2,
   "pressure": 12,
   "motor_multiplier": 1,
-  "brake_max": 750,
-  "steer_ff": 3,
+  "brake_max": 337.5,
+  "practice_brake_max": 255,
+  "speed_limit_mps": 33.528,
+  "speed_taper_Nm_per_mps": 275,
+  "progressive_linear_share": 0.3,
+  "steer_ff": 6,
   "preload": 0,
   "drive_lock": 0,
   "coast_lock": 0,
   "rolling_drag": 0,
+  "crr": 0.0245,
+  "body_cda_m2": 0.60,
   "vertical_damping_multiplier": 1,
   "fz0": 667,
   "idle": 1,
@@ -67,5 +73,5 @@
   "skid_fade": 1,
   "lead_s": 0.0095,
   "lead_tau": 0.012,
-  "yaw_fraction": 0.6
+  "yaw_fraction": 0.0
 }

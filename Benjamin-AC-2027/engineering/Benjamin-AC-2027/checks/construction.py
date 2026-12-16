@@ -107,11 +107,12 @@ def main(tag):
         x = V["wb"] * (1 - front_factor - i)
         for sign in [1, -1]:
             points.append([x, sign * track / 2, h + float(c["BASEY"])])
-    assert (
-        float(read("aero")["WING_0"]["CL_GAIN"])
-        == float(read("aero")["WING_0"]["CD_GAIN"])
-        == 0
-    )
+    aero = read("aero")["WING_0"]
+    assert float(aero["CL_GAIN"]) == 0 and aero["LUT_AOA_CL"] == "zero.lut"
+    assert float(aero["CD_GAIN"]) == CFG["body_cda_m2"] and aero["LUT_AOA_CD"] == "body_cd.lut"
+    assert (CAR / "data/body_cd.lut").read_text().split() == ["-180|1", "0|1", "180|1"]
+    assert float(car["CONTROLS"]["FFMULT"]) == CFG["steer_ff"]
+    assert CFG["rolling_drag"] == 0 and 0 < CFG["crr"] < .1
     assert car["HEADER"]["VERSION"] == "extended-2"
     assert (CAR / "data/zero.lut").read_text().split() == ["-180|0", "0|0", "180|0"]
     C = np.vstack([[0, 0, h], points])
