@@ -1,12 +1,12 @@
-> **Historical engineering record.** These runs used the earlier selectable setup. For the current two-car installation, use the [versioned player guide](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Install-Benjamin-AC-2027-v1.0.0.md). In the old notation, 0/1/0 means ON and 0/0/0 means OFF. The [engineering ZIP](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip) retains the complete run folders.
+> **Historical engineering record.** These runs used the earlier selectable setup. For the current two-car installation, use the [versioned player guide](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.1/Install-Benjamin-AC-2027-v1.0.1.md). In the old notation, 0/1/0 means ON and 0/0/0 means OFF. The [engineering ZIP](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip) retains the complete run folders.
 
 # Reproduction and recovery
 
-Use a 64-bit Windows machine. Keep the contents of this folder together with the original [Benjamin DIL](../Benjamin-AC-2027/README.md). All commands below run from this folder in PowerShell. Keep Python assertions enabled.
+Use a 64-bit Windows machine. Keep the contents of this folder together with the original [2027 DIL](../Benjamin-AC-2027/README.md). All commands below run from this folder in PowerShell. Keep Python assertions enabled.
 
 ## Check the installed version
 
-Run `python install.py --check`. It compares the ZIP, extracted files and installed files with [the manifest (engineering ZIP)](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip). The expected state is `release`. The earlier 48-file Benjamin car without the audio app is `original`. The script rejects unknown files or edits. This includes extra skins or files an AC tool adds after a drive.
+Run `python install.py --check`. It compares the ZIP, extracted files and installed files with [the manifest (engineering ZIP)](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip). The expected state is `release`. The earlier 48-file 2027 car without the audio app is `original`. The script rejects unknown files or edits. This includes extra skins or files an AC tool adds after a drive.
 
 ### Recover the earlier car
 
@@ -23,9 +23,9 @@ Use a working AC install with CSP 0.2.11, extended physics and Lua apps availabl
 
 | Folder in the archive | Purpose |
 |---|---|
-| `content/cars/lhre_benjamin27_r20` | Benjamin car, display, seven sound samples and geometry |
+| `content/cars/lhre_benjamin27_r20` | 2027 car, display, seven sound samples and geometry |
 | `content/tracks/lhre_benjamin27_lab` | Original LHRe dynamics pad |
-| `apps/lua/Benjamin27Audio` | Player sound app, restricted to Benjamin’s car ID |
+| `apps/lua/Benjamin27Audio` | Player sound app, restricted to 2027’s car ID |
 
 Check the archive digest in [SHA256SUMS.txt (engineering ZIP)](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip). For a fresh install, the copy you saved outside the game is your rollback copy. This project has no game patcher, native audio bank or controller driver.
 
@@ -54,13 +54,13 @@ npm.cmd install --prefix $env:OR_MESH --no-save --ignore-scripts meshoptimizer@1
 
 ### Geometry decisions
 
-The source assembly has mixed revisions. The [75 records with no visible GLB primitive](reports/orion_missing_geometry.csv) include possible references, hidden items and export omissions. Treat the supplied dashboard as a candidate. The exterior, mirrors, steering mount, eye point and driver pose are simulator fits. The mounted wheel profiles are scaled to Benjamin’s R20 envelope. Procedural parts include the low-cost pilot, lamp, dash screen, mirrors and cooling detail.
+The source assembly has mixed revisions. The [75 records with no visible GLB primitive](reports/orion_missing_geometry.csv) include possible references, hidden items and export omissions. Treat the supplied dashboard as a candidate. The exterior, mirrors, steering mount, eye point and driver pose are simulator fits. The mounted wheel profiles are scaled to 2027’s R20 envelope. Procedural parts include the low-cost pilot, lamp, dash screen, mirrors and cooling detail.
 
 [reduce_mesh.py](reduce_mesh.py) favors visible exterior surfaces and the driver view. [geometry.py](geometry.py) groups parts by transform and material. [details.py](details.py) builds the tire surfaces and controls. [tyre_shader.py](tyre_shader.py) binds the existing four tire meshes to `ksTyres` with a radial average for speed blur. Naming a diffuse material as a tire left four detection warnings. The native material cleared them in CSP and left the vertex and index buffers intact. This is a graphics effect.
 
 ### Audio decisions
 
-The two onboards show a strong moving line near 34.9 Hz per m/s after aligning the GoPro GPS traces by 0.14 s and 0.22 s, respectively. The donor CAD shows 13 drive and 43 driven sprocket teeth. A 13th-order reference is consistent with the chain mesh. This was a pitch-mapping choice. It does not identify every acoustic source, establish the actual Benjamin tooth count or modify Benjamin’s reduction ratio.
+The two onboards show a strong moving line near 34.9 Hz per m/s after aligning the GoPro GPS traces by 0.14 s and 0.22 s, respectively. The donor CAD shows 13 drive and 43 driven sprocket teeth. A 13th-order reference is consistent with the chain mesh. This was a pitch-mapping choice. It does not identify every acoustic source, establish the actual 2027 tooth count or modify 2027’s reduction ratio.
 
 [orders.py](orders.py) uses the speed prior to track the spectral line. [samples.py](samples.py) resamples the moving tones to fixed anchor frequencies, reduces wind and level changes, aligns overlaps and closes the loops. Five pitched layers use 960, 1,800, 3,600, 1,950 and 3,600 rpm anchors. Rolling and steady layers use smaller pitch changes. The seven mono PCM files use 48 kHz, 16 bit and total 1,742,324 bytes.
 
@@ -70,7 +70,7 @@ The two onboards show a strong moving line near 34.9 Hz per m/s after aligning t
 
 ## Repeat the local driving checks
 
-The following commands launch offline AC. Run them only while the game is closed. The test profile temporarily uses desktop output, a silent in-game master and zero force feedback. The script backs up the saved profile, verifies recovery and removes the test app after each run. It preserves the permanent Benjamin audio app. Use new run labels. Leave the lab track selected for any driving command.
+The following commands launch offline AC. Run them only while the game is closed. The test profile temporarily uses desktop output, a silent in-game master and zero force feedback. The script backs up the saved profile, verifies recovery and removes the test app after each run. It preserves the permanent 2027 audio app. Use new run labels. Leave the lab track selected for any driving command.
 
 ```powershell
 $env:BB_AC = 'C:\Program Files (x86)\Steam\steamapps\common\assettocorsa'

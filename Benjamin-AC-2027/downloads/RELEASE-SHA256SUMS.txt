@@ -1,3 +1,5 @@
+ace8ddb211e9f990f4dc2ac0ebd85704d9e227d6a65e83aea1aba107ed2c1d9f  Benjamin-AC-2027-v1.0.1.zip
+4abb85307d24ed123dca2a9d51197ceb782f5383bb2c4f9ea39b0f0c451da682  Install-Benjamin-AC-2027-v1.0.1.md
 e17d9c61daf4bfb4509ba6160db3eaeb8c7ed02016e4f410c3b7e17959ea0bef  Benjamin-AC-2027-Engineering-v1.0.0.zip
 72f239d802d9333d4649a41330e035d1ac3c540ef99fbc5668a32409628c8f81  Benjamin-AC-2027-Magione-v1.0.0.zip
 60ecc58d161759b7b621a569b2dec52b99e1519e61e9786fd4dfbdbe330f7e26  Benjamin-AC-2027-Michigan-v1.0.0.zip

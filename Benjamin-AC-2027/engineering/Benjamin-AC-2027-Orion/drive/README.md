@@ -1,6 +1,6 @@
-> **Historical engineering record.** These runs used the earlier selectable setup. For the current two-car installation, use the [versioned player guide](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Install-Benjamin-AC-2027-v1.0.0.md). In the old notation, 0/1/0 means ON and 0/0/0 means OFF. The [engineering ZIP](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip) retains the complete run folders.
+> **Historical engineering record.** These runs used the earlier selectable setup. For the current two-car installation, use the [versioned player guide](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.1/Install-Benjamin-AC-2027-v1.0.1.md). In the old notation, 0/1/0 means ON and 0/0/0 means OFF. The [engineering ZIP](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip) retains the complete run folders.
 
-# Benjamin at Magione
+# 2027 at Magione
 
 [Open the player (Magione ZIP)](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Magione-v1.0.0.zip) in a browser. Keep the files in `media/magione` together. The player needs no server or network connection. Choose **Cockpit**, **Chase** or **Both** at any point in the lap. **Highlights** and **Exterior** return to the grid if you switch to them after their last frame.
 
@@ -17,7 +17,7 @@ The three full videos start before launch and continue past the finish. The elap
 
 ## What the recordings show
 
-The installed [Benjamin 2027 car](../README.md) ran in offline solo practice on Magione in 64-bit Assetto Corsa with CSP 0.2.11 build 3465. The R20 hybrid uses 12 psi. The wings are visible but add no aerodynamic forces. The body uses team Orion CAD adapted to Benjamin. The sound app blends seven Orion onboard samples using the simulated driving state.
+The installed [2027 car](../README.md) ran in offline solo practice on Magione in 64-bit Assetto Corsa with CSP 0.2.11 build 3465. The R20 hybrid uses 12 psi. The wings are visible but add no aerodynamic forces. The body uses team Orion CAD adapted to 2027. The sound app blends seven Orion onboard samples using the simulated driving state.
 
 [The driver](line.py) takes a path from the live AC track spline and side distances. It smooths the path, plans a speed profile, then commands steering and pedals using preview and feedback. Its target limits were 138 km/h, 9.1 m/s² in corners, 6.2 m/s² on acceleration and 7.0 m/s² under braking. These are planning inputs. Actual speed reached 140.44 km/h. The game reported zero wheels outside the track on the three selected takes.
 
@@ -33,7 +33,7 @@ The raw 60 Hz comparison has a single 17.6 cm cockpit-to-chase position differen
 
 ## Record again
 
-Use the Windows environment in [Reproduction](../Reproduction.md), the original adjacent Benjamin DIL tools, the installed release, Steam, the stock track, an NVIDIA NVENC encoder and a Visual Studio C++ toolchain with the Windows process loopback SDK. Close other AC sessions. The test expects the saved game audio master and engine controls to be audible. It leaves the Windows volume alone. These commands run from the project root in PowerShell. Use new take names and a copy of the project if retaining earlier exports. Publishing replaces the local output filenames.
+Use the Windows environment in [Reproduction](../Reproduction.md), the original adjacent 2027 DIL tools, the installed release, Steam, the stock track, an NVIDIA NVENC encoder and a Visual Studio C++ toolchain with the Windows process loopback SDK. Close other AC sessions. The test expects the saved game audio master and engine controls to be audible. It leaves the Windows volume alone. These commands run from the project root in PowerShell. Use new take names and a copy of the project if retaining earlier exports. Publishing replaces the local output filenames.
 
 ```powershell
 $env:BB_AC = 'C:\Program Files (x86)\Steam\steamapps\common\assettocorsa'

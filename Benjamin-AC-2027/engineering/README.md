@@ -1,6 +1,6 @@
-# Benjamin engineering record
+# 2027 engineering record
 
-**[Current two-car installation](../downloads/Install-Benjamin-AC-2027-v1.0.0.md)** · [Full engineering ZIP](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip)
+**[Current two-car installation](../downloads/Install-Benjamin-AC-2027-v1.0.1.md)** · [Full engineering ZIP](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip)
 
 These folders contain the development inputs, source, methods and summary results. The earlier studies used a single car with a selectable correction switch. Use **Correlation ON** to reproduce the earlier standard setup and **Correlation OFF** for the comparison. The release [pair builder](../tools/pair.py) makes those choices permanent per car. The post-build [driving checks](../validation/README.md) refer to the two final entries.
 

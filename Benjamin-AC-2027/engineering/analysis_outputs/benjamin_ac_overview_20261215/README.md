@@ -1,6 +1,6 @@
-> **Historical engineering record.** These runs used the earlier selectable setup. For the current two-car installation, use the [versioned player guide](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Install-Benjamin-AC-2027-v1.0.0.md). In the old notation, 0/1/0 means ON and 0/0/0 means OFF. The [engineering ZIP](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip) retains the complete run folders.
+> **Historical engineering record.** These runs used the earlier selectable setup. For the current two-car installation, use the [versioned player guide](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.1/Install-Benjamin-AC-2027-v1.0.1.md). In the old notation, 0/1/0 means ON and 0/0/0 means OFF. The [engineering ZIP](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip) retains the complete run folders.
 
-# Benjamin 2027 | What runs in Assetto Corsa
+# 2027 | What runs in Assetto Corsa
 
 **The R20 tire forces, limited-slip differential and electric drive run in a custom Lua physics script. AC solves the moving car and the vertical tire loads.** The default setup also adds steering lead, forces and torques to match the reduced BobSim reference. That extra layer changes what the driver feels. You can turn it off independently of the R20, motor and differential.
 
@@ -63,7 +63,7 @@ In that right turn the rear-led rotation marker occurred 0.828 s after pedal pic
 
 ## What to drive
 
-Select **Benjamin 2027 | R20 No Aero** and **LHRe | Benjamin Dynamics Pad** in solo practice. In **Setup → DRIVER**, use the settings in the order Pedals / BobSim correlation / Mirror right R20.
+Select **2027 | R20 No Aero** and **LHRe | 2027 Dynamics Pad** in solo practice. In **Setup → DRIVER**, use the settings in the order Pedals / BobSim correlation / Mirror right R20.
 
 - **0 / 1 / 0** reproduces the shipped comparison setup.
 - **0 / 0 / 0** removes all four corrections above and keeps the custom physics. Use it as the comparison for mechanical assumptions.

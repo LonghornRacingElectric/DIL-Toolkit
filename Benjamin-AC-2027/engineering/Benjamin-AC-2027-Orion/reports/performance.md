@@ -1,8 +1,8 @@
-> **Historical engineering record.** These runs used the earlier selectable setup. For the current two-car installation, use the [versioned player guide](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Install-Benjamin-AC-2027-v1.0.0.md). In the old notation, 0/1/0 means ON and 0/0/0 means OFF. The [engineering ZIP](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip) retains the complete run folders.
+> **Historical engineering record.** These runs used the earlier selectable setup. For the current two-car installation, use the [versioned player guide](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.1/Install-Benjamin-AC-2027-v1.0.1.md). In the old notation, 0/1/0 means ON and 0/0/0 means OFF. The [engineering ZIP](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip) retains the complete run folders.
 
-# Benjamin in Assetto Corsa
+# 2027 in Assetto Corsa
 
-**Keep the detailed car and start the headset test at 2× MSAA.** At 1440p the two Benjamin builds had similar frame times. At 4K both slowed down sharply as MSAA increased. Check the actual compositor timing before increasing resolution or antialiasing. The tests left the saved Oculus settings unchanged.
+**Keep the detailed car and start the headset test at 2× MSAA.** At 1440p the two 2027 builds had similar frame times. At 4K both slowed down sharply as MSAA increased. Check the actual compositor timing before increasing resolution or antialiasing. The tests left the saved Oculus settings unchanged.
 
 ![Desktop frame time comparison](../media/frame-times.png)
 
@@ -27,7 +27,7 @@ Each mean gives the same weight to each run. The 99th percentile column gives th
 
 ## What the test covered
 
-- The earlier car is the original Benjamin 2027 R20 package with its earlier body and dashboard audio. The new package uses the adapted Orion model and a dedicated CSP sound app. The lighter trial keeps the detailed steering wheel and dash with a 32,438-triangle near model. Both of the new variants use AC’s native tire shader.
+- The earlier car is the original 2027 R20 package with its earlier body and dashboard audio. The new package uses the adapted Orion model and a dedicated CSP sound app. The lighter trial keeps the detailed steering wheel and dash with a 32,438-triangle near model. Both of the new variants use AC’s native tire shader.
 - AC ran in 64-bit mode with CSP 0.2.11 build 3465. Single-car offline practice used the same car ID, skin and dynamics. The camera position changed to fit the new cockpit. This comparison includes both the visual and audio changes.
 - The benchmark used the saved graphics quality settings with a windowed desktop camera, the test resolution and the stated MSAA. Vsync and the FPS cap were off. Mirrors were 512, shadows 2048, world detail 5 and postprocessing quality 3. See the [test profiles](settings/). The benchmark used a silent in-game master. The audio app remained active. Separate driving tests verified audible playback.
 - Stationary runs captured 9 seconds per view after warmup. The open pad driving test used a straight acceleration to about 140 km/h, then lift, braking and stop. No steering corrections were commanded. At 1440p the starting order was new, earlier, earlier, new while driving and the reverse in the pits. At 4K and 2× the order was earlier, new, lighter, lighter, new, earlier. At 4× the order was new, lighter, earlier, earlier, lighter, new.

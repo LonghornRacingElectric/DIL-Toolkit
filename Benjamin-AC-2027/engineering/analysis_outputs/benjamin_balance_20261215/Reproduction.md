@@ -1,4 +1,4 @@
-> **Historical engineering record.** These runs used the earlier selectable setup. For the current two-car installation, use the [versioned player guide](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Install-Benjamin-AC-2027-v1.0.0.md). In the old notation, 0/1/0 means ON and 0/0/0 means OFF. The [engineering ZIP](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip) retains the complete run folders.
+> **Historical engineering record.** These runs used the earlier selectable setup. For the current two-car installation, use the [versioned player guide](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.1/Install-Benjamin-AC-2027-v1.0.1.md). In the old notation, 0/1/0 means ON and 0/0/0 means OFF. The [engineering ZIP](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip) retains the complete run folders.
 
 # Reproducing the comparison
 
@@ -53,7 +53,7 @@ Initial screening attempted held-pedal requests of 45, 55, 65 and 80% in both di
 
 ### Assetto Corsa
 
-Use the installed Benjamin release and the same 64-bit AC and CSP build as the [recording manifest (engineering ZIP)](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip). Close active AC sessions before a real capture. Check the installation first. The default action only verifies hashes. Set `-Game` and `-Profile` if the local paths differ.
+Use the installed 2027 release and the same 64-bit AC and CSP build as the [recording manifest (engineering ZIP)](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip). Close active AC sessions before a real capture. Check the installation first. The default action only verifies hashes. Set `-Game` and `-Profile` if the local paths differ.
 
 ```powershell
 .\Run-AC.ps1 -Group Check

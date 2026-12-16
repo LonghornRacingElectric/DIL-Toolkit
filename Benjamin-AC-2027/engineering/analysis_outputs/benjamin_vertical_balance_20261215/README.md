@@ -1,12 +1,12 @@
-> **Historical engineering record.** These runs used the earlier selectable setup. For the current two-car installation, use the [versioned player guide](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Install-Benjamin-AC-2027-v1.0.0.md). In the old notation, 0/1/0 means ON and 0/0/0 means OFF. The [engineering ZIP](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip) retains the complete run folders.
+> **Historical engineering record.** These runs used the earlier selectable setup. For the current two-car installation, use the [versioned player guide](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.1/Install-Benjamin-AC-2027-v1.0.1.md). In the old notation, 0/1/0 means ON and 0/0/0 means OFF. The [engineering ZIP](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip) retains the complete run folders.
 
-# Benjamin 2027 | Which wheel loads should we trust?
+# 2027 | Which wheel loads should we trust?
 
 [Inspect the 144 paired turns (engineering ZIP)](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip) · [Methods and reproduction](Methods.md) · [Checks](results/audit.json) · [Source hashes](provenance.json)
 
 **Use AC as the stronger reference for total road-normal force and static axle balance. Keep the current DIL and differential calibration unchanged while the reduced BobSim equations are reviewed.** The evidence also favors AC for the rear axle total during throttle pickup. Individual wheel loads and the real oversteer threshold remain unverified.
 
-I compared the recorded AC sessions with new instrumented runs of the same coupled 14-DOF BobSim benchmark. Both used Benjamin's 2027 R20 configuration without aero. These results apply to the reduced Python model. Full BobLib/Modelica and the physical car were outside this test.
+I compared the recorded AC sessions with new instrumented runs of the same coupled 14-DOF BobSim benchmark. Both used the 2027 R20 configuration without aero. These results apply to the reduced Python model. Full BobLib/Modelica and the physical car were outside this test.
 
 ## Checks against mechanics
 

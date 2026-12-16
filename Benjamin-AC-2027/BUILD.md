@@ -1,6 +1,6 @@
 # Maintain the two-car package
 
-The Benjamin release is independent of the Nightwatch version in the parent repository. Run all commands from `Benjamin-AC-2027`. The normal [driver installation](downloads/Install-Benjamin-AC-2027-v1.0.0.md) does not require a checkout.
+The 2027 release is independent of the Nightwatch version in the parent repository. Run all commands from `Benjamin-AC-2027`. The normal [driver installation](downloads/Install-Benjamin-AC-2027-v1.0.1.md) does not require a checkout.
 
 ## Rebuild the player ZIP
 
@@ -9,14 +9,14 @@ Use Git and Python 3.10 or newer. Check out the desired tag before rebuilding. C
 ```powershell
 python tools/build.py
 python tools/build.py --verify
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File tests/test-install.ps1 -Zip dist/Benjamin-AC-2027-v1.0.0.zip
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File tests/test-install.ps1 -Zip dist/Benjamin-AC-2027-v1.0.1.zip
 ```
 
 The first command writes the player ZIP, guide and checksums to `dist/`. The second checks rebuilt bytes against the three corresponding Git blobs in `downloads/`. The archive uses sorted entries, fixed timestamps and modes, and stored data. The external guide pins the ZIP hash. Both guides pin the installer hash. The installer pins the manifest digest and checks every payload file.
 
 ## Release layout
 
-- `runtime/` holds the 64 files from the tested single-car package plus AC's own 279-byte model node list. Preserve CRLF in `proview_nodes.ini`. AC otherwise adds the table on first load. The [source inventory](runtime.sha256) protects the exact input bytes.
+- `runtime/` holds the 64 single-car source files with updated display metadata plus AC's own 279-byte model node list. Preserve CRLF in `proview_nodes.ini`. AC otherwise adds the table on first load. The [source inventory](runtime.sha256) protects the exact input bytes.
 - `tools/pair.py` derives two independent 54-file cars. It fixes the correlation flag, removes the old setup selector, renumbers the remaining switch and names the three LODs for each car. It uses live physics channels to distinguish ON, OFF and missing physics. The audio app accepts exactly the two player IDs.
 - Only the correlation Boolean differs between the two delivered physics scripts. The vehicle display names, LOD references and UI descriptions also differ. The builder checks all remaining file contents across cars, including every mesh, torque and tire lookup table, sample and setup file. The CSP dashboard animates the pilot instead of AC's default driver.
 - The nine-file dynamics pad and two-file audio app are shared. The 119 files live under `assettocorsa/` inside the ZIP. The installer owns only the four roots listed in the guide. All controller, telemetry and scripted-driver test code stays outside that payload.
@@ -33,15 +33,15 @@ A separate [driving test](tests/drive_pair.py) needs an idle Windows rig, Steam 
 python tests/drive_pair.py --manifest "$extracted\manifest.json" --scratch "$newScratch"
 ```
 
-Preserve only the cockpit image, CSV and result JSON from each mode in `validation/`. Check the logs, displayed mode and file verification before releasing. Confirm that force and torque correction channels remain zero throughout OFF and become active during ON. The [v1.0.0 run record](validation/README.md) explains the limits.
+Preserve only the cockpit image, CSV and result JSON from each mode in `validation/`. Check the logs, displayed mode and file verification before releasing. Confirm that force and torque correction channels remain zero throughout OFF and become active during ON. The [v1.0.1 run record](validation/README.md) explains the limits.
 
 ## Versioning and supplemental files
 
 Use semantic versions in this folder's `VERSION`. Bump major for incompatible installation or identity changes, minor for compatible calibration or feature updates and patch for compatible fixes. Use an annotated tag in the form `benjamin-ac-vX.Y.Z` and record the SHA-256 of the tested driver ZIP in the tag. Do not move published tags. Keep the parent car and its `vX.Y.Z` workflow independent.
 
-For a new release, build the committed candidate, test on Windows and copy the generated trio from `dist/` into `downloads/`. Refresh the guide links and verification record. Commit the final downloads and check `python tools/build.py --verify` on that commit. For authorized publication, use GitHub release assets with the Benjamin tag and keep the parent release marked latest.
+For a new release, build the committed candidate, test on Windows and copy the generated trio from `dist/` into `downloads/`. Refresh the guide links and verification record. Commit the final downloads and check `python tools/build.py --verify` on that commit. For authorized publication, use GitHub release assets with the separate 2027 release tag and keep the parent release marked latest.
 
-Large supporting files are separate from the player build. The release [asset digests](downloads/RELEASE-SHA256SUMS.txt) cover every download except the checksum list itself. The original study workstation can recreate the supporting archives with Python 3.12.
+The v1.0.1 release contains the driver ZIP, guide and [checksums](downloads/SHA256SUMS.txt). The [complete digest list](downloads/RELEASE-SHA256SUMS.txt) also covers the v1.0.0 files. The engineering data and recordings remain on that release. To recreate those archives on the original study workstation, use the v1.0.0 tag and Python 3.12.
 
 ```powershell
 python tools/pack_evidence.py "$studyWorkspace" "$output"

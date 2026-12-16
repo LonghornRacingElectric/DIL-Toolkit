@@ -1,12 +1,12 @@
-> **Historical engineering record.** These runs used the earlier selectable setup. For the current two-car installation, use the [versioned player guide](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Install-Benjamin-AC-2027-v1.0.0.md). In the old notation, 0/1/0 means ON and 0/0/0 means OFF. The [engineering ZIP](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip) retains the complete run folders.
+> **Historical engineering record.** These runs used the earlier selectable setup. For the current two-car installation, use the [versioned player guide](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.1/Install-Benjamin-AC-2027-v1.0.1.md). In the old notation, 0/1/0 means ON and 0/0/0 means OFF. The [engineering ZIP](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip) retains the complete run folders.
 
-# Benjamin at Michigan AutoX
+# 2027 at Michigan AutoX
 
 [Open the player (Michigan ZIP)](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Michigan-v1.0.0.zip) · [Full lap with cockpit, chase and data](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-both.mp4) · [39-second highlights](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-limit.mp4) · [Gentle and hard pickup](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-exit.mp4) · [Six throttle inputs](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-sweep.mp4)
 
-[Benjamin under power at the tight right, with a three-second trace of both rear tires (Michigan ZIP)](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Michigan-v1.0.0.zip)
+[2027 under power at the tight right, with a three-second trace of both rear tires (Michigan ZIP)](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Michigan-v1.0.0.zip)
 
-The scripted driver ran the installed Benjamin 2027 car in Assetto Corsa solo practice on December 15, 2026. The cockpit run took **74.855 s** between the start and finish gates. It reached **129.9 km/h** and **1.31 g lateral**. It spent 18.22 s above 1 g lateral, including 7.79 s with more than 19% throttle and 0.16 g forward acceleration. These are measurements of this DIL configuration. No real-car handling or competition time was inferred.
+The scripted driver ran the installed 2027 car in Assetto Corsa solo practice on December 15, 2026. The cockpit run took **74.855 s** between the start and finish gates. It reached **129.9 km/h** and **1.31 g lateral**. It spent 18.22 s above 1 g lateral, including 7.79 s with more than 19% throttle and 0.16 g forward acceleration. These are measurements of this DIL configuration. No real-car handling or competition time was inferred.
 
 ## What to watch
 
@@ -50,7 +50,7 @@ All six enter the test at **38.1 km/h**. The script repeats the original steerin
 
 ## Vehicle, driver and course
 
-The car is [Benjamin 2027](../README.md), with Fv43/Rv60 suspension, the R20 hybrid at 12 psi, and the existing motor and differential. The shell, wing and sampled sound come from Orion, the team’s other car. No aerodynamic forces act on the car. The installed physics and calibration remained unchanged. The normal DRIVER profile uses direct pedals, the existing BobSim correlation terms and no right-tire mirroring. The [calibration record](../../Benjamin-AC-2027/docs/Calibration.md) describes the steering, inertia and force adjustments already in the DIL. All filming used AC with CSP 0.2.11 build 3465. ABS, traction control, stability assistance, damage and wear were off.
+The car is [2027](../README.md), with Fv43/Rv60 suspension, the R20 hybrid at 12 psi, and the existing motor and differential. The shell, wing and sampled sound come from Orion, the team’s other car. No aerodynamic forces act on the car. The installed physics and calibration remained unchanged. The normal DRIVER profile uses direct pedals, the existing BobSim correlation terms and no right-tire mirroring. The [calibration record](../../Benjamin-AC-2027/docs/Calibration.md) describes the steering, inertia and force adjustments already in the DIL. All filming used AC with CSP 0.2.11 build 3465. ABS, traction control, stability assistance, damage and wear were off.
 
 The installed course is the [FSAE Michigan AutoX ’18 beta](https://www.overtake.gg/downloads/fsae-michigan-autox-18-beta.21013/). The author describes a preliminary layout. The local UI fields are placeholders. The course file matches the KN5 in the existing May 7, 2018 archive. The project includes no track assets. The track was already installed. Its AI folder was empty.
 
@@ -80,7 +80,7 @@ The per-video CSVs use seconds from the first video frame and seconds from launc
 
 ## Reproduce locally
 
-The [capture prerequisites](../drive/README.md) apply. Use Windows, Python 3.12 with the [project dependencies](../requirements.txt), the adjacent Benjamin-AC-2027 project, the installed release and the existing Michigan course. The recorder requires Windows process audio loopback, Visual Studio C++ tools and NVENC. The optional browser check uses Playwright with Chrome. Close other AC sessions before the test. Run the following in PowerShell from the project root. Use a fresh temporary path and a separate copy of the project to preserve current exports. The scripts refuse to reuse take directories. They write fixed output filenames.
+The [capture prerequisites](../drive/README.md) apply. Use Windows, Python 3.12 with the [project dependencies](../requirements.txt), the adjacent [2027 project](../../Benjamin-AC-2027/), the installed release and the existing Michigan course. The recorder requires Windows process audio loopback, Visual Studio C++ tools and NVENC. The optional browser check uses Playwright with Chrome. Close other AC sessions before the test. Run the following in PowerShell from the project root. Use a fresh temporary path and a separate copy of the project to preserve current exports. The scripts refuse to reuse take directories. They write fixed output filenames.
 
 ```powershell
 $env:BB_AC = 'C:\Program Files (x86)\Steam\steamapps\common\assettocorsa'

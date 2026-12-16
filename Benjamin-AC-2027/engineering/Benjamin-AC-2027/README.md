@@ -1,16 +1,16 @@
-> **Historical engineering record.** These runs used the earlier selectable setup. For the current two-car installation, use the [versioned player guide](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Install-Benjamin-AC-2027-v1.0.0.md). In the old notation, 0/1/0 means ON and 0/0/0 means OFF. The [engineering ZIP](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip) retains the complete run folders.
+> **Historical engineering record.** These runs used the earlier selectable setup. For the current two-car installation, use the [versioned player guide](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.1/Install-Benjamin-AC-2027-v1.0.1.md). In the old notation, 0/1/0 means ON and 0/0/0 means OFF. The [engineering ZIP](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip) retains the complete run folders.
 
-# Benjamin 2027 | R20 No Aero
+# 2027 | R20 No Aero
 
 **Installed in Assetto Corsa for solo practice.** The car uses the 2027 BobSim Fv43 / Rv60 suspension, a medium front bar, no rear bar, the 12 psi R20 hybrid, one rear motor and no aero. The benchmark is the 2027 model with the full R20 equations, driveline and transient slip. Physical car correlation is still open.
 
 [Interactive comparison (engineering ZIP)](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip) · [Calibration log](docs/Calibration.md) · [Motor preview](docs/Benjamin-EV.wav) · [Reproduction](docs/Reproduction.md) · [Driver ZIP (engineering ZIP)](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip)
 
-![Benjamin at the starting line on the Dynamics Pad](assets/preview.jpg)
+![2027 at the starting line on the Dynamics Pad](assets/preview.jpg)
 
 ## Drive it
 
-1. In Content Manager, select **Drive → Practice**. Search for **Benjamin 2027 | R20 No Aero** under **LHRe**. Choose **27 | Ember & ivory** and **LHRe | Benjamin Dynamics Pad**. Start a dry session with no opponents.
+1. In Content Manager, select **Drive → Practice**. Search for **2027 | R20 No Aero** under **LHRe**. Choose **27 | Ember & ivory** and **LHRe | 2027 Dynamics Pad**. Start a dry session with no opponents.
 2. Keep Custom Shaders Patch and extended physics enabled. This build uses [CSP car physics scripts](https://github.com/ac-custom-shaders-patch/acc-extension-config/wiki/Cars-%E2%80%93-Physics-Scripts) and was tested on CSP **0.2.11.0** in 64-bit AC. The R20, motor, dash and sound require CSP.
 3. Use manual shifting with paddles or a gear-up binding. Enter the cockpit with the wheel visible. From **N**, shift up once to **D**. There is one forward ratio and no clutch operation. At rest, two downshifts from D select **R** through N.
 4. For the first few runs, open **Setup → DRIVER** and set **Pedals** to **1**. Practice limits accelerator request to 65%, ramps it in and gives the brake 34% of direct authority. Allow extra stopping distance.
