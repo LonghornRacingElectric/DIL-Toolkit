@@ -1,4 +1,4 @@
-"""Build Benjamin from an immutable Git tree. Requires Python 3.10+ and Git."""
+"""Build the 2027 DIL from an immutable Git tree. Requires Python 3.10+ and Git."""
 import argparse
 import configparser
 import hashlib

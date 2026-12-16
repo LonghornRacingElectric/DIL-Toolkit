@@ -44,7 +44,7 @@ def run(s, folder, manifest, mode):
     p[38]=ph.scriptControllerInputs[29]
     p[39]=ph.scriptControllerInputs[31]""")
         s.put(s.APP / s.APP_LUA.name, rig)
-        s.ini(s.APP / "manifest.ini", {"ABOUT": dict(NAME="Benjamin temporary QA", AUTHOR="LHRe", VERSION="1.0"),
+        s.ini(s.APP / "manifest.ini", {"ABOUT": dict(NAME="2027 temporary QA", AUTHOR="LHRe", VERSION="1.0"),
                                       "CORE": dict(LAZY="NONE", BACKGROUND="LUA")})
         s.config()
         # Complete the isolated keyboard profile. Keep normal user bindings untouched.

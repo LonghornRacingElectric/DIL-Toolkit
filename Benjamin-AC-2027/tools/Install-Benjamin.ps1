@@ -152,7 +152,7 @@ Add-Tree $packaged $source ''
 Assert-State $wanted @{roots=$roots;files=$packaged} 'Release payload'
 $game = Find-Game $GameRoot
 Assert-OrdinaryPath $game
-Write-Output "Benjamin AC 2027 v$version | $game"
+Write-Output "2027 AC DIL v$version | $game"
 if (!(Test-Path -LiteralPath (Join-Path $game 'acs.exe') -PathType Leaf)) { throw 'Missing 64-bit Assetto Corsa (acs.exe).' }
 foreach ($rel in @('content\cars','content\tracks')) {
     if (!(Test-Path -LiteralPath (Join-Path $game $rel) -PathType Container)) { throw "Missing AC directory: $rel" }
@@ -181,7 +181,7 @@ if ($CheckOnly) {
     return
 }
 if (!$RestoreFrom -and $before.roots.Count -and !$BackupAndReplace) {
-    throw "Existing Benjamin folders differ. $($diff[0]). Inspect them first. Use -BackupAndReplace to save and replace the four folders."
+    throw "Existing 2027 folders differ. $($diff[0]). Inspect them first. Use -BackupAndReplace to save and replace the four folders."
 }
 Assert-Closed
 $vault = Join-Path $game '.lhre-benjamin27'
@@ -190,7 +190,7 @@ if ($RestoreFrom) {
     $save = (Get-Item -LiteralPath $RestoreFrom -Force).FullName
     Assert-OrdinaryPath $save
     if ([IO.Path]::GetDirectoryName($save) -ne $vault -or [IO.Path]::GetFileName($save) -notmatch '^backup-[0-9a-f]{32}$') {
-        throw 'Restore requires a Benjamin backup folder from this game installation.'
+        throw 'Restore requires a 2027 backup folder from this game installation.'
     }
     $source = Join-Path $save 'original'
     $record = Join-Path $save 'before.json'

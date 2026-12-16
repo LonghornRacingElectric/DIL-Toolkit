@@ -1,6 +1,6 @@
-# Benjamin 2027 · Engineering archive
+# 2027 · Engineering archive
 
-This is the offline analysis record for [Benjamin AC 2027 v1.0.0](https://github.com/LonghornRacingElectric/DIL-Toolkit/tree/benjamin-ac-v1.0.0/Benjamin-AC-2027). For the driving rig, use the [two-car ZIP and installation guide](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/tag/benjamin-ac-v1.0.0). Extract this archive to a short path and open the HTML reports in a browser.
+This is the offline analysis record for [2027 AC v1.0.0](https://github.com/LonghornRacingElectric/DIL-Toolkit/tree/benjamin-ac-v1.0.0/Benjamin-AC-2027). For the driving rig, use the [two-car ZIP and installation guide](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/tag/benjamin-ac-v1.0.0). Extract this archive to a short path and open the HTML reports in a browser.
 
 ## Start here
 
@@ -8,7 +8,7 @@ This is the offline analysis record for [Benjamin AC 2027 v1.0.0](https://github
 |---|---|
 | [Correlation ON](validation/ON/result.json) and [OFF](validation/OFF/result.json) | Final two-car acceptance checks. Each folder contains a cockpit image and a short driving trace. |
 | [Vehicle definition](Benjamin-AC-2027/inputs/vehicle.json) and [calibration log](Benjamin-AC-2027/docs/Calibration.md) | Suspension, mass, inertia, steering, tire and drive assumptions. Includes every added correction. |
-| [Physics validation](Benjamin-AC-2027/docs/Validation.html) | Guided acceleration, controls, transient response and force checks from the first Benjamin build. |
+| [Physics validation](Benjamin-AC-2027/docs/Validation.html) | Guided acceleration, controls, transient response and force checks from the first 2027 build. |
 | [ON/OFF comparison](analysis_outputs/benjamin_ac_overview_20261215/correlation.csv) | Matched results across 15 maneuvers. |
 | [Limit handling](analysis_outputs/benjamin_balance_20261215/Report.html) | Paired slalom, cornering, power and braking results with time histories. |
 | [Power exit diagnosis](analysis_outputs/benjamin_power_cause_20261215/Diagnosis.html) | Rear loads, inside wheel spin and clutch transfer across 12 power pickups. |
@@ -18,7 +18,7 @@ This is the offline analysis record for [Benjamin AC 2027 v1.0.0](https://github
 
 The original engineering folders preserve earlier single-car releases and their old install scripts for traceability. **Keep those releases off the driving rig.** They predate the ON and OFF entries. Old settings in the order Pedals / BobSim correlation / Mirror right R20 map to **0 / 1 / 0 = ON** and **0 / 0 / 0 = OFF**. The new entries use separate car IDs. The two remaining switches still control pedal authority and tire mirroring.
 
-The first build used a concept shell and synthesized audio. The later visual pass uses Grey and Computa’s Orion exports and seven Orion-derived audio samples. It retains the Benjamin vehicle model. Both generations are included to document the comparison. Camera runs and simulated loads are separate from measurements on the physical car.
+The first build used a concept shell and synthesized audio. The later visual pass uses Grey and Computa’s Orion exports and seven Orion-derived audio samples. It retains the 2027 vehicle model. Both generations are included to document the comparison. Camera runs and simulated loads are separate from measurements on the physical car.
 
 ## Scope
 

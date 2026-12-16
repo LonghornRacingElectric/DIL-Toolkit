@@ -1,4 +1,4 @@
-"""Derive the two player cars from a single tested Benjamin payload."""
+"""Derive the two player cars from a single tested 2027 payload."""
 import json
 import re
 
@@ -39,12 +39,12 @@ def variant(files, enabled, version):
     car["data/setup.ini"] = (prefix + "[CUSTOM_SCRIPT_ITEM_1]" +
                              once(pairing, "POS_Y=2", "POS_Y=1")).encode()
     label = "Correlation " + mode
-    cfg = once(read("data/car.ini"), "SCREEN_NAME=LHRe Benjamin 2027 R20",
-               "SCREEN_NAME=LHRe Benjamin 2027 R20 " + label)
-    car["data/car.ini"] = once(cfg, "SHORT_NAME=B27", "SHORT_NAME=B27 " + mode).encode()
+    cfg = once(read("data/car.ini"), "SCREEN_NAME=LHRe 2027 R20",
+               "SCREEN_NAME=LHRe 2027 R20 " + label)
+    car["data/car.ini"] = once(cfg, "SHORT_NAME=2027", "SHORT_NAME=2027 " + mode).encode()
     car["data/lods.ini"] = read("data/lods.ini").replace(ON_ID, car_id).encode()
     ui = json.loads(car["ui/ui_car.json"])
-    ui["name"] = "Benjamin 2027 | " + label
+    ui["name"] = "2027 | " + label
     ui["version"] = version
     ui["description"] = (
         "BobSim correlation " + mode + ". " +
@@ -52,7 +52,7 @@ def variant(files, enabled, version):
          "Steering lead, frame forces and inertia corrections disabled. ") +
         "Live driver controls. Both cars use the same custom R20, electric drive and "
         "limited-slip differential. " + ui["description"])
-    ui["tags"] = list(dict.fromkeys([*ui.get("tags", []), "Benjamin 2027", label, "R20"]))
+    ui["tags"] = list(dict.fromkeys([*ui.get("tags", []), "2027", label, "R20"]))
     car["ui/ui_car.json"] = (json.dumps(ui, sort_keys=True, indent=2) + "\n").encode()
 
     # Read the actual physics outputs, not the UI name. Never display OFF for a missing script.
@@ -100,6 +100,10 @@ def validate_pair(payload):
                 if k.startswith(prefix)}
 
     on, off = extract(CAR, ON_ID), extract(SECOND, OFF_ID)
+    if json.loads(payload[PAD + "ui/ui_track.json"])["name"] != "LHRe | 2027 Dynamics Pad":
+        raise ValueError("Incorrect pad name")
+    if b"NAME=2027 Audio" not in payload[APP + "manifest.ini"].splitlines():
+        raise ValueError("Incorrect app name")
     if on.keys() != off.keys():
         raise ValueError("Unpaired files")
     differences = {k for k in on if on[k] != off[k]}
@@ -113,8 +117,15 @@ def validate_pair(payload):
         for f in ("data/setup.ini", "data/script.lua"):
             if b"B27_MATCH" in car[f]:
                 raise ValueError("Setup could change the correlation flag")
-        if not json.loads(car["ui/ui_car.json"])["name"].endswith(" " + mode):
-            raise ValueError("Incorrect car name")
+        ui = json.loads(car["ui/ui_car.json"])
+        if ui["name"] != "2027 | Correlation " + mode or "2027" not in ui["tags"]:
+            raise ValueError("Incorrect car name or search tag")
+        info = car["data/car.ini"].decode().splitlines()
+        if ("SCREEN_NAME=LHRe 2027 R20 Correlation " + mode not in info or
+                "SHORT_NAME=2027 " + mode not in info):
+            raise ValueError("Incorrect in-session car name")
+        if not json.loads(car["skins/27_ember/ui_skin.json"])["skinname"].startswith("27 | 2027 "):
+            raise ValueError("Incorrect skin name")
         for name in re.findall(r"(?m)^FILE=(.+)$", car["data/lods.ini"].decode()):
             if not payload[folder + name].startswith(b"sc6969"):
                 raise ValueError("Missing model " + name)

@@ -1,4 +1,4 @@
-# Install Benjamin 2027 for Assetto Corsa · v@VERSION@
+# Install 2027 for Assetto Corsa · v@VERSION@
 
 [Driver ZIP](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v@VERSION@/Benjamin-AC-2027-v@VERSION@.zip) · [Release and checksums](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/tag/benjamin-ac-v@VERSION@) · [Independent copy of this guide](https://github.com/LonghornRacingElectric/DIL-Toolkit/blob/benjamin-ac-v@VERSION@/Benjamin-AC-2027/downloads/Install-Benjamin-AC-2027-v@VERSION@.md)
 
@@ -8,7 +8,7 @@
 
 ## Give this to Codex on the simulator PC
 
-> Install both Benjamin 2027 cars for the original Assetto Corsa on this Windows PC. Follow this guide for v@VERSION@. Get the matching driver ZIP if needed. Check the prerequisites and hashes, install the cars, pad and audio app, then verify them. Keep my existing cars, wheel settings, VR profile and saved setups. Back up a previous Benjamin install before replacing it. If a purchase, sign-in or incompatible local edit needs my decision, tell me what you found. Report the two car names, CSP version, verification result, backup path and anything you could not test.
+> Install both 2027 cars for the original Assetto Corsa on this Windows PC. Follow this guide for v@VERSION@. Get the matching driver ZIP if needed. Check the prerequisites and hashes, install the cars, pad and audio app, then verify them. Keep my existing cars, wheel settings, VR profile and saved setups. Back up a previous 2027 install before replacing it. If a purchase, sign-in or incompatible local edit needs my decision, tell me what you found. Report the two car names, CSP version, verification result, backup path and anything you could not test.
 
 ## 1. Prepare the simulator
 
@@ -56,7 +56,7 @@ if ((Get-FileHash -LiteralPath $installer -Algorithm SHA256).Hash -ne '@INSTALLE
 $options = @()
 function Invoke-BenjaminInstall {
     & powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File $installer @options @args
-    if ($LASTEXITCODE -ne 0) { throw 'Benjamin installer stopped. Read the preceding output.' }
+    if ($LASTEXITCODE -ne 0) { throw '2027 installer stopped. Read the preceding output.' }
 }
 Invoke-BenjaminInstall -CheckOnly
 ```
@@ -68,23 +68,23 @@ Invoke-BenjaminInstall
 Invoke-BenjaminInstall -VerifyOnly
 ```
 
-If this is a known previous Benjamin install, use `Invoke-BenjaminInstall -BackupAndReplace` in place of the first command, then run `Invoke-BenjaminInstall -VerifyOnly`. Review unexpected custom skins or data with the owner. The upgrade saves the complete previous folders, including extra files. It replaces each folder as a unit. It never merges old physics or rewrites the controls profile.
+If this PC has v1.0.0 or another known previous 2027 install, use `Invoke-BenjaminInstall -BackupAndReplace` in place of the first command, then run `Invoke-BenjaminInstall -VerifyOnly`. Review unexpected custom skins or data with the owner. The upgrade saves the complete previous folders, including extra files. It replaces each folder as a unit. It never merges old physics or rewrites the controls profile.
 
 Expect **@COUNT@ verified files** across four folders. Record the printed backup path.
 
 | Destination relative to the game folder | What to select |
 |---|---|
-| `content\cars\lhre_benjamin27_r20` | Benjamin 2027 \| Correlation ON |
-| `content\cars\lhre_benjamin27_r20_off` | Benjamin 2027 \| Correlation OFF |
-| `content\tracks\lhre_benjamin27_lab` | LHRe \| Benjamin Dynamics Pad |
-| `apps\lua\Benjamin27Audio` | Benjamin 27 Audio, automatic background app |
+| `content\cars\lhre_benjamin27_r20` | 2027 \| Correlation ON |
+| `content\cars\lhre_benjamin27_r20_off` | 2027 \| Correlation OFF |
+| `content\tracks\lhre_benjamin27_lab` | LHRe \| 2027 Dynamics Pad |
+| `apps\lua\Benjamin27Audio` | 2027 Audio, automatic background app |
 
 ## 4. Test the two entries
 
-1. Reopen Content Manager. In **Drive → Practice** search for **Benjamin 2027** under LHRe. Use the No. 27 carbon and burnt-orange skin. Select **LHRe | Benjamin Dynamics Pad**, dry weather and no opponents. Start with the car marked **Correlation ON**.
+1. Reopen Content Manager. In **Drive → Practice** search for **2027** under LHRe. Use the No. 27 carbon and burnt-orange skin. Select **LHRe | 2027 Dynamics Pad**, dry weather and no opponents. Start with the car marked **Correlation ON**.
 2. Select the cockpit view with the steering wheel visible. In **Setup → DRIVER**, use **Pedals 0** and **Mirror right R20 0** for both cars. Load defaults separately for each car. The car selection fixes correlation. The dashboard reads **CORR ON** or **CORR OFF** from the live physics. A persistent **CHECK CSP** or blank dash needs investigation.
 3. Both cars take live steering, brake and accelerator inputs. From neutral, shift up once into **D**. There is one forward gear. With the rig operator ready, check a small steering input, gentle acceleration and braking. The test driver from the videos is absent. Do not move an unattended wheel or change the rig's force-feedback settings. **Pedals 1** reduces accelerator and brake authority for practice. It needs more stopping distance and displays **PRAC ON** or **PRAC OFF**.
-4. Check the dash and motor sound. Keep **Car Components** and **Engine** audible. Enable **Benjamin 27 Audio** if the launcher has disabled it. Restart the session after changes to the saved audio levels. There is no native engine bank. The app uses seven Orion samples and only runs for these two cars.
+4. Check the dash and motor sound. Keep **Car Components** and **Engine** audible. Enable **2027 Audio** if the launcher has disabled it. Restart the session after changes to the saved audio levels. There is no native engine bank. The app uses seven Orion samples and only runs for these two cars.
 5. Exit practice, select the other car and repeat. For comparisons, use 100% grip, 20 °C air and road, zero wind and identical assists. Turn off ABS, traction control, stability control, tire wear, fuel use and damage. Keep the same hardware profile. These are dry 12 psi R20 models with zero aero.
 6. Check `Documents\Assetto Corsa\logs\custom_shaders_patch.log` after each session. Look for `Benjamin27 physics` with the selected ID and mode, `R20 Hybrid 12 psi` and seven `Benjamin27 Orion sample` lines with `valid=true`. Above 1,200 rpm the app reports the sample count running. Inspect Lua errors. Run `Invoke-BenjaminInstall -VerifyOnly` again after closing AC. Report file verification separately from driving, wheel and VR checks.
 

@@ -59,7 +59,7 @@ def pack(source, course, output):
         raise ValueError("Review recording notes")
     contents[notes + "/README.md"] = note.encode()
     contents["START-HERE.txt"] = (
-        "Benjamin 2027 | " + course.title() + "\n\n"
+        "2027 | " + course.title() + "\n\n"
         "Extract the full ZIP. Open media/" + course + "/index.html in your browser.\n"
         "Keep the folders together. The recordings show a scripted test in Assetto Corsa.\n"
         "Read " + notes + "/README.md for separate takes, timing and limits.\n"

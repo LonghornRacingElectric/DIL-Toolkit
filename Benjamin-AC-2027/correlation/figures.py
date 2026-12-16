@@ -41,7 +41,7 @@ def start(n,title,subtitle,tag):
     global F
     F=plt.figure(figsize=(14,9),dpi=144,facecolor=bg)
     F.add_artist(Rectangle((.044,.935),.012,.033,transform=F.transFigure,color=ac))
-    text(.07,.952,'BENJAMIN   /   2027     +     LONGHORN RACING ELECTRIC',13,ac,'bold')
+    text(.07,.952,'2027     /     LONGHORN RACING ELECTRIC',13,ac,'bold')
     text(.956,.952,'%02d   /   03       %s'%(n,tag),13,gray,'bold','right')
     text(.044,.881,title,28,ink,'bold')
     text(.045,.822,subtitle,16,gray)
