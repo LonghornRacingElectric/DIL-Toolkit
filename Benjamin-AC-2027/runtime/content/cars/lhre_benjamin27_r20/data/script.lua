@@ -369,11 +369,12 @@ local function patch(e)
   e.u=e.u+(e.sx*(e.r*e.w-e.vx)/e.avx-e.u)*e.qx
   -- A stationary burnout must not store metres of tread deflection.
   -- Below 2 m/s bound memory at the fully sliding threshold. Once
-  -- sliding reverses, discard the out-of-fit excess in the old direction.
+  -- gross sliding reverses, release stale shear instead of using it
+  -- to drive a stopped wheel backwards. Leave in-fit transients alone.
   if abs(e.vx)<2 then
-    local limit=e.u>=0 and road.KPUMAX or -road.KPUMIN
-    if e.u*(e.r*e.w-e.vx)>0 then limit=limit*(1+config.skid_fade) end
-    e.u=clip(e.u,limit*e.sx)
+    local limit=e.sx*(e.u>=0 and road.KPUMAX or -road.KPUMIN)
+    if abs(e.u)>limit and e.u*(e.r*e.w-e.vx)<=0 then e.u=0 end
+    e.u=clip(e.u,limit*(1+config.skid_fade))
   end
   local k=clip(e.u/e.sx,2)
   -- Source convention by default. Optional right-side reflection changes
