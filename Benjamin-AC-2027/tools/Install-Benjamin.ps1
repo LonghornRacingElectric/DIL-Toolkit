@@ -2,6 +2,7 @@
 [CmdletBinding(DefaultParameterSetName='Install')]
 param(
     [string]$GameRoot,
+    [switch]$SwapCarSlots,
     [Parameter(ParameterSetName='Check',Mandatory=$true)][switch]$CheckOnly,
     [Parameter(ParameterSetName='Verify',Mandatory=$true)][switch]$VerifyOnly,
     [Parameter(ParameterSetName='Install')][switch]$BackupAndReplace,
@@ -150,6 +151,18 @@ foreach ($entry in $meta.files.PSObject.Properties) {
 $packaged = @{}
 Add-Tree $packaged $source ''
 Assert-State $wanted @{roots=$roots;files=$packaged} 'Release payload'
+# Optional diagnostic for a crash confined to one AC car ID. Keep both
+# sets of meshes and LOD paths in place. Swap mode, UI and in-game label.
+$swapFiles = @('data\script.lua','data\car.ini','ui\ui_car.json')
+if ($SwapCarSlots) {
+    if ($RestoreFrom) { throw 'Restore without -SwapCarSlots.' }
+    foreach ($file in $swapFiles) {
+        $a = Join-Path $roots[0] $file
+        $b = Join-Path $roots[1] $file
+        $wanted.files[$a],$wanted.files[$b] = $wanted.files[$b],$wanted.files[$a]
+    }
+    Write-Output 'Diagnostic slot swap: original ON ID runs OFF. Confirm CORR OFF on the dash.'
+}
 $game = Find-Game $GameRoot
 Assert-OrdinaryPath $game
 Write-Output "2027 AC DIL v$version | $game"
@@ -218,6 +231,15 @@ try {
         $dest = Join-Path $stage $rel
         New-Parent $dest
         Copy-Item -LiteralPath (Join-Path $source $rel) -Destination $dest -Recurse -Force
+    }
+    if ($SwapCarSlots) {
+        foreach ($file in $swapFiles) {
+            foreach ($i in 0,1) {
+                $src = Join-Path (Join-Path $source $roots[1-$i]) $file
+                $dst = Join-Path (Join-Path $stage $roots[$i]) $file
+                Copy-Item -LiteralPath $src -Destination $dst -Force
+            }
+        }
     }
     Assert-State $wanted (Get-State $stage) 'Staged copy'
     Assert-State $before (Get-State $game) 'Pre-install state'

@@ -22,6 +22,7 @@ local function driver()
   pilot:setVisible(active)
   if not active or wheel:size()==0 then return end
   local tr=wheel:getTransformationRaw()
+  if not tr then return end
   for _,arm in ipairs(armParts) do
     -- AC wraps the steering node at its bind pose, then turns its local axes.
     local h=tr.side*(arm.side*.104)-tr.look*.010
@@ -45,6 +46,8 @@ local function label(s,size,x,y,c)
   ui.dwriteDrawText(s,size,vec2(x,y),c)
 end
 function script.update(dt)
+  if not state then state=ac.getCar(index) end
+  if not state then return end
   driver()
   ui.drawRectFilled(vec2(0,0),vec2(512,256),rgbm(.012,.022,.035,1))
   for j=0,19 do
@@ -79,6 +82,9 @@ function script.update(dt)
     end
   end
   label(driverMode,31,300,182,orange)
+  if math.abs(state.speedKmh)<3 and state.brake>.05 and state.gas>.05 then
+    label(string.format('BRAKE %d%%',math.floor(100*state.brake+.5)),22,16,151,orange)
+  end
   ui.drawRectFilled(vec2(16,234),vec2(16+229*state.brake,247),orange)
   ui.drawRectFilled(vec2(496-229*state.gas,234),vec2(496,247),teal)
 end

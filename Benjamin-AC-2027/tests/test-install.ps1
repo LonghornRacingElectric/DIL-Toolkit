@@ -85,6 +85,16 @@ try {
     Invoke-TestInstall @{VerifyOnly=$true} | Out-Null
     Test-Unrelated
     Write-Output 'PASS prerequisites, dry run, clean install, 119 independent hashes, repeat and verify'
+    $standard = Get-Backup (Invoke-TestInstall @{SwapCarSlots=$true;BackupAndReplace=$true})
+    Invoke-TestInstall @{SwapCarSlots=$true;VerifyOnly=$true} | Out-Null
+    Invoke-TestInstall @{VerifyOnly=$true} 'Installed files differ'
+    foreach ($file in @('data\script.lua','data\car.ini','ui\ui_car.json')) {
+        $got = (Get-FileHash (Join-Path $game "$target\$file")).Hash
+        Assert-True ($got -eq (Get-FileHash (Join-Path $payload "$secondary\$file")).Hash) "Swap failed: $file"
+    }
+    Invoke-TestInstall @{RestoreFrom=$standard} | Out-Null
+    Invoke-TestInstall @{VerifyOnly=$true} | Out-Null
+    Write-Output 'PASS swapped car modes, labels, manifest and restore'
     $undo = Get-Backup (Invoke-TestInstall @{RestoreFrom=$fresh})
     foreach ($rel in @($target,$secondary,$audio,$track)) {
         Assert-True (!(Test-Path -LiteralPath (Join-Path $game $rel))) "Fresh rollback left $rel"

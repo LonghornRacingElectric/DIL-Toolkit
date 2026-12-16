@@ -367,6 +367,10 @@ end
 local function patch(e)
   if e.load<=0 then return 0 end
   e.u=e.u+(e.sx*(e.r*e.w-e.vx)/e.avx-e.u)*e.qx
+  -- At a standstill the wheel can wind up metres of fictitious tread
+  -- deflection during a burnout. Bound that memory at the existing force
+  -- clamp, only below 2 m/s and far outside the fitted slip range.
+  if abs(e.vx)<2 then e.u=clip(e.u,2*e.sx) end
   local k=clip(e.u/e.sx,2)
   -- Source convention by default. Optional right-side reflection changes
   -- signed conicity and combined-slip offsets, never the fit coefficients.
@@ -572,7 +576,8 @@ local function unload()
 end
 ac.onCarJumped(0,unload)
 function script.update(dt)
-  if dt<=0 then return end
+  if not ph then ph=ac.accessCarPhysics() end
+  if not ph or dt<=0 then return end
   if not mode then mode=ac.getScriptSetupValue('B27_MATCH') end
   matching=not mode or mode()>=.5
   ph.controllerInputs[20]=matching and 1 or 0

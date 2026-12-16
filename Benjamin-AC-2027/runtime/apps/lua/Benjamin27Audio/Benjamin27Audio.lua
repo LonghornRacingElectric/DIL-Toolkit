@@ -36,6 +36,8 @@ local function smooth(lo,hi,v)
 end
 
 local speed,effort,body,master=0,0,0,0
+local overlap=0
+local rpmPerKmh=3.31*30/(math.pi*.2008215304297*3.6)
 local function mix(i,gain,ratio,active)
   local e=channels[i]
   e.pitch=math.min(1.99,math.max(.14,ratio))
@@ -44,7 +46,14 @@ local function mix(i,gain,ratio,active)
 end
 
 local function audio(dt)
-  if #channels==0 then start() end
+  if not state then state=ac.getCar(index) end
+  if not state then return end
+  local ph=ac.getCarPhysics(index)
+  -- Wait for the car physics callback before creating native audio events.
+  if #channels==0 then
+    if not ph then return end
+    start()
+  end
   -- CSP apps use world coordinates. Supply both position and velocity.
   local motor=state.position-state.look*.58-state.up*.10
   local chassis=state.position-state.look*.18-state.up*.10
@@ -57,14 +66,26 @@ local function audio(dt)
   local k=math.min(.1,math.max(.00001,dt))
   local rpm=math.min(7100,math.max(0,state.rpm))
   local demand=math.max(0,state.gas)
-  local ph=ac.getCarPhysics(index)
   if ph then
     local tq=math.max(0,ph.scriptControllerInputs[17])
     local load=math.min(1,math.max(tq/219.6,tq*rpm*math.pi/30/76000))
     demand=.12*demand+.88*load
   end
-  local accel=1-math.exp(-k*36)
-  speed=speed+(rpm-speed)*accel
+  -- Unloaded spinning wheels can reverse during recovery. Crossfade to
+  -- rolling RPM on lift, without feeding this audio signal back to physics.
+  local rolling=math.abs(state.speedKmh)*rpmPerKmh
+  local coastBlend=1-smooth(.005,.05,demand)
+  local target=rpm+coastBlend*(math.min(7100,rolling)-rpm)
+  local accel=1-math.exp(-k*(36-25*coastBlend))
+  speed=speed+(target-speed)*accel
+  if active and math.abs(state.speedKmh)<3 and state.gas>.05 and state.brake>.05 then
+    if overlap<.3 and overlap+k>=.3 then
+      ac.log(string.format('2027 pedal overlap gas=%.2f brake=%.2f gear=%d rpm=%.0f',state.gas,state.brake,state.gear,rpm))
+    end
+    overlap=overlap+k
+  else
+    overlap=0
+  end
   effort=effort+(demand-effort)*(1-math.exp(-k*(demand>effort and 18 or 12)))
   local velocity=math.min(1,math.abs(state.speedKmh)/144)
   body=body+(velocity-body)*(1-math.exp(-k*9))

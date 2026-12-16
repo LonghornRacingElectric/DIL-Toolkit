@@ -81,6 +81,7 @@ def paired(files, version):
                "local carID=ac.getCarID(0)\n"
                "if carID~='lhre_benjamin27_r20' and carID~='lhre_benjamin27_r20_off' then return end")
     app = once(app, "..'/lhre_benjamin27_r20/extension/'", "..'/'..carID..'/extension/'")
+    app = once(app, "if not ph then return end", "if not ph or ph.scriptControllerInputs[26]~=27 then return end")
     app = once(app, "local printed = false", "local printed,reported = false,false")
     app = once(app, "  if ph then\n", """  if ph then
     if not reported and ph.scriptControllerInputs[26]==27 then
