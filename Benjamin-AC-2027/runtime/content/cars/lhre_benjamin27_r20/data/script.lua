@@ -367,10 +367,14 @@ end
 local function patch(e)
   if e.load<=0 then return 0 end
   e.u=e.u+(e.sx*(e.r*e.w-e.vx)/e.avx-e.u)*e.qx
-  -- At a standstill the wheel can wind up metres of fictitious tread
-  -- deflection during a burnout. Bound that memory at the existing force
-  -- clamp, only below 2 m/s and far outside the fitted slip range.
-  if abs(e.vx)<2 then e.u=clip(e.u,2*e.sx) end
+  -- A stationary burnout must not store metres of tread deflection.
+  -- Below 2 m/s bound memory at the fully sliding threshold. Once
+  -- sliding reverses, discard the out-of-fit excess in the old direction.
+  if abs(e.vx)<2 then
+    local limit=e.u>=0 and road.KPUMAX or -road.KPUMIN
+    if e.u*(e.r*e.w-e.vx)>0 then limit=limit*(1+config.skid_fade) end
+    e.u=clip(e.u,limit*e.sx)
+  end
   local k=clip(e.u/e.sx,2)
   -- Source convention by default. Optional right-side reflection changes
   -- signed conicity and combined-slip offsets, never the fit coefficients.

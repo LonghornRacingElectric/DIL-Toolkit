@@ -19,8 +19,8 @@ def require(flag, message):
         raise RuntimeError(message)
 
 
-def run(s, folder, manifest, mode):
-    car_id = "lhre_benjamin27_r20" + ("_off" if mode == "OFF" else "")
+def run(s, folder, manifest, mode, swapped=False, overlap=False):
+    car_id = "lhre_benjamin27_r20" + ("_off" if (mode == "OFF") != swapped else "")
     s.ID = car_id
     s.DEST = s.GAME / "content/cars" / s.ID
     require(not s.sessions() and not s.APP.exists(), "AC or bench in use")
@@ -96,9 +96,13 @@ def run(s, folder, manifest, mode):
         while True:
             t = (float(p[5]) - clock) * .001
             require(time.monotonic() < t0 + 22 and s.read()["pid"] in s.sessions(), "Session stalled")
-            p[31] = max(0, min(.47, t * .65, (2.35-t) * 1.2))
-            p[33] = .16 * math.sin(math.pi * (t-1.15)) if 1.15 < t < 3.15 else 0
-            p[32] = max(0, min(.22, (t-3.2) * .57))
+            if overlap:
+                p[32] = 1.0 if t < 2.7 else max(0, min(.22, (t-3.2) * .57))
+                p[31] = 1.0 if t < 1.25 else 0
+            else:
+                p[31] = max(0, min(.47, t * .65, (2.35-t) * 1.2))
+                p[33] = .16 * math.sin(math.pi * (t-1.15)) if 1.15 < t < 3.15 else 0
+                p[32] = max(0, min(.22, (t-3.2) * .57))
             if not samples or p[5] != samples[-1][0]:
                 samples.append(p[[5, 40, 41, 42, 43, 44, 45, 49, 50, 51, 52, 62, 63, 38, 39]].astype(float))
             if (t > 4 and p[40] < .3) or t > 8:
@@ -139,10 +143,19 @@ def run(s, folder, manifest, mode):
     require(f"Benjamin27 physics {car_id} correlation {mode}" in log, "Wrong live mode")
     require(np.all(data[:, 10] == int(mode == "ON")) and np.all(data[:, 12] == 27), "Mode changed")
     require(np.all(data[:, 8] == 0) and np.all(data[:, 11] == 0), "Unexpected driver options")
-    require(data[:, 1].max() > 30 and data[:, 4].max() > .45 and data[:, 5].max() > .2 and
-            abs(data[:, 6]).max() > 10 and data[-1, 1] < .4, "Driver test failed")
-    require(bool(data[:, 13].max() > 0) == (mode == "ON") and bool(data[:, 14].max() > 0) == (mode == "ON"),
-            "Correction signals disagree with requested mode")
+    if overlap:
+        require("2027 pedal overlap" in log and np.any((data[:, 4] > .95) & (data[:, 5] > .95)),
+                "Missing pedal overlap warning")
+        require(data[:, 1].max() < 3 and data[:, 2].max() > 3000, "Unexpected overlap response")
+        coast = data[(data[:, 4] < .01) & (data[:, 5] > .95), 2]
+        stopped = np.flatnonzero(coast < 50)
+        require(len(stopped) and coast[stopped[0]:].max() < 150, "Shaft rebound under braking")
+    else:
+        require("2027 pedal overlap" not in log, "False overlap warning")
+        require(data[:, 1].max() > 30 and data[:, 4].max() > .45 and data[:, 5].max() > .2 and
+                abs(data[:, 6]).max() > 10 and data[-1, 1] < .4, "Driver test failed")
+        require(bool(data[:, 13].max() > 0) == (mode == "ON") and bool(data[:, 14].max() > 0) == (mode == "ON"),
+                "Correction signals disagree with requested mode")
     require(not s.APP.exists(), "Temporary rig remains installed")
     result = dict(car=car_id, mode=mode, tire="R20 Hybrid 12 psi", audio_samples=7,
                   observations=len(data), max_speed_kmh=round(data[:, 1].max(), 3),
@@ -164,6 +177,8 @@ def main():
     parser.add_argument("--mode", choices=("ON", "OFF", "both"), default="both")
     parser.add_argument("--source", type=Path, default=Path(__file__).resolve().parents[1] /
                         "engineering/Benjamin-AC-2027")
+    parser.add_argument("--swapped", action="store_true", help="Verify the -SwapCarSlots installation")
+    parser.add_argument("--overlap", action="store_true", help="Hold both pedals, then lift with brakes held")
     args = parser.parse_args()
     args.scratch = args.scratch.resolve()
     args.scratch.mkdir(parents=True, exist_ok=True)
@@ -172,8 +187,12 @@ def main():
     import session as s
     manifest = json.loads(args.manifest.read_text())["files"]
     require(len(manifest) == 119 and not s.SESSION.exists(), "Check the release manifest and scratch directory")
+    if args.swapped:
+        for suffix in ("data/script.lua", "data/car.ini", "ui/ui_car.json"):
+            a, b = ["content/cars/lhre_benjamin27_r20" + slot + "/" + suffix for slot in ("", "_off")]
+            manifest[a], manifest[b] = manifest[b], manifest[a]
     for mode in (("ON", "OFF") if args.mode == "both" else [args.mode]):
-        run(s, args.scratch / mode, manifest, mode)
+        run(s, args.scratch / mode, manifest, mode, args.swapped, args.overlap)
         gc.collect()
 
 
