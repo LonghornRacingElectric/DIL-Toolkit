@@ -149,7 +149,7 @@ def package(source):
     howto = "Install-" + name + ".md"
     files = {"assettocorsa/" + k: v for k, v in payload.items()}
     inside = ("This is the guide inside the package. For a downloaded ZIP, check its digest "
-              "against the separate guide in the same thread before extracting.")
+              "against the separate guide on the release page before extracting.")
     files.update({"manifest.json": manifest, "Install-Benjamin.ps1": script, "Check-2027Wheel.ps1": wheel,
                   howto: guide.replace("@CHECKSUM@", inside).encode()})
     buf = io.BytesIO()

@@ -1,6 +1,6 @@
 # Install 2027 for Assetto Corsa · v@VERSION@
 
-**Local test build.** Save the companion ZIP and this guide together. This candidate has no GitHub release.
+[Driver ZIP](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v@VERSION@/Benjamin-AC-2027-v@VERSION@.zip) · [Release and checksums](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/tag/benjamin-ac-v@VERSION@) · [Independent copy of this guide](https://github.com/LonghornRacingElectric/DIL-Toolkit/blob/benjamin-ac-v@VERSION@/Benjamin-AC-2027/downloads/Install-Benjamin-AC-2027-v@VERSION@.md)
 
 @CHECKSUM@
 
@@ -8,7 +8,7 @@
 
 ## Give this to Codex on the simulator PC
 
-> Install both 2027 cars for the original Assetto Corsa on this Windows PC. Follow this guide for v@VERSION@. Use the matching ZIP from this thread. Check the prerequisites and hashes, install the cars, pad and audio app, then verify them. Keep my existing cars, wheel settings, VR profile and saved setups. Back up a previous 2027 install before replacing it. If a purchase, sign-in or incompatible local edit needs my decision, tell me what you found. Report the two car names, CSP version, verification result, backup path and anything you could not test.
+> Install both 2027 cars for the original Assetto Corsa on this Windows PC. Follow this guide for v@VERSION@. Get the matching driver ZIP if needed. Check the prerequisites and hashes, install the cars, pad and audio app, then verify them. Keep my existing cars, wheel settings, VR profile and saved setups. Back up a previous 2027 install before replacing it. If a purchase, sign-in or incompatible local edit needs my decision, tell me what you found. Report the two car names, CSP version, verification result, backup path and anything you could not test.
 
 ## 1. Prepare the simulator
 
@@ -19,7 +19,7 @@
 
 ## 2. Check and extract the download
 
-Use **Windows PowerShell 5.1** or PowerShell 7. Start in the folder containing the *external* versioned Markdown file. This block checks the ZIP against this guide. It extracts the files into a new temporary folder. A mismatch stops the install. If the owner supplied an extracted package, get the external guide and check the installer digest before running it.
+Use **Windows PowerShell 5.1** or PowerShell 7. Start in the folder containing the *external* versioned Markdown file. This block downloads the ZIP if it is missing. It checks the digest before it extracts the files into a new temporary folder. A mismatch stops the install. If the owner supplied an extracted package, get the external guide and check the installer digest before running it.
 
 ```powershell
 $ErrorActionPreference = 'Stop'
@@ -28,12 +28,13 @@ $guide = Join-Path $PWD.Path ("Install-" + $name + ".md")
 $zip = Join-Path $PWD.Path ($name + ".zip")
 $spec = Get-Content -LiteralPath $guide -Encoding UTF8 -Raw
 $expected = [regex]::Match($spec, '(?m)^\*\*ZIP SHA-256\*\* \x60([0-9a-f]{64})\x60').Groups[1].Value
-if (!$expected) { throw 'Get the companion guide from the same thread.' }
+if (!$expected) { throw 'Get the companion guide from the release page.' }
 if (!(Test-Path -LiteralPath $zip)) {
-    throw 'Save the matching ZIP and guide together.'
+    $base = 'https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v@VERSION@'
+    Invoke-WebRequest -UseBasicParsing -Uri "$base/$name.zip" -OutFile $zip
 }
 if ((Get-FileHash -LiteralPath $zip -Algorithm SHA256).Hash -ne $expected) {
-    throw 'ZIP checksum mismatch. Stop and get a new copy from the same thread.'
+    throw 'ZIP checksum mismatch. Stop and get a new copy from the tagged release.'
 }
 $work = Join-Path $env:TEMP ('Benjamin-' + [guid]::NewGuid().ToString('N'))
 Expand-Archive -LiteralPath $zip -DestinationPath $work
