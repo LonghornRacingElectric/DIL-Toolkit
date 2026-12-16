@@ -1,3 +1,5 @@
+8d6f1d4a8b9a9ff5ff6b2846ae155b10de98706e83d1cbfdd262bd782ee9a7ba  Benjamin-AC-2027-v1.1.0.zip
+7a25c4d868732e00b4013ff60e6e34dd9b37bbfbe953f18f3e6a229bbd9eb85f  Install-Benjamin-AC-2027-v1.1.0.md
 ace8ddb211e9f990f4dc2ac0ebd85704d9e227d6a65e83aea1aba107ed2c1d9f  Benjamin-AC-2027-v1.0.1.zip
 4abb85307d24ed123dca2a9d51197ceb782f5383bb2c4f9ea39b0f0c451da682  Install-Benjamin-AC-2027-v1.0.1.md
 e17d9c61daf4bfb4509ba6160db3eaeb8c7ed02016e4f410c3b7e17959ea0bef  Benjamin-AC-2027-Engineering-v1.0.0.zip

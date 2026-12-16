@@ -1,6 +1,8 @@
-# What the matched runs show
+# What the earlier matched runs show
 
-The benchmark is the reduced 2027 BobSim model with the coupled R20, driveline and transient slip. The two entries preserve the old direct-pedal setups. ON maps to **0 / 1 / 0** and OFF maps to **0 / 0 / 0** in the historical reports. The values mean Pedals, BobSim correlation and Mirror right R20.
+> These results predate the v1.1.0 steering, mirrored setup, pedal, road-load and correction changes. [Read the current tests](../validation/v1.1.0/README.md).
+
+The benchmark is the reduced 2027 BobSim model with the coupled R20, driveline and transient slip. The original two entries preserved the old direct-pedal setups. ON maps to **0 / 1 / 0** and OFF maps to **0 / 0 / 0** in the historical reports. The values mean Pedals, BobSim correlation and Mirror right R20.
 
 ## Steering response
 

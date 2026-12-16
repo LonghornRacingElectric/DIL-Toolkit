@@ -1,10 +1,12 @@
-> **Historical engineering record.** These runs used the earlier selectable setup. For the current two-car installation, use the [versioned player guide](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.1/Install-Benjamin-AC-2027-v1.0.1.md). In the old notation, 0/1/0 means ON and 0/0/0 means OFF. The [engineering ZIP](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip) retains the complete run folders.
+> **Historical engineering record.** These runs used the earlier selectable setup. For the current two-car installation, use the [versioned player guide](../../../downloads/Install-Benjamin-AC-2027-v1.1.0.md). In the old notation, 0/1/0 means ON and 0/0/0 means OFF. The [engineering ZIP](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip) retains the complete run folders.
 
 # 2027 • Calibration and departures from the car
 
+> [The v1.1.0 change record](../../../validation/v1.1.0/README.md) supersedes the historical defaults and steering, road load, pedal and correlation settings described below.
+
 This is the change record for the dry, no-aero R20 driver simulator. It separates **choices made to match BobSim**, **AC implementation details** and **unknowns in the actual car**. The [viewer (engineering ZIP)](https://github.com/LonghornRacingElectric/DIL-Toolkit/releases/download/benjamin-ac-v1.0.0/Benjamin-AC-2027-Engineering-v1.0.0.zip), [measured comparisons](../results/scores/) and [reproduction notes](Reproduction.md) give the evidence. All test results use a flat surface unless indicated.
 
-**Keep the three default DRIVER settings at 0 / 1 / 0 for comparisons.** Set BobSim correlation to 0 to remove the three types of correction in the next table. Both modes still use the same AC suspension, R20 equations, motor model and differential. Neither mode has been correlated against a physical car.
+The earlier comparisons used DRIVER values 0 / 1 / 0 for ON and 0 / 0 / 0 for OFF. The current ZIP provides separate entries and defaults to mirrored tires in both. The table below records the old ON corrections. Both modes still use the same AC suspension, R20 equations, motor model and differential. Neither mode has been correlated against a physical car.
 
 ## What I adjusted to get closer
 
